@@ -1,11 +1,7 @@
-// Base de données des résultats des Olympiades de Mathématiques
-// Fichier généré automatiquement à partir de Résultats.xlsx
-// Généré le 2025-10-22 16:08:38
-
 const RESULTS_DATA = [
     {
         "department": "94",
-        "establishment": "Nouveau Lycée de Vincennes",
+        "establishment": "Nouveau Lycée De Vincennes",
         "studentName": "Aurélien BLANQUET",
         "birthDate": "2009-07-24",
         "level": "Seconde",
@@ -20,7 +16,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Nouveau Lycée de Vincennes",
+        "establishment": "Nouveau Lycée De Vincennes",
         "studentName": "Adèle VINEL--JAHARD",
         "birthDate": "2009-02-04",
         "level": "Seconde",
@@ -35,7 +31,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Nouveau Lycée de Vincennes",
+        "establishment": "Nouveau Lycée De Vincennes",
         "studentName": "Billy WANG",
         "birthDate": "2008-09-16",
         "level": "Seconde",
@@ -50,7 +46,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée Robert Schuman Charenton le Pont",
+        "establishment": "Lycée Robert Schuman Charenton Le Pont",
         "studentName": "Nihed HIMOURA",
         "birthDate": "2008-11-05",
         "level": "Seconde",
@@ -65,7 +61,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée Robert Schuman Charenton le Pont",
+        "establishment": "Lycée Robert Schuman Charenton Le Pont",
         "studentName": "Karl EDMOND-AMIOT",
         "birthDate": "2008-03-24",
         "level": "Seconde",
@@ -80,7 +76,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée Robert Schuman Charenton le Pont",
+        "establishment": "Lycée Robert Schuman Charenton Le Pont",
         "studentName": "Mohamed Firas DHOUIB",
         "birthDate": "2008-02-29",
         "level": "Seconde",
@@ -95,7 +91,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée Robert Schuman Charenton le Pont",
+        "establishment": "Lycée Robert Schuman Charenton Le Pont",
         "studentName": "Marie IACCONI",
         "birthDate": "2008-11-19",
         "level": "Seconde",
@@ -110,7 +106,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée Robert Schuman Charenton le Pont",
+        "establishment": "Lycée Robert Schuman Charenton Le Pont",
         "studentName": "Niels VERON",
         "birthDate": "2008-11-06",
         "level": "Seconde",
@@ -125,7 +121,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée Robert Schuman Charenton le Pont",
+        "establishment": "Lycée Robert Schuman Charenton Le Pont",
         "studentName": "Samuel XU",
         "birthDate": "2008-10-31",
         "level": "Seconde",
@@ -140,7 +136,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée Robert Schuman Charenton le Pont",
+        "establishment": "Lycée Robert Schuman Charenton Le Pont",
         "studentName": "Elie LAHMI",
         "birthDate": "2008-07-19",
         "level": "Seconde",
@@ -155,7 +151,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée Robert Schuman Charenton le Pont",
+        "establishment": "Lycée Robert Schuman Charenton Le Pont",
         "studentName": "Leonard DUCHEMIN",
         "birthDate": "2008-07-20",
         "level": "Seconde",
@@ -170,7 +166,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée Robert Schuman Charenton le Pont",
+        "establishment": "Lycée Robert Schuman Charenton Le Pont",
         "studentName": "Sokhna HOCHENAUER",
         "birthDate": "2008-06-10",
         "level": "Seconde",
@@ -185,7 +181,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée Robert Schuman Charenton le Pont",
+        "establishment": "Lycée Robert Schuman Charenton Le Pont",
         "studentName": "Antonin LOUIS",
         "birthDate": "2008-01-28",
         "level": "Seconde",
@@ -200,7 +196,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée Robert Schuman Charenton le Pont",
+        "establishment": "Lycée Robert Schuman Charenton Le Pont",
         "studentName": "Mathilde BOUDRAA",
         "birthDate": "2008-11-27",
         "level": "Seconde",
@@ -215,7 +211,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée Robert Schuman Charenton le Pont",
+        "establishment": "Lycée Robert Schuman Charenton Le Pont",
         "studentName": "Gabriel LOUIS",
         "birthDate": "2008-01-28",
         "level": "Seconde",
@@ -230,7 +226,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée Robert Schuman Charenton le Pont",
+        "establishment": "Lycée Robert Schuman Charenton Le Pont",
         "studentName": "Sofia PROTEAU",
         "birthDate": "2008-08-23",
         "level": "Seconde",
@@ -245,7 +241,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée Robert Schuman Charenton le Pont",
+        "establishment": "Lycée Robert Schuman Charenton Le Pont",
         "studentName": "Calvin ZHOU",
         "birthDate": "2008-03-16",
         "level": "Seconde",
@@ -260,7 +256,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée Robert Schuman Charenton le Pont",
+        "establishment": "Lycée Robert Schuman Charenton Le Pont",
         "studentName": "Nisrine NAZAGHI",
         "birthDate": "2008-03-13",
         "level": "Seconde",
@@ -275,7 +271,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée Robert Schuman Charenton le Pont",
+        "establishment": "Lycée Robert Schuman Charenton Le Pont",
         "studentName": "Martin HELLAL-NOLLEN",
         "birthDate": "2009-01-19",
         "level": "Seconde",
@@ -290,7 +286,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO François Arago",
+        "establishment": "Lpo François Arago",
         "studentName": "YOUNES ATHMANE",
         "birthDate": "2008-12-26",
         "level": "Seconde",
@@ -305,7 +301,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO François Arago",
+        "establishment": "Lpo François Arago",
         "studentName": "THOMAS MUNTEANU",
         "birthDate": "2009-04-18",
         "level": "Seconde",
@@ -320,7 +316,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO François Arago",
+        "establishment": "Lpo François Arago",
         "studentName": "AHMED TALIP ATAR",
         "birthDate": "2007-11-08",
         "level": "Seconde",
@@ -335,7 +331,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO François Arago",
+        "establishment": "Lpo François Arago",
         "studentName": "GAUTHIER BOUIZEGARENE DUGUE",
         "birthDate": "2009-08-05",
         "level": "Seconde",
@@ -350,7 +346,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO François Arago",
+        "establishment": "Lpo François Arago",
         "studentName": "MANOJAA THAVARAJAH",
         "birthDate": "2008-11-04",
         "level": "Seconde",
@@ -365,7 +361,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO François Arago",
+        "establishment": "Lpo François Arago",
         "studentName": "NASSIM LEKBIR",
         "birthDate": "2008-08-24",
         "level": "Seconde",
@@ -380,7 +376,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO François Arago",
+        "establishment": "Lpo François Arago",
         "studentName": "IMED LEKBIR",
         "birthDate": "2008-08-24",
         "level": "Seconde",
@@ -740,7 +736,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre-Dame des Missions",
+        "establishment": "Notre-dame Des Missions",
         "studentName": "Tim Jeff HUDRY",
         "birthDate": "2008-05-26",
         "level": "Seconde",
@@ -755,7 +751,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre-Dame des Missions",
+        "establishment": "Notre-dame Des Missions",
         "studentName": "Yoann HOFF",
         "birthDate": "2008-11-24",
         "level": "Seconde",
@@ -770,7 +766,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre-Dame des Missions",
+        "establishment": "Notre-dame Des Missions",
         "studentName": "Sarah LAROUSSE",
         "birthDate": "2008-03-29",
         "level": "Seconde",
@@ -785,7 +781,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre-Dame des Missions",
+        "establishment": "Notre-dame Des Missions",
         "studentName": "Loïc PINÇON",
         "birthDate": "2008-04-30",
         "level": "Seconde",
@@ -800,7 +796,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre-Dame des Missions",
+        "establishment": "Notre-dame Des Missions",
         "studentName": "Nicolas VORDOS",
         "birthDate": "2008-08-07",
         "level": "Seconde",
@@ -815,7 +811,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre-Dame des Missions",
+        "establishment": "Notre-dame Des Missions",
         "studentName": "Antoine VAN",
         "birthDate": "2008-12-26",
         "level": "Seconde",
@@ -830,7 +826,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre-Dame des Missions",
+        "establishment": "Notre-dame Des Missions",
         "studentName": "Léonard FLEUREAU",
         "birthDate": "2008-01-09",
         "level": "Seconde",
@@ -845,7 +841,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre-Dame des Missions",
+        "establishment": "Notre-dame Des Missions",
         "studentName": "Flavien TRUONG CARVAL",
         "birthDate": "2008-07-02",
         "level": "Seconde",
@@ -860,7 +856,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre-Dame des Missions",
+        "establishment": "Notre-dame Des Missions",
         "studentName": "Théo KOCHER",
         "birthDate": "2009-07-05",
         "level": "Seconde",
@@ -875,7 +871,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre-Dame des Missions",
+        "establishment": "Notre-dame Des Missions",
         "studentName": "Christian STEFANCU",
         "birthDate": "2008-11-24",
         "level": "Seconde",
@@ -890,7 +886,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre-Dame des Missions",
+        "establishment": "Notre-dame Des Missions",
         "studentName": "Anatole PARODI",
         "birthDate": "2008-10-16",
         "level": "Seconde",
@@ -905,7 +901,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre-Dame des Missions",
+        "establishment": "Notre-dame Des Missions",
         "studentName": "Louis PERROT",
         "birthDate": "2008-07-18",
         "level": "Seconde",
@@ -920,7 +916,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre-Dame des Missions",
+        "establishment": "Notre-dame Des Missions",
         "studentName": "Amir KHEDIMI",
         "birthDate": "2008-04-27",
         "level": "Seconde",
@@ -935,7 +931,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre-Dame des Missions",
+        "establishment": "Notre-dame Des Missions",
         "studentName": "Sylvestre BAILLY ORSINGHER",
         "birthDate": "2008-09-20",
         "level": "Seconde",
@@ -950,7 +946,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre-Dame des Missions",
+        "establishment": "Notre-dame Des Missions",
         "studentName": "Victor JOUYS",
         "birthDate": "2008-07-18",
         "level": "Seconde",
@@ -965,7 +961,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre-Dame des Missions",
+        "establishment": "Notre-dame Des Missions",
         "studentName": "Idan AMBROZO",
         "birthDate": "2008-12-27",
         "level": "Seconde",
@@ -980,7 +976,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre-Dame des Missions",
+        "establishment": "Notre-dame Des Missions",
         "studentName": "Ethaïs AGLIETTA",
         "birthDate": "2008-08-07",
         "level": "Seconde",
@@ -995,7 +991,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre-Dame des Missions",
+        "establishment": "Notre-dame Des Missions",
         "studentName": "Thomas RAZANAMPARANY",
         "birthDate": "2009-11-08",
         "level": "Seconde",
@@ -1010,7 +1006,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre-Dame des Missions",
+        "establishment": "Notre-dame Des Missions",
         "studentName": "Sarah CHEAM",
         "birthDate": "2008-07-03",
         "level": "Seconde",
@@ -1025,7 +1021,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre-Dame des Missions",
+        "establishment": "Notre-dame Des Missions",
         "studentName": "Mathieu CHEAM",
         "birthDate": "2008-07-03",
         "level": "Seconde",
@@ -1040,7 +1036,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre-Dame des Missions",
+        "establishment": "Notre-dame Des Missions",
         "studentName": "Adrien CLASSEN",
         "birthDate": "2008-10-19",
         "level": "Seconde",
@@ -1055,7 +1051,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre-Dame des Missions",
+        "establishment": "Notre-dame Des Missions",
         "studentName": "CHAFIK BELKHODJA",
         "birthDate": "2008-06-16",
         "level": "Seconde",
@@ -1070,7 +1066,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre-Dame des Missions",
+        "establishment": "Notre-dame Des Missions",
         "studentName": "Ahmet BIYIK",
         "birthDate": "2008-06-01",
         "level": "Seconde",
@@ -1085,7 +1081,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre-Dame des Missions",
+        "establishment": "Notre-dame Des Missions",
         "studentName": "Serge RAME",
         "birthDate": "2008-10-07",
         "level": "Seconde",
@@ -1100,7 +1096,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre-Dame des Missions",
+        "establishment": "Notre-dame Des Missions",
         "studentName": "Louis CHAUFFOUR",
         "birthDate": "2009-09-28",
         "level": "Seconde",
@@ -1115,7 +1111,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre-Dame des Missions",
+        "establishment": "Notre-dame Des Missions",
         "studentName": "Mathis VUONG",
         "birthDate": "2008-11-22",
         "level": "Seconde",
@@ -1130,7 +1126,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre-Dame des Missions",
+        "establishment": "Notre-dame Des Missions",
         "studentName": "Parme WOEHREL",
         "birthDate": "2009-05-22",
         "level": "Seconde",
@@ -1145,7 +1141,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre-Dame des Missions",
+        "establishment": "Notre-dame Des Missions",
         "studentName": "Alexia VALICA",
         "birthDate": "2008-03-06",
         "level": "Seconde",
@@ -1160,7 +1156,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre-Dame des Missions",
+        "establishment": "Notre-dame Des Missions",
         "studentName": "Ouliana MALLARD",
         "birthDate": "2009-08-15",
         "level": "Seconde",
@@ -1175,7 +1171,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre-Dame des Missions",
+        "establishment": "Notre-dame Des Missions",
         "studentName": "Esteban EVRARD",
         "birthDate": "2008-04-26",
         "level": "Seconde",
@@ -2045,7 +2041,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO LYCEE ADOLPHE CHERIOUX",
+        "establishment": "Lpo Lycee Adolphe Cherioux",
         "studentName": "Nolan COSAQUE",
         "birthDate": "2008-06-28",
         "level": "Seconde",
@@ -2060,7 +2056,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO LYCEE ADOLPHE CHERIOUX",
+        "establishment": "Lpo Lycee Adolphe Cherioux",
         "studentName": "Rafaël DOS SANTOS MATEUS",
         "birthDate": "2008-09-03",
         "level": "Seconde",
@@ -2075,7 +2071,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO LYCEE ADOLPHE CHERIOUX",
+        "establishment": "Lpo Lycee Adolphe Cherioux",
         "studentName": "Atmane BELMAHDI",
         "birthDate": "2007-06-28",
         "level": "Seconde",
@@ -2090,7 +2086,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO LYCEE ADOLPHE CHERIOUX",
+        "establishment": "Lpo Lycee Adolphe Cherioux",
         "studentName": "Isaac DAOUDI",
         "birthDate": "2009-12-28",
         "level": "Seconde",
@@ -2105,7 +2101,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO LYCEE ADOLPHE CHERIOUX",
+        "establishment": "Lpo Lycee Adolphe Cherioux",
         "studentName": "Léonie DORARD",
         "birthDate": "2008-08-27",
         "level": "Seconde",
@@ -2120,7 +2116,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO LYCEE ADOLPHE CHERIOUX",
+        "establishment": "Lpo Lycee Adolphe Cherioux",
         "studentName": "Mohamed BOUZIDI",
         "birthDate": "2008-08-30",
         "level": "Seconde",
@@ -2135,7 +2131,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO LYCEE ADOLPHE CHERIOUX",
+        "establishment": "Lpo Lycee Adolphe Cherioux",
         "studentName": "Safouane CHETTIH",
         "birthDate": "2007-11-20",
         "level": "Seconde",
@@ -2150,7 +2146,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO LYCEE ADOLPHE CHERIOUX",
+        "establishment": "Lpo Lycee Adolphe Cherioux",
         "studentName": "Thierry WU",
         "birthDate": "2008-01-11",
         "level": "Seconde",
@@ -2165,7 +2161,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO LYCEE ADOLPHE CHERIOUX",
+        "establishment": "Lpo Lycee Adolphe Cherioux",
         "studentName": "Lucie DO",
         "birthDate": "2009-09-09",
         "level": "Seconde",
@@ -2180,7 +2176,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO LYCEE ADOLPHE CHERIOUX",
+        "establishment": "Lpo Lycee Adolphe Cherioux",
         "studentName": "Jacky BUN",
         "birthDate": "2008-09-05",
         "level": "Seconde",
@@ -2195,7 +2191,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO LYCEE ADOLPHE CHERIOUX",
+        "establishment": "Lpo Lycee Adolphe Cherioux",
         "studentName": "Jérémy ZHANG",
         "birthDate": "2008-12-17",
         "level": "Seconde",
@@ -2210,7 +2206,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO LYCEE ADOLPHE CHERIOUX",
+        "establishment": "Lpo Lycee Adolphe Cherioux",
         "studentName": "Norah BOUINOT",
         "birthDate": "2008-06-13",
         "level": "Seconde",
@@ -2225,7 +2221,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO LYCEE ADOLPHE CHERIOUX",
+        "establishment": "Lpo Lycee Adolphe Cherioux",
         "studentName": "Daniela NAMENI",
         "birthDate": "2009-03-06",
         "level": "Seconde",
@@ -2240,7 +2236,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO LYCEE ADOLPHE CHERIOUX",
+        "establishment": "Lpo Lycee Adolphe Cherioux",
         "studentName": "Jinyi LIN",
         "birthDate": "2006-04-12",
         "level": "Seconde",
@@ -2255,7 +2251,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LYCEE PETIT VAL",
+        "establishment": "Lycee Petit Val",
         "studentName": "Houssine FELLAH",
         "birthDate": "2008-07-04",
         "level": "Seconde",
@@ -2270,7 +2266,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LYCEE PETIT VAL",
+        "establishment": "Lycee Petit Val",
         "studentName": "Lucas NESA",
         "birthDate": "2008-11-18",
         "level": "Seconde",
@@ -2285,7 +2281,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LYCEE PETIT VAL",
+        "establishment": "Lycee Petit Val",
         "studentName": "Alexandre DUSOULIER",
         "birthDate": "2008-07-22",
         "level": "Seconde",
@@ -2300,7 +2296,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Saint André \nde Choisy le Roi",
+        "establishment": "Saint André \nde Choisy Le Roi",
         "studentName": "Shems ALBANE",
         "birthDate": "2008-10-25",
         "level": "Seconde",
@@ -2315,7 +2311,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Saint André \nde Choisy le Roi",
+        "establishment": "Saint André \nde Choisy Le Roi",
         "studentName": "Emilie GOUTTEBROZE",
         "birthDate": "2008-08-23",
         "level": "Seconde",
@@ -2330,7 +2326,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Saint André \nde Choisy le Roi",
+        "establishment": "Saint André \nde Choisy Le Roi",
         "studentName": "Khadija TLILI",
         "birthDate": "2008-04-18",
         "level": "Seconde",
@@ -2345,7 +2341,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Saint André \nde Choisy le Roi",
+        "establishment": "Saint André \nde Choisy Le Roi",
         "studentName": "Antonin MARIE ANGELIQUE",
         "birthDate": "2008-09-18",
         "level": "Seconde",
@@ -2360,7 +2356,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Saint André \nde Choisy le Roi",
+        "establishment": "Saint André \nde Choisy Le Roi",
         "studentName": "Axel LEFEBRE",
         "birthDate": "2008-12-29",
         "level": "Seconde",
@@ -2375,7 +2371,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Saint André \nde Choisy le Roi",
+        "establishment": "Saint André \nde Choisy Le Roi",
         "studentName": "Gabriel WISSA KAPITA",
         "birthDate": "2008-11-28",
         "level": "Seconde",
@@ -2390,7 +2386,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Saint André \nde Choisy le Roi",
+        "establishment": "Saint André \nde Choisy Le Roi",
         "studentName": "Nina CHAN",
         "birthDate": "2008-12-07",
         "level": "Seconde",
@@ -2405,7 +2401,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Saint André \nde Choisy le Roi",
+        "establishment": "Saint André \nde Choisy Le Roi",
         "studentName": "Léane ROUSSEAU",
         "birthDate": "2008-10-09",
         "level": "Seconde",
@@ -2420,7 +2416,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Saint André \nde Choisy le Roi",
+        "establishment": "Saint André \nde Choisy Le Roi",
         "studentName": "Wissam VERA",
         "birthDate": "2008-06-26",
         "level": "Seconde",
@@ -2435,7 +2431,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Saint André \nde Choisy le Roi",
+        "establishment": "Saint André \nde Choisy Le Roi",
         "studentName": "Imen HASSEN",
         "birthDate": "2008-01-29",
         "level": "Seconde",
@@ -2450,7 +2446,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Saint André \nde Choisy le Roi",
+        "establishment": "Saint André \nde Choisy Le Roi",
         "studentName": "Joumana KHALDOUN",
         "birthDate": "2008-04-05",
         "level": "Seconde",
@@ -2465,7 +2461,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Saint André \nde Choisy le Roi",
+        "establishment": "Saint André \nde Choisy Le Roi",
         "studentName": "Enzo AIT-CHIKHOUNE",
         "birthDate": "2008-05-07",
         "level": "Seconde",
@@ -2480,7 +2476,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Saint André \nde Choisy le Roi",
+        "establishment": "Saint André \nde Choisy Le Roi",
         "studentName": "Nader BEN BRAHIM",
         "birthDate": "2008-01-09",
         "level": "Seconde",
@@ -2495,7 +2491,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Saint André \nde Choisy le Roi",
+        "establishment": "Saint André \nde Choisy Le Roi",
         "studentName": "Yani MOKADEM",
         "birthDate": "2008-07-19",
         "level": "Seconde",
@@ -2510,7 +2506,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Saint Michel de Saint Mandé",
+        "establishment": "Saint Michel De Saint Mandé",
         "studentName": "Melle MOKHTARI",
         "birthDate": "2008-12-27",
         "level": "Seconde",
@@ -2525,7 +2521,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Saint Michel de Saint Mandé",
+        "establishment": "Saint Michel De Saint Mandé",
         "studentName": "Sara RODRIGUES",
         "birthDate": "2008-05-12",
         "level": "Seconde",
@@ -2540,7 +2536,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Saint Michel de Saint Mandé",
+        "establishment": "Saint Michel De Saint Mandé",
         "studentName": "Thomas LOULERGUE",
         "birthDate": "2008-12-31",
         "level": "Seconde",
@@ -2555,7 +2551,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Saint Michel de Saint Mandé",
+        "establishment": "Saint Michel De Saint Mandé",
         "studentName": "Bastien COLLOT",
         "birthDate": "2008-02-18",
         "level": "Seconde",
@@ -2570,7 +2566,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Saint Michel de Saint Mandé",
+        "establishment": "Saint Michel De Saint Mandé",
         "studentName": "Camille REMON",
         "birthDate": "2008-09-20",
         "level": "Seconde",
@@ -2585,7 +2581,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Saint Michel de Saint Mandé",
+        "establishment": "Saint Michel De Saint Mandé",
         "studentName": "Eléa MASINA",
         "birthDate": "2008-02-01",
         "level": "Seconde",
@@ -2600,7 +2596,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Saint Michel de Saint Mandé",
+        "establishment": "Saint Michel De Saint Mandé",
         "studentName": "Camille JIN",
         "birthDate": "2008-08-27",
         "level": "Seconde",
@@ -2615,7 +2611,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Saint Michel de Saint Mandé",
+        "establishment": "Saint Michel De Saint Mandé",
         "studentName": "Timothée ROBIN",
         "birthDate": "2008-09-20",
         "level": "Seconde",
@@ -2630,7 +2626,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Saint Michel de Saint Mandé",
+        "establishment": "Saint Michel De Saint Mandé",
         "studentName": "Riddhi PADMANABHUNI",
         "birthDate": "2008-05-05",
         "level": "Seconde",
@@ -2645,7 +2641,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Saint Michel de Saint Mandé",
+        "establishment": "Saint Michel De Saint Mandé",
         "studentName": "Eric CHEN",
         "birthDate": "2008-02-26",
         "level": "Seconde",
@@ -2660,7 +2656,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Saint Michel de Saint Mandé",
+        "establishment": "Saint Michel De Saint Mandé",
         "studentName": "Flora ROEST CROLLIUS",
         "birthDate": "2008-02-13",
         "level": "Seconde",
@@ -2675,7 +2671,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Saint Michel de Saint Mandé",
+        "establishment": "Saint Michel De Saint Mandé",
         "studentName": "Marion VINCENT",
         "birthDate": "2008-04-20",
         "level": "Seconde",
@@ -2900,7 +2896,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "ALBERT DE MUN",
+        "establishment": "Albert De Mun",
         "studentName": "AVA TAIEB",
         "birthDate": "2008-08-09",
         "level": "Seconde",
@@ -2915,7 +2911,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "ALBERT DE MUN",
+        "establishment": "Albert De Mun",
         "studentName": "LUCIE DANIEL",
         "birthDate": "2008-04-09",
         "level": "Seconde",
@@ -2930,7 +2926,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "ALBERT DE MUN",
+        "establishment": "Albert De Mun",
         "studentName": "ADAM BARNERIAS",
         "birthDate": "2008-10-28",
         "level": "Seconde",
@@ -2945,7 +2941,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "ALBERT DE MUN",
+        "establishment": "Albert De Mun",
         "studentName": "CLEMENT MOREAU",
         "birthDate": "2008-04-12",
         "level": "Seconde",
@@ -2960,7 +2956,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "ALBERT DE MUN",
+        "establishment": "Albert De Mun",
         "studentName": "LUCIE ROUSSEL",
         "birthDate": "2008-03-09",
         "level": "Seconde",
@@ -2975,7 +2971,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "ALBERT DE MUN",
+        "establishment": "Albert De Mun",
         "studentName": "THOMAS JONES",
         "birthDate": "2008-02-27",
         "level": "Seconde",
@@ -2990,7 +2986,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Teilhard de Chardin",
+        "establishment": "Teilhard De Chardin",
         "studentName": "Antoine BAUDE",
         "birthDate": "2008-08-01",
         "level": "Seconde",
@@ -3005,7 +3001,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Teilhard de Chardin",
+        "establishment": "Teilhard De Chardin",
         "studentName": "Victor BELLEST",
         "birthDate": "2008-10-31",
         "level": "Seconde",
@@ -3020,7 +3016,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Teilhard de Chardin",
+        "establishment": "Teilhard De Chardin",
         "studentName": "Jules BONTEMS",
         "birthDate": "2008-02-12",
         "level": "Seconde",
@@ -3035,7 +3031,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Teilhard de Chardin",
+        "establishment": "Teilhard De Chardin",
         "studentName": "Thibault CLOT-COMEAUX",
         "birthDate": "2008-12-24",
         "level": "Seconde",
@@ -3050,7 +3046,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Teilhard de Chardin",
+        "establishment": "Teilhard De Chardin",
         "studentName": "Soren BENOIT",
         "birthDate": "2008-03-02",
         "level": "Seconde",
@@ -3065,7 +3061,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Teilhard de Chardin",
+        "establishment": "Teilhard De Chardin",
         "studentName": "Léopold BOSCHER",
         "birthDate": "2008-03-15",
         "level": "Seconde",
@@ -3080,7 +3076,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Teilhard de Chardin",
+        "establishment": "Teilhard De Chardin",
         "studentName": "Arthur BOUHELIER",
         "birthDate": "2008-07-06",
         "level": "Seconde",
@@ -3095,7 +3091,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Teilhard de Chardin",
+        "establishment": "Teilhard De Chardin",
         "studentName": "Matthieu GRAZIOTIN",
         "birthDate": "2008-07-20",
         "level": "Seconde",
@@ -3110,7 +3106,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Teilhard de Chardin",
+        "establishment": "Teilhard De Chardin",
         "studentName": "Mathis KERSAUDY",
         "birthDate": "2008-05-23",
         "level": "Seconde",
@@ -3125,7 +3121,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Teilhard de Chardin",
+        "establishment": "Teilhard De Chardin",
         "studentName": "Nathan MOLVOT",
         "birthDate": "2008-02-02",
         "level": "Seconde",
@@ -3140,7 +3136,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Teilhard de Chardin",
+        "establishment": "Teilhard De Chardin",
         "studentName": "Morgan SIAKHASONE",
         "birthDate": "2008-08-22",
         "level": "Seconde",
@@ -3155,7 +3151,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Teilhard de Chardin",
+        "establishment": "Teilhard De Chardin",
         "studentName": "Sacha LE MEUR",
         "birthDate": "2008-12-30",
         "level": "Seconde",
@@ -3170,7 +3166,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Teilhard de Chardin",
+        "establishment": "Teilhard De Chardin",
         "studentName": "Clotaire REGNARD DE CARLI",
         "birthDate": "2008-09-11",
         "level": "Seconde",
@@ -3185,7 +3181,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Teilhard de Chardin",
+        "establishment": "Teilhard De Chardin",
         "studentName": "Manon CHAMPION",
         "birthDate": "2008-06-09",
         "level": "Seconde",
@@ -3200,7 +3196,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Teilhard de Chardin",
+        "establishment": "Teilhard De Chardin",
         "studentName": "Clara DEAN DE LUIGNE",
         "birthDate": "2008-07-01",
         "level": "Seconde",
@@ -3215,7 +3211,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Teilhard de Chardin",
+        "establishment": "Teilhard De Chardin",
         "studentName": "Caroline FARIA",
         "birthDate": "2008-04-12",
         "level": "Seconde",
@@ -3230,7 +3226,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Teilhard de Chardin",
+        "establishment": "Teilhard De Chardin",
         "studentName": "Jade PELLEN",
         "birthDate": "2008-05-15",
         "level": "Seconde",
@@ -3245,7 +3241,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Teilhard de Chardin",
+        "establishment": "Teilhard De Chardin",
         "studentName": "Lucas LEE",
         "birthDate": "2008-03-16",
         "level": "Seconde",
@@ -3260,7 +3256,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Teilhard de Chardin",
+        "establishment": "Teilhard De Chardin",
         "studentName": "Lyam MASLOH",
         "birthDate": "2008-01-02",
         "level": "Seconde",
@@ -3275,7 +3271,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Teilhard de Chardin",
+        "establishment": "Teilhard De Chardin",
         "studentName": "Trystan SAUGE",
         "birthDate": "2008-06-17",
         "level": "Seconde",
@@ -3290,7 +3286,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Teilhard de Chardin",
+        "establishment": "Teilhard De Chardin",
         "studentName": "Matiss AIT OUFELLA-BACHELET",
         "birthDate": "2008-06-26",
         "level": "Seconde",
@@ -3305,7 +3301,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Teilhard de Chardin",
+        "establishment": "Teilhard De Chardin",
         "studentName": "Frank CHAR",
         "birthDate": "2008-09-22",
         "level": "Seconde",
@@ -3320,7 +3316,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Teilhard de Chardin",
+        "establishment": "Teilhard De Chardin",
         "studentName": "Thomas DOSSIKIAN",
         "birthDate": "2008-04-27",
         "level": "Seconde",
@@ -3335,7 +3331,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Teilhard de Chardin",
+        "establishment": "Teilhard De Chardin",
         "studentName": "Tom MIKOWSKI",
         "birthDate": "2008-12-04",
         "level": "Seconde",
@@ -3350,7 +3346,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Teilhard de Chardin",
+        "establishment": "Teilhard De Chardin",
         "studentName": "Amnay LEKHIAR",
         "birthDate": "2008-08-15",
         "level": "Seconde",
@@ -3365,7 +3361,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Teilhard de Chardin",
+        "establishment": "Teilhard De Chardin",
         "studentName": "Lyta SILVESTRE",
         "birthDate": "2008-08-18",
         "level": "Seconde",
@@ -3380,7 +3376,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Teilhard de Chardin",
+        "establishment": "Teilhard De Chardin",
         "studentName": "Annsainia ANTONY AMALATHAS",
         "birthDate": "2009-06-05",
         "level": "Seconde",
@@ -3395,7 +3391,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Teilhard de Chardin",
+        "establishment": "Teilhard De Chardin",
         "studentName": "Imane ASLAM",
         "birthDate": "2008-10-26",
         "level": "Seconde",
@@ -3410,7 +3406,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Teilhard de Chardin",
+        "establishment": "Teilhard De Chardin",
         "studentName": "Olivia BOULOT",
         "birthDate": "2008-07-11",
         "level": "Seconde",
@@ -3425,7 +3421,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Teilhard de Chardin",
+        "establishment": "Teilhard De Chardin",
         "studentName": "Elyn GUILLEMIN",
         "birthDate": "2008-12-19",
         "level": "Seconde",
@@ -3440,7 +3436,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Teilhard de Chardin",
+        "establishment": "Teilhard De Chardin",
         "studentName": "Léonie MAILLOT",
         "birthDate": "2008-07-11",
         "level": "Seconde",
@@ -3455,7 +3451,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Teilhard de Chardin",
+        "establishment": "Teilhard De Chardin",
         "studentName": "Maëva ASSOUAN",
         "birthDate": "2008-05-31",
         "level": "Seconde",
@@ -3470,7 +3466,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Teilhard de Chardin",
+        "establishment": "Teilhard De Chardin",
         "studentName": "Mathilde GOSSELIN",
         "birthDate": "2008-04-14",
         "level": "Seconde",
@@ -3485,7 +3481,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "QUENTIN ABRIBAT",
         "birthDate": "2008-08-19",
         "level": "Seconde",
@@ -3500,7 +3496,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "Clara ALABERT",
         "birthDate": "2008-10-26",
         "level": "Seconde",
@@ -3515,7 +3511,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "MATHILDE HUE",
         "birthDate": "2008-05-14",
         "level": "Seconde",
@@ -3530,7 +3526,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "RICCARDO NOTARIANNI",
         "birthDate": "2008-08-26",
         "level": "Seconde",
@@ -3545,7 +3541,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "SIMON ALEXANDRE",
         "birthDate": "2008-02-19",
         "level": "Seconde",
@@ -3560,7 +3556,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "ERWAN ATLAN",
         "birthDate": "2008-07-05",
         "level": "Seconde",
@@ -3575,7 +3571,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "Gaëlle CALICHIAMA",
         "birthDate": "2008-12-28",
         "level": "Seconde",
@@ -3590,7 +3586,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "LEONORE SELMOZ-BERBEL",
         "birthDate": "2008-11-08",
         "level": "Seconde",
@@ -3605,7 +3601,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "Maïssane ARSAC",
         "birthDate": "2009-03-23",
         "level": "Seconde",
@@ -3620,7 +3616,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "Raphaël GUILLAUME",
         "birthDate": "2008-03-10",
         "level": "Seconde",
@@ -3635,7 +3631,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "AVA HEYBATI",
         "birthDate": "2008-11-15",
         "level": "Seconde",
@@ -3650,7 +3646,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "SIMON MOZZICONACCI",
         "birthDate": "2008-03-02",
         "level": "Seconde",
@@ -3665,7 +3661,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "ADRIEN AYMOND",
         "birthDate": "2008-04-26",
         "level": "Seconde",
@@ -3680,7 +3676,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "RAPHAEL FAURE",
         "birthDate": "2008-03-19",
         "level": "Seconde",
@@ -3695,7 +3691,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "Manelle LOPES GONCALVES KADHI",
         "birthDate": "2008-09-11",
         "level": "Seconde",
@@ -3710,7 +3706,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "Gabrielle NADEL--COLLORAFI",
         "birthDate": "2008-07-23",
         "level": "Seconde",
@@ -3725,7 +3721,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "Romain AZZA",
         "birthDate": "2008-05-28",
         "level": "Seconde",
@@ -3740,7 +3736,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "MAUD GAILLARD",
         "birthDate": "2008-05-06",
         "level": "Seconde",
@@ -3755,7 +3751,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "CAPUCINE GIROUD",
         "birthDate": "2008-08-25",
         "level": "Seconde",
@@ -3770,7 +3766,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "Ellie SEBBAN",
         "birthDate": "2008-02-03",
         "level": "Seconde",
@@ -3785,7 +3781,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "BLANCHE BAUDRILLER",
         "birthDate": "2008-02-14",
         "level": "Seconde",
@@ -3800,7 +3796,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "Lorenzo FERREIRA",
         "birthDate": "2008-08-26",
         "level": "Seconde",
@@ -3815,7 +3811,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "Gabriel MASSON",
         "birthDate": "2009-01-11",
         "level": "Seconde",
@@ -3830,7 +3826,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "CLEMENCE TRICOIRE",
         "birthDate": "2008-11-20",
         "level": "Seconde",
@@ -3845,7 +3841,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "MELINE BETHUNE-PASEK",
         "birthDate": "2008-08-23",
         "level": "Seconde",
@@ -3860,7 +3856,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "Damian COTTE",
         "birthDate": "2008-10-09",
         "level": "Seconde",
@@ -3875,7 +3871,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "AURELIA GAMBARO",
         "birthDate": "2008-03-03",
         "level": "Seconde",
@@ -3890,7 +3886,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "LOUISE BOUCHET",
         "birthDate": "2008-10-12",
         "level": "Seconde",
@@ -3905,7 +3901,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "VICTOR LACATUS",
         "birthDate": "2009-02-16",
         "level": "Seconde",
@@ -3920,7 +3916,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "EUGENIE LEMOINE",
         "birthDate": "2008-02-05",
         "level": "Seconde",
@@ -3935,7 +3931,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "DIEGO VERBEKE",
         "birthDate": "2008-02-03",
         "level": "Seconde",
@@ -3950,7 +3946,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "DOV CORNU-SKURNIK",
         "birthDate": "2008-10-06",
         "level": "Seconde",
@@ -3965,7 +3961,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "ELSA ESKINAZI",
         "birthDate": "2008-09-27",
         "level": "Seconde",
@@ -3980,7 +3976,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "PHILIPPINE GRANGIER",
         "birthDate": "2008-10-06",
         "level": "Seconde",
@@ -3995,7 +3991,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "GUILLAUME MAISONNEUVE-DRIDE",
         "birthDate": "2008-04-12",
         "level": "Seconde",
@@ -4010,7 +4006,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "HELENE GROSSETTI",
         "birthDate": "2008-09-22",
         "level": "Seconde",
@@ -4025,7 +4021,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "Alan HAOUCHINE",
         "birthDate": "2009-06-24",
         "level": "Seconde",
@@ -4040,7 +4036,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "BAPTISTE MIRA",
         "birthDate": "2008-10-17",
         "level": "Seconde",
@@ -4055,7 +4051,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "MELINE MIRA",
         "birthDate": "2008-10-17",
         "level": "Seconde",
@@ -4070,7 +4066,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "Matthieu DE ROCQUIGNY",
         "birthDate": "2008-11-23",
         "level": "Seconde",
@@ -4085,7 +4081,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "AURELIEN DORDAIN",
         "birthDate": "2008-05-07",
         "level": "Seconde",
@@ -4100,7 +4096,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "LUDIVINE LACAZE",
         "birthDate": "2008-07-08",
         "level": "Seconde",
@@ -4115,7 +4111,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "SIBYLLE VILLIE",
         "birthDate": "2008-12-17",
         "level": "Seconde",
@@ -4130,7 +4126,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "ELIOTT DESSALES",
         "birthDate": "2008-10-02",
         "level": "Seconde",
@@ -4145,7 +4141,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "Celeste HAZIZA",
         "birthDate": "2008-10-28",
         "level": "Seconde",
@@ -4160,7 +4156,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "ROMANE LAMBLET-LAMBERT",
         "birthDate": "2008-07-15",
         "level": "Seconde",
@@ -4175,7 +4171,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "CLEMENTINE LE QUILLEC",
         "birthDate": "2008-06-17",
         "level": "Seconde",
@@ -4190,7 +4186,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "Mathias MELLET",
         "birthDate": "2008-12-23",
         "level": "Seconde",
@@ -4205,7 +4201,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "Emma SO",
         "birthDate": "2008-01-22",
         "level": "Seconde",
@@ -4220,7 +4216,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "Wassily BERTRAND--VERGNE",
         "birthDate": "2009-12-04",
         "level": "Seconde",
@@ -4235,7 +4231,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "ROMY DULMAN",
         "birthDate": "2008-04-21",
         "level": "Seconde",
@@ -4250,7 +4246,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "ELINE MENCE",
         "birthDate": "2010-02-12",
         "level": "Seconde",
@@ -4265,7 +4261,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "LOUIS DEPERRAZ",
         "birthDate": "2008-03-11",
         "level": "Seconde",
@@ -4280,7 +4276,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "SOPHIE KUZNIAR",
         "birthDate": "2008-05-26",
         "level": "Seconde",
@@ -4295,7 +4291,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "ERWAN MONGAUZE--DESGRANGES",
         "birthDate": "2009-04-20",
         "level": "Seconde",
@@ -4310,7 +4306,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "LOU ULINSKI",
         "birthDate": "2008-08-27",
         "level": "Seconde",
@@ -4325,7 +4321,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "MARTIN BARTHELEMY",
         "birthDate": "2008-10-30",
         "level": "Seconde",
@@ -4340,7 +4336,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "Clemence GIGOT",
         "birthDate": "2008-08-04",
         "level": "Seconde",
@@ -4355,7 +4351,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "VICTOIRE MORIN",
         "birthDate": "2008-05-05",
         "level": "Seconde",
@@ -4370,7 +4366,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "ANTOINE PIETRI",
         "birthDate": "2008-10-18",
         "level": "Seconde",
@@ -4385,7 +4381,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "SWANN CHAUVEAU",
         "birthDate": "2008-05-24",
         "level": "Seconde",
@@ -4400,7 +4396,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "EMILIE DESRUES",
         "birthDate": "2008-08-10",
         "level": "Seconde",
@@ -4415,7 +4411,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "MILA LE VACON",
         "birthDate": "2008-10-23",
         "level": "Seconde",
@@ -4430,7 +4426,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "PAUL RAYZAL",
         "birthDate": "2008-05-21",
         "level": "Seconde",
@@ -4445,7 +4441,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "Hector LEWI",
         "birthDate": "2008-01-14",
         "level": "Seconde",
@@ -4460,7 +4456,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "MANON SCHLECHT LOEUIL",
         "birthDate": "2008-08-31",
         "level": "Seconde",
@@ -4475,7 +4471,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "SALOME SEYER",
         "birthDate": "2008-11-26",
         "level": "Seconde",
@@ -4490,7 +4486,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "ALEXANDRE ZUDDAS",
         "birthDate": "2008-04-25",
         "level": "Seconde",
@@ -4505,7 +4501,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "GASPARD DU GARREAU",
         "birthDate": "2008-08-06",
         "level": "Seconde",
@@ -4520,7 +4516,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "ANASTASIA LEFEVRE",
         "birthDate": "2008-03-15",
         "level": "Seconde",
@@ -4535,7 +4531,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "BERTILLE ROUQUET",
         "birthDate": "2008-02-09",
         "level": "Seconde",
@@ -4550,7 +4546,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "ARTHUR SERVAJEAN-HILST",
         "birthDate": "2009-08-01",
         "level": "Seconde",
@@ -4565,7 +4561,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "TIANNING HU",
         "birthDate": "2008-09-15",
         "level": "Seconde",
@@ -4580,7 +4576,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "SIMON LOKIEC",
         "birthDate": "2008-12-29",
         "level": "Seconde",
@@ -4595,7 +4591,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "PHILIPPINE MOREAU",
         "birthDate": "2008-10-30",
         "level": "Seconde",
@@ -4610,7 +4606,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "Etienne SERVICE-TSETOU",
         "birthDate": "2008-08-12",
         "level": "Seconde",
@@ -4625,7 +4621,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "Méline CALICHIAMA",
         "birthDate": "2008-12-28",
         "level": "Seconde",
@@ -4640,7 +4636,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "SEYNABOU CISSE",
         "birthDate": "2008-08-06",
         "level": "Seconde",
@@ -4655,7 +4651,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "AURELIEN HELBECQUE",
         "birthDate": "2009-11-10",
         "level": "Seconde",
@@ -4670,7 +4666,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre dame de la Providence",
+        "establishment": "Notre Dame De La Providence",
         "studentName": "ZACHARY THIMON-BOUKARI",
         "birthDate": "2009-09-02",
         "level": "Seconde",
@@ -4685,7 +4681,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée Claude  Nicolas LEDOUX- E.B.T.P",
+        "establishment": "Lycée Claude  Nicolas Ledoux- E.b.t.p",
         "studentName": "Manon MISKULIM",
         "birthDate": "2008-04-29",
         "level": "Seconde",
@@ -4700,7 +4696,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée Claude Nicolas LEDOUX-E.B.T.P",
+        "establishment": "Lycée Claude Nicolas Ledoux-e.b.t.p",
         "studentName": "Gabriel MESURE",
         "birthDate": "2008-03-08",
         "level": "Seconde",
@@ -4715,7 +4711,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée Claude Nicolas LEDOUX-E.B.T.P",
+        "establishment": "Lycée Claude Nicolas Ledoux-e.b.t.p",
         "studentName": "Elisa CHAU",
         "birthDate": "2008-07-22",
         "level": "Seconde",
@@ -4730,7 +4726,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée Claude Nicolas LEDOUX-E.B.T.P",
+        "establishment": "Lycée Claude Nicolas Ledoux-e.b.t.p",
         "studentName": "Marcus DE LAVALLÉE",
         "birthDate": "2008-09-16",
         "level": "Seconde",
@@ -4745,7 +4741,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée Claude Nicolas LEDOUX-E.B.T.P",
+        "establishment": "Lycée Claude Nicolas Ledoux-e.b.t.p",
         "studentName": "BADISS CHÉRIF",
         "birthDate": "2008-09-17",
         "level": "Seconde",
@@ -4760,7 +4756,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée Claude Nicolas LEDOUX-E.B.T.P",
+        "establishment": "Lycée Claude Nicolas Ledoux-e.b.t.p",
         "studentName": "LUCAS-TAO GOUI",
         "birthDate": "2008-03-02",
         "level": "Seconde",
@@ -4775,7 +4771,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée Claude Nicolas LEDOUX-E.B.T.P",
+        "establishment": "Lycée Claude Nicolas Ledoux-e.b.t.p",
         "studentName": "MARION GOMEZ",
         "birthDate": "2008-07-18",
         "level": "Seconde",
@@ -4790,7 +4786,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée Claude Nicolas LEDOUX-E.B.T.P",
+        "establishment": "Lycée Claude Nicolas Ledoux-e.b.t.p",
         "studentName": "RAFAEL MOLNAR",
         "birthDate": "2008-01-24",
         "level": "Seconde",
@@ -4805,7 +4801,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée Claude Nicolas LEDOUX-E.B.T.P",
+        "establishment": "Lycée Claude Nicolas Ledoux-e.b.t.p",
         "studentName": "LEONIDE MASHKEVYCH",
         "birthDate": "2008-06-26",
         "level": "Seconde",
@@ -4820,7 +4816,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée Claude Nicolas LEDOUX-E.B.T.P",
+        "establishment": "Lycée Claude Nicolas Ledoux-e.b.t.p",
         "studentName": "KAI THERRIEN-CHEN",
         "birthDate": "2008-03-24",
         "level": "Seconde",
@@ -4835,7 +4831,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Noah MONTOUT",
         "birthDate": "2008-09-01",
         "level": "Seconde",
@@ -4850,7 +4846,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Mamadou DIALLO",
         "birthDate": "2008-04-24",
         "level": "Seconde",
@@ -4865,7 +4861,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Baptiste FONTA",
         "birthDate": "2008-10-24",
         "level": "Seconde",
@@ -4880,7 +4876,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Maïline PERCOT",
         "birthDate": "2008-01-24",
         "level": "Seconde",
@@ -4895,7 +4891,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Inès AÏT-SAID DEFRASNE",
         "birthDate": "2008-08-22",
         "level": "Seconde",
@@ -4910,7 +4906,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "AdénaÏse FERNEZ-RISTA",
         "birthDate": "2008-02-18",
         "level": "Seconde",
@@ -4925,7 +4921,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Lucie PILLET",
         "birthDate": "2008-07-31",
         "level": "Seconde",
@@ -4940,7 +4936,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Sarah SLEIMAN",
         "birthDate": "2008-03-27",
         "level": "Seconde",
@@ -4955,7 +4951,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Callioré CHAREYRON",
         "birthDate": "2008-10-02",
         "level": "Seconde",
@@ -4970,7 +4966,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Aya BALLOUT",
         "birthDate": "2007-12-02",
         "level": "Seconde",
@@ -4985,7 +4981,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Tom MERTZWEILLER",
         "birthDate": "2008-04-03",
         "level": "Seconde",
@@ -5000,7 +4996,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Quentin BRUNET",
         "birthDate": "2008-10-06",
         "level": "Seconde",
@@ -5015,7 +5011,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Mao KRAKUS",
         "birthDate": "2008-04-22",
         "level": "Seconde",
@@ -5030,7 +5026,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Eloïse LOIREAU",
         "birthDate": "2008-09-26",
         "level": "Seconde",
@@ -5045,7 +5041,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Léa BRANGÉ",
         "birthDate": "2008-02-22",
         "level": "Seconde",
@@ -5060,7 +5056,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Thomas ENGEL",
         "birthDate": "2008-12-03",
         "level": "Seconde",
@@ -5075,7 +5071,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Jérémie REISS",
         "birthDate": "2008-12-01",
         "level": "Seconde",
@@ -5090,7 +5086,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Valentin MONIER",
         "birthDate": "2008-12-12",
         "level": "Seconde",
@@ -5105,7 +5101,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Anas MIMOUNI",
         "birthDate": "2008-08-05",
         "level": "Seconde",
@@ -5120,7 +5116,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Tara PUSTOC'H KERLOC'H",
         "birthDate": "2008-02-04",
         "level": "Seconde",
@@ -5135,7 +5131,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Erwan ARCAY",
         "birthDate": "2008-11-03",
         "level": "Seconde",
@@ -5150,7 +5146,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Adame BEN HAZEZ",
         "birthDate": "2008-03-13",
         "level": "Seconde",
@@ -5165,7 +5161,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Bastien OBLED",
         "birthDate": "2008-05-16",
         "level": "Seconde",
@@ -5180,7 +5176,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Hugo SZCZOT",
         "birthDate": "2008-09-27",
         "level": "Seconde",
@@ -5195,7 +5191,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Alicia BOUCHAAL",
         "birthDate": "2008-08-06",
         "level": "Seconde",
@@ -5210,7 +5206,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Agathe CRUBELLIER NGUYEN",
         "birthDate": "2008-05-22",
         "level": "Seconde",
@@ -5225,7 +5221,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Quentin ROUSSEAU",
         "birthDate": "2008-08-23",
         "level": "Seconde",
@@ -5240,7 +5236,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Robin CHALLETON",
         "birthDate": "2008-09-07",
         "level": "Seconde",
@@ -5255,7 +5251,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Irchad BENKELFAT",
         "birthDate": "2008-06-11",
         "level": "Seconde",
@@ -5270,7 +5266,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Wael FERCHICHI",
         "birthDate": "2008-06-24",
         "level": "Seconde",
@@ -5285,7 +5281,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Arthur TARLAMAZIAN",
         "birthDate": "2008-04-20",
         "level": "Seconde",
@@ -5300,7 +5296,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Mohammed ZAROUR",
         "birthDate": "2008-11-18",
         "level": "Seconde",
@@ -5315,7 +5311,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Cécilia CHARLIER",
         "birthDate": "2008-08-04",
         "level": "Seconde",
@@ -5330,7 +5326,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Dylan BOULANT",
         "birthDate": "2008-03-29",
         "level": "Seconde",
@@ -5345,7 +5341,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Zhenghan CAI",
         "birthDate": "2008-08-18",
         "level": "Seconde",
@@ -5360,7 +5356,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Cyril HUANG",
         "birthDate": "2008-09-10",
         "level": "Seconde",
@@ -5375,7 +5371,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Valentin JOAQUIM",
         "birthDate": "2008-04-26",
         "level": "Seconde",
@@ -5390,7 +5386,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Benjamin FERNAND",
         "birthDate": "2008-05-06",
         "level": "Seconde",
@@ -5405,7 +5401,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Mohamed LAHRACHE",
         "birthDate": "2008-03-28",
         "level": "Seconde",
@@ -5420,7 +5416,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Ali BOULLIL",
         "birthDate": "2008-12-13",
         "level": "Seconde",
@@ -5435,7 +5431,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Nathanaël IAZZA- SINEPHRO",
         "birthDate": "2008-04-03",
         "level": "Seconde",
@@ -5450,7 +5446,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Mylharka PULVAL DADY MATOUTE",
         "birthDate": "2008-09-07",
         "level": "Seconde",
@@ -5465,7 +5461,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Sacha REMY",
         "birthDate": "2008-10-23",
         "level": "Seconde",
@@ -5480,7 +5476,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Clément LOUF",
         "birthDate": "2008-10-20",
         "level": "Seconde",
@@ -5495,7 +5491,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Yassine TOUIL",
         "birthDate": "2009-09-16",
         "level": "Seconde",
@@ -5510,7 +5506,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Réda CHAHM",
         "birthDate": "2008-10-17",
         "level": "Seconde",
@@ -5525,7 +5521,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Nino JUILLARD",
         "birthDate": "2008-11-24",
         "level": "Seconde",
@@ -5540,7 +5536,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Antony PIN",
         "birthDate": "2008-06-06",
         "level": "Seconde",
@@ -5555,7 +5551,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Enzo WANG",
         "birthDate": "2008-09-07",
         "level": "Seconde",
@@ -5570,7 +5566,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Athénaïs PETIOT",
         "birthDate": "2008-09-26",
         "level": "Seconde",
@@ -5585,7 +5581,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Basile HEYLER",
         "birthDate": "2008-02-21",
         "level": "Seconde",
@@ -5600,7 +5596,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Aniss RIACHE",
         "birthDate": "2008-03-24",
         "level": "Seconde",
@@ -5615,7 +5611,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Sergine Sailou DIOP",
         "birthDate": "2007-12-24",
         "level": "Seconde",
@@ -5630,7 +5626,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Mélanie MO",
         "birthDate": "2008-09-11",
         "level": "Seconde",
@@ -5645,7 +5641,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Chaïma OUMALEK",
         "birthDate": "2008-01-29",
         "level": "Seconde",
@@ -5660,7 +5656,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Seyed Amir SHARIFI",
         "birthDate": "2008-06-19",
         "level": "Seconde",
@@ -5675,7 +5671,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Tahar SEHRANE",
         "birthDate": "2008-11-26",
         "level": "Seconde",
@@ -5690,7 +5686,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée polyvalent de Cachan",
+        "establishment": "Lycée Polyvalent De Cachan",
         "studentName": "Adnane KLOUCHA",
         "birthDate": "2008-10-12",
         "level": "Seconde",
@@ -5840,7 +5836,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée général et technologique Guillaume Apollinaire",
+        "establishment": "Lycée Général Et Technologique Guillaume Apollinaire",
         "studentName": "ADAM BERREZIG",
         "birthDate": "2008-09-29",
         "level": "Seconde",
@@ -5855,7 +5851,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée général et technologique Guillaume Apollinaire",
+        "establishment": "Lycée Général Et Technologique Guillaume Apollinaire",
         "studentName": "ILYES BENABDESSALEM",
         "birthDate": "2008-06-29",
         "level": "Seconde",
@@ -5870,7 +5866,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée général et technologique Guillaume Apollinaire",
+        "establishment": "Lycée Général Et Technologique Guillaume Apollinaire",
         "studentName": "ADEL MAATI",
         "birthDate": "2008-11-24",
         "level": "Seconde",
@@ -5885,7 +5881,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée général et technologique Guillaume Apollinaire",
+        "establishment": "Lycée Général Et Technologique Guillaume Apollinaire",
         "studentName": "AYLIN YASAR",
         "birthDate": "2008-06-17",
         "level": "Seconde",
@@ -5900,7 +5896,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée général et technologique Guillaume Apollinaire",
+        "establishment": "Lycée Général Et Technologique Guillaume Apollinaire",
         "studentName": "Salim BOUNOU",
         "birthDate": "2008-08-24",
         "level": "Seconde",
@@ -5915,7 +5911,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée général et technologique Guillaume Apollinaire",
+        "establishment": "Lycée Général Et Technologique Guillaume Apollinaire",
         "studentName": "Chris MICHEL",
         "birthDate": "2008-01-15",
         "level": "Seconde",
@@ -5930,7 +5926,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée général et technologique Guillaume Apollinaire",
+        "establishment": "Lycée Général Et Technologique Guillaume Apollinaire",
         "studentName": "Olivia CILOCI",
         "birthDate": "2007-02-05",
         "level": "Seconde",
@@ -5945,7 +5941,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée général et technologique Guillaume Apollinaire",
+        "establishment": "Lycée Général Et Technologique Guillaume Apollinaire",
         "studentName": "Romain MARQUE",
         "birthDate": "2008-10-24",
         "level": "Seconde",
@@ -5960,7 +5956,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée général et technologique Guillaume Apollinaire",
+        "establishment": "Lycée Général Et Technologique Guillaume Apollinaire",
         "studentName": "Sharujan SIVAKUMAR",
         "birthDate": "2008-09-28",
         "level": "Seconde",
@@ -5975,7 +5971,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée général et technologique Guillaume Apollinaire",
+        "establishment": "Lycée Général Et Technologique Guillaume Apollinaire",
         "studentName": "GABRIEL FINETTE",
         "birthDate": "2008-08-25",
         "level": "Seconde",
@@ -5990,7 +5986,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée général et technologique Guillaume Apollinaire",
+        "establishment": "Lycée Général Et Technologique Guillaume Apollinaire",
         "studentName": "ALPER ERKEK",
         "birthDate": "2008-02-24",
         "level": "Seconde",
@@ -6005,7 +6001,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée général et technologique Guillaume Apollinaire",
+        "establishment": "Lycée Général Et Technologique Guillaume Apollinaire",
         "studentName": "ARTHUR LIOUX",
         "birthDate": "2008-03-02",
         "level": "Seconde",
@@ -6020,7 +6016,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée général et technologique Guillaume Apollinaire",
+        "establishment": "Lycée Général Et Technologique Guillaume Apollinaire",
         "studentName": "NOAH RATOVOHERIZO",
         "birthDate": "2008-05-21",
         "level": "Seconde",
@@ -6035,7 +6031,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée général et technologique Guillaume Apollinaire",
+        "establishment": "Lycée Général Et Technologique Guillaume Apollinaire",
         "studentName": "SARA HAKKAOUI",
         "birthDate": "2008-05-30",
         "level": "Seconde",
@@ -6050,7 +6046,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée général et technologique Guillaume Apollinaire",
+        "establishment": "Lycée Général Et Technologique Guillaume Apollinaire",
         "studentName": "MY-LAN BARRANGER",
         "birthDate": "2008-10-26",
         "level": "Seconde",
@@ -6065,7 +6061,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée général et technologique Guillaume Apollinaire",
+        "establishment": "Lycée Général Et Technologique Guillaume Apollinaire",
         "studentName": "MERIEM AZIZ",
         "birthDate": "2008-05-19",
         "level": "Seconde",
@@ -6080,7 +6076,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée général et technologique Guillaume Apollinaire",
+        "establishment": "Lycée Général Et Technologique Guillaume Apollinaire",
         "studentName": "ALIZIA GABOUMBA MOUKENGUE",
         "birthDate": "2008-06-04",
         "level": "Seconde",
@@ -6095,7 +6091,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée général et technologique Guillaume Apollinaire",
+        "establishment": "Lycée Général Et Technologique Guillaume Apollinaire",
         "studentName": "SEVAN LAGNEAUX",
         "birthDate": "2008-02-20",
         "level": "Seconde",
@@ -6110,7 +6106,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée général et technologique Guillaume Apollinaire",
+        "establishment": "Lycée Général Et Technologique Guillaume Apollinaire",
         "studentName": "SOFIANE HAMANI",
         "birthDate": "2008-03-07",
         "level": "Seconde",
@@ -6125,7 +6121,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée général et technologique Guillaume Apollinaire",
+        "establishment": "Lycée Général Et Technologique Guillaume Apollinaire",
         "studentName": "THEO BROSSE",
         "birthDate": "2008-03-21",
         "level": "Seconde",
@@ -6140,7 +6136,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée général et technologique Guillaume Apollinaire",
+        "establishment": "Lycée Général Et Technologique Guillaume Apollinaire",
         "studentName": "ELIAS DUMAS",
         "birthDate": "2008-09-23",
         "level": "Seconde",
@@ -6155,7 +6151,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée général et technologique Guillaume Apollinaire",
+        "establishment": "Lycée Général Et Technologique Guillaume Apollinaire",
         "studentName": "FABIO RIBEIRO",
         "birthDate": "2008-05-21",
         "level": "Seconde",
@@ -6170,7 +6166,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée général et technologique Guillaume Apollinaire",
+        "establishment": "Lycée Général Et Technologique Guillaume Apollinaire",
         "studentName": "Sahaza HASINANDRIANINA",
         "birthDate": "2007-01-31",
         "level": "Seconde",
@@ -6185,7 +6181,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée général et technologique Guillaume Apollinaire",
+        "establishment": "Lycée Général Et Technologique Guillaume Apollinaire",
         "studentName": "SOFIA SAIDANI",
         "birthDate": "2008-08-23",
         "level": "Seconde",
@@ -6200,7 +6196,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée général et technologique Guillaume Apollinaire",
+        "establishment": "Lycée Général Et Technologique Guillaume Apollinaire",
         "studentName": "ARRIS FOUNAS",
         "birthDate": "2008-01-15",
         "level": "Seconde",
@@ -6215,7 +6211,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée d’Arsonval",
+        "establishment": "Lycée D’arsonval",
         "studentName": "Sabine MUKIRO-MANGARA",
         "birthDate": "2008-07-25",
         "level": "Seconde",
@@ -6230,7 +6226,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée d’Arsonval",
+        "establishment": "Lycée D’arsonval",
         "studentName": "Sarah TEMIME",
         "birthDate": "2008-08-23",
         "level": "Seconde",
@@ -6245,7 +6241,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée d’Arsonval",
+        "establishment": "Lycée D’arsonval",
         "studentName": "Swetha VENGADASSALAM",
         "birthDate": "2008-02-26",
         "level": "Seconde",
@@ -6260,7 +6256,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée d’Arsonval",
+        "establishment": "Lycée D’arsonval",
         "studentName": "Fiona QIU",
         "birthDate": "2007-10-01",
         "level": "Seconde",
@@ -6275,7 +6271,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée d’Arsonval",
+        "establishment": "Lycée D’arsonval",
         "studentName": "Loïc NICAISE",
         "birthDate": "2008-01-31",
         "level": "Seconde",
@@ -6290,7 +6286,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée d’Arsonval",
+        "establishment": "Lycée D’arsonval",
         "studentName": "Nathan LE MINH-BRIENS",
         "birthDate": "2008-05-01",
         "level": "Seconde",
@@ -6305,7 +6301,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée d’Arsonval",
+        "establishment": "Lycée D’arsonval",
         "studentName": "Jimmy PHAN THANH",
         "birthDate": "2008-03-10",
         "level": "Seconde",
@@ -6320,7 +6316,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée d’Arsonval",
+        "establishment": "Lycée D’arsonval",
         "studentName": "Yann BOURMALEAU",
         "birthDate": "2008-08-22",
         "level": "Seconde",
@@ -6335,7 +6331,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée d’Arsonval",
+        "establishment": "Lycée D’arsonval",
         "studentName": "Nicolas OZGULLU",
         "birthDate": "2008-02-12",
         "level": "Seconde",
@@ -6350,7 +6346,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée d’Arsonval",
+        "establishment": "Lycée D’arsonval",
         "studentName": "Artus VIGNE—ANNE",
         "birthDate": "2008-06-09",
         "level": "Seconde",
@@ -6365,7 +6361,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée d’Arsonval",
+        "establishment": "Lycée D’arsonval",
         "studentName": "Lilly POUGEON",
         "birthDate": "2008-06-05",
         "level": "Seconde",
@@ -6380,7 +6376,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée d’Arsonval",
+        "establishment": "Lycée D’arsonval",
         "studentName": "Hugo DAVID",
         "birthDate": "2008-09-18",
         "level": "Seconde",
@@ -6395,7 +6391,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée d’Arsonval",
+        "establishment": "Lycée D’arsonval",
         "studentName": "Axel JAFARY",
         "birthDate": "2008-11-06",
         "level": "Seconde",
@@ -6410,7 +6406,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée d’Arsonval",
+        "establishment": "Lycée D’arsonval",
         "studentName": "Loïs JEAN-MARIUS",
         "birthDate": "2008-07-27",
         "level": "Seconde",
@@ -6425,7 +6421,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée d’Arsonval",
+        "establishment": "Lycée D’arsonval",
         "studentName": "Arthur VIARD",
         "birthDate": "2009-10-23",
         "level": "Seconde",
@@ -6440,7 +6436,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Lycée d’Arsonval",
+        "establishment": "Lycée D’arsonval",
         "studentName": "Tom VOGL",
         "birthDate": "2008-12-03",
         "level": "Seconde",
@@ -6800,7 +6796,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LYC POLYV EDOUARD BRANLY",
+        "establishment": "Lyc Polyv Edouard Branly",
         "studentName": "Vincent CATTEAU",
         "birthDate": "2009-11-24",
         "level": "Seconde",
@@ -6815,7 +6811,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LYC POLYV EDOUARD BRANLY",
+        "establishment": "Lyc Polyv Edouard Branly",
         "studentName": "Sacha MAHIEU--OBIDZINSKI",
         "birthDate": "2008-09-21",
         "level": "Seconde",
@@ -6830,7 +6826,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LYC POLYV EDOUARD BRANLY",
+        "establishment": "Lyc Polyv Edouard Branly",
         "studentName": "Pierre GOSTIAUX",
         "birthDate": "2008-12-15",
         "level": "Seconde",
@@ -6845,7 +6841,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LYC POLYV EDOUARD BRANLY",
+        "establishment": "Lyc Polyv Edouard Branly",
         "studentName": "Manuel BALASTEGUI VILLEGAS",
         "birthDate": "2008-01-30",
         "level": "Seconde",
@@ -6860,7 +6856,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LYC POLYV EDOUARD BRANLY",
+        "establishment": "Lyc Polyv Edouard Branly",
         "studentName": "Alicia CORREIA ESTRADAS",
         "birthDate": "2008-11-16",
         "level": "Seconde",
@@ -6875,7 +6871,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LYC POLYV EDOUARD BRANLY",
+        "establishment": "Lyc Polyv Edouard Branly",
         "studentName": "Mélina RESET-GLEBA",
         "birthDate": "2008-04-11",
         "level": "Seconde",
@@ -6890,7 +6886,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LYC POLYV EDOUARD BRANLY",
+        "establishment": "Lyc Polyv Edouard Branly",
         "studentName": "Alban DE CAYEUX",
         "birthDate": "2008-10-06",
         "level": "Seconde",
@@ -6905,7 +6901,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LYC POLYV EDOUARD BRANLY",
+        "establishment": "Lyc Polyv Edouard Branly",
         "studentName": "Maxime DELORME",
         "birthDate": "2008-01-04",
         "level": "Seconde",
@@ -6920,7 +6916,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LYC POLYV EDOUARD BRANLY",
+        "establishment": "Lyc Polyv Edouard Branly",
         "studentName": "Charline LEMOING",
         "birthDate": "2008-12-28",
         "level": "Seconde",
@@ -6935,7 +6931,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LYC POLYV EDOUARD BRANLY",
+        "establishment": "Lyc Polyv Edouard Branly",
         "studentName": "Elyn HAMMACHI",
         "birthDate": "2009-03-13",
         "level": "Seconde",
@@ -6950,7 +6946,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LYC POLYV EDOUARD BRANLY",
+        "establishment": "Lyc Polyv Edouard Branly",
         "studentName": "Paul LAMARQUE",
         "birthDate": "2008-12-02",
         "level": "Seconde",
@@ -6965,7 +6961,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LYC POLYV EDOUARD BRANLY",
+        "establishment": "Lyc Polyv Edouard Branly",
         "studentName": "Clément TYRANOWICZ--AUDOUBERT",
         "birthDate": "2008-09-09",
         "level": "Seconde",
@@ -6980,7 +6976,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LYC POLYV EDOUARD BRANLY",
+        "establishment": "Lyc Polyv Edouard Branly",
         "studentName": "Neil NORTE",
         "birthDate": "2009-12-29",
         "level": "Seconde",
@@ -6995,7 +6991,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LYC POLYV EDOUARD BRANLY",
+        "establishment": "Lyc Polyv Edouard Branly",
         "studentName": "Ivy LE MOAL",
         "birthDate": "2008-01-07",
         "level": "Seconde",
@@ -7010,7 +7006,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LYC POLYV EDOUARD BRANLY",
+        "establishment": "Lyc Polyv Edouard Branly",
         "studentName": "Farah CHERIF",
         "birthDate": "2008-09-02",
         "level": "Seconde",
@@ -7025,7 +7021,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LYC POLYV EDOUARD BRANLY",
+        "establishment": "Lyc Polyv Edouard Branly",
         "studentName": "Naël HECHAM",
         "birthDate": "2008-02-15",
         "level": "Seconde",
@@ -7040,7 +7036,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LYC POLYV EDOUARD BRANLY",
+        "establishment": "Lyc Polyv Edouard Branly",
         "studentName": "Esther ZAVAGNO",
         "birthDate": "2008-07-08",
         "level": "Seconde",
@@ -7055,7 +7051,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LYC POLYV EDOUARD BRANLY",
+        "establishment": "Lyc Polyv Edouard Branly",
         "studentName": "Meredith ZAVAGNO",
         "birthDate": "2008-07-08",
         "level": "Seconde",
@@ -7070,7 +7066,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LYC POLYV EDOUARD BRANLY",
+        "establishment": "Lyc Polyv Edouard Branly",
         "studentName": "Maud UNMAR",
         "birthDate": "2008-10-16",
         "level": "Seconde",
@@ -7085,7 +7081,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LYC POLYV EDOUARD BRANLY",
+        "establishment": "Lyc Polyv Edouard Branly",
         "studentName": "Sarah TROSSELLY",
         "birthDate": "2008-06-05",
         "level": "Seconde",
@@ -7160,7 +7156,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LYCEE GT ROMAIN ROLLAND  IVRY SUR SEINE",
+        "establishment": "Lycee Gt romain Rolland  Ivry Sur Seine",
         "studentName": "Olga BOUGON",
         "birthDate": "2008-07-25",
         "level": "Seconde",
@@ -7175,7 +7171,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LYCEE GT ROMAIN ROLLAND  IVRY SUR SEINE",
+        "establishment": "Lycee Gt romain Rolland  Ivry Sur Seine",
         "studentName": "Malene AVRIL",
         "birthDate": "2009-04-18",
         "level": "Seconde",
@@ -7190,7 +7186,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LYCEE GT ROMAIN ROLLAND  IVRY SUR SEINE",
+        "establishment": "Lycee Gt romain Rolland  Ivry Sur Seine",
         "studentName": "Sébastien SIEU",
         "birthDate": "2008-11-13",
         "level": "Seconde",
@@ -7205,7 +7201,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LYCEE GT ROMAIN ROLLAND  IVRY SUR SEINE",
+        "establishment": "Lycee Gt romain Rolland  Ivry Sur Seine",
         "studentName": "Louise-Gabrielle DELAGE",
         "birthDate": "2008-08-25",
         "level": "Seconde",
@@ -7220,7 +7216,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LYCEE GT ROMAIN ROLLAND  IVRY SUR SEINE",
+        "establishment": "Lycee Gt romain Rolland  Ivry Sur Seine",
         "studentName": "Bouchrati DJOUMOI",
         "birthDate": "2008-10-06",
         "level": "Seconde",
@@ -7235,7 +7231,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LYCEE GT ROMAIN ROLLAND  IVRY SUR SEINE",
+        "establishment": "Lycee Gt romain Rolland  Ivry Sur Seine",
         "studentName": "Nathan LIN",
         "birthDate": "2008-04-03",
         "level": "Seconde",
@@ -7250,7 +7246,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LYCEE GT ROMAIN ROLLAND  IVRY SUR SEINE",
+        "establishment": "Lycee Gt romain Rolland  Ivry Sur Seine",
         "studentName": "Anna WONGSAWAT",
         "birthDate": "2008-10-09",
         "level": "Seconde",
@@ -7265,7 +7261,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LYCEE GT ROMAIN ROLLAND  IVRY SUR SEINE",
+        "establishment": "Lycee Gt romain Rolland  Ivry Sur Seine",
         "studentName": "Sérine BOUNAB",
         "birthDate": "2008-03-09",
         "level": "Seconde",
@@ -7280,7 +7276,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LYCEE GT ROMAIN ROLLAND  IVRY SUR SEINE",
+        "establishment": "Lycee Gt romain Rolland  Ivry Sur Seine",
         "studentName": "Natalia RISCANEVO CABALLERO",
         "birthDate": "2008-02-11",
         "level": "Seconde",
@@ -7295,7 +7291,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LYCEE GT ROMAIN ROLLAND  IVRY SUR SEINE",
+        "establishment": "Lycee Gt romain Rolland  Ivry Sur Seine",
         "studentName": "Tadeusz WOZNICA",
         "birthDate": "2008-04-18",
         "level": "Seconde",
@@ -7310,7 +7306,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO Antoine de Saint-Exupéry",
+        "establishment": "Lpo Antoine De Saint-exupéry",
         "studentName": "Anthony CHEN",
         "birthDate": "2008-05-03",
         "level": "Seconde",
@@ -7325,7 +7321,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO Antoine de Saint-Exupéry",
+        "establishment": "Lpo Antoine De Saint-exupéry",
         "studentName": "Esteban GERARD-RUIZ",
         "birthDate": "2008-12-16",
         "level": "Seconde",
@@ -7340,7 +7336,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO Antoine de Saint-Exupéry",
+        "establishment": "Lpo Antoine De Saint-exupéry",
         "studentName": "Mathis JOUBREL",
         "birthDate": "2008-09-23",
         "level": "Seconde",
@@ -7355,7 +7351,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO Antoine de Saint-Exupéry",
+        "establishment": "Lpo Antoine De Saint-exupéry",
         "studentName": "Toufik ALI-AHMED",
         "birthDate": "2008-02-10",
         "level": "Seconde",
@@ -7370,7 +7366,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO Antoine de Saint-Exupéry",
+        "establishment": "Lpo Antoine De Saint-exupéry",
         "studentName": "Maël HONORAT",
         "birthDate": "2008-04-02",
         "level": "Seconde",
@@ -7385,7 +7381,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO Antoine de Saint-Exupéry",
+        "establishment": "Lpo Antoine De Saint-exupéry",
         "studentName": "Issa HUSSAIN",
         "birthDate": "2008-10-21",
         "level": "Seconde",
@@ -7400,7 +7396,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO Antoine de Saint-Exupéry",
+        "establishment": "Lpo Antoine De Saint-exupéry",
         "studentName": "Nassim LABED",
         "birthDate": "2008-03-02",
         "level": "Seconde",
@@ -7415,7 +7411,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO Antoine de Saint-Exupéry",
+        "establishment": "Lpo Antoine De Saint-exupéry",
         "studentName": "Espérance BILONGO BWEYA",
         "birthDate": "2008-10-21",
         "level": "Seconde",
@@ -7430,7 +7426,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO Antoine de Saint-Exupéry",
+        "establishment": "Lpo Antoine De Saint-exupéry",
         "studentName": "William CHEN",
         "birthDate": "2008-09-15",
         "level": "Seconde",
@@ -7445,7 +7441,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO Antoine de Saint-Exupéry",
+        "establishment": "Lpo Antoine De Saint-exupéry",
         "studentName": "Assa KORERA",
         "birthDate": "2008-08-31",
         "level": "Seconde",
@@ -7460,7 +7456,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO Antoine de Saint-Exupéry",
+        "establishment": "Lpo Antoine De Saint-exupéry",
         "studentName": "Mathis SOULIER",
         "birthDate": "2008-02-16",
         "level": "Seconde",
@@ -7475,7 +7471,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO Antoine de Saint-Exupéry",
+        "establishment": "Lpo Antoine De Saint-exupéry",
         "studentName": "Marwa MECHRI",
         "birthDate": "2007-03-25",
         "level": "Seconde",
@@ -7490,7 +7486,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO Antoine de Saint-Exupéry",
+        "establishment": "Lpo Antoine De Saint-exupéry",
         "studentName": "Aya RABHI",
         "birthDate": "2007-03-13",
         "level": "Seconde",
@@ -7505,7 +7501,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO Antoine de Saint-Exupéry",
+        "establishment": "Lpo Antoine De Saint-exupéry",
         "studentName": "Léonie RINALDI",
         "birthDate": "2008-02-15",
         "level": "Seconde",
@@ -7520,7 +7516,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO Antoine de Saint-Exupéry",
+        "establishment": "Lpo Antoine De Saint-exupéry",
         "studentName": "Shayma LICER",
         "birthDate": "2008-07-27",
         "level": "Seconde",
@@ -7535,7 +7531,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO Antoine de Saint-Exupéry",
+        "establishment": "Lpo Antoine De Saint-exupéry",
         "studentName": "Tasnime-Besna MOUHOUB",
         "birthDate": "2008-06-25",
         "level": "Seconde",
@@ -7550,7 +7546,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO Antoine de Saint-Exupéry",
+        "establishment": "Lpo Antoine De Saint-exupéry",
         "studentName": "Ghita MOUSSALY",
         "birthDate": "2008-07-03",
         "level": "Seconde",
@@ -7565,7 +7561,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO Antoine de Saint-Exupéry",
+        "establishment": "Lpo Antoine De Saint-exupéry",
         "studentName": "Jessika POLONIE",
         "birthDate": "2008-04-17",
         "level": "Seconde",
@@ -7580,7 +7576,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO Antoine de Saint-Exupéry",
+        "establishment": "Lpo Antoine De Saint-exupéry",
         "studentName": "Sara FAZAL",
         "birthDate": "2008-01-12",
         "level": "Seconde",
@@ -7595,7 +7591,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO Antoine de Saint-Exupéry",
+        "establishment": "Lpo Antoine De Saint-exupéry",
         "studentName": "Johanna HELLA",
         "birthDate": "2008-01-24",
         "level": "Seconde",
@@ -7610,7 +7606,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO Antoine de Saint-Exupéry",
+        "establishment": "Lpo Antoine De Saint-exupéry",
         "studentName": "Hong Van LAM",
         "birthDate": "2008-01-11",
         "level": "Seconde",
@@ -7625,7 +7621,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO Antoine de Saint-Exupéry",
+        "establishment": "Lpo Antoine De Saint-exupéry",
         "studentName": "Amandine REN",
         "birthDate": "2008-10-11",
         "level": "Seconde",
@@ -7640,7 +7636,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO Antoine de Saint-Exupéry",
+        "establishment": "Lpo Antoine De Saint-exupéry",
         "studentName": "Lenny AKUESON",
         "birthDate": "2008-04-03",
         "level": "Seconde",
@@ -7655,7 +7651,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO Antoine de Saint-Exupéry",
+        "establishment": "Lpo Antoine De Saint-exupéry",
         "studentName": "Théo HACHMI",
         "birthDate": "2008-12-17",
         "level": "Seconde",
@@ -7670,7 +7666,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO Antoine de Saint-Exupéry",
+        "establishment": "Lpo Antoine De Saint-exupéry",
         "studentName": "Evan STEC",
         "birthDate": "2008-05-27",
         "level": "Seconde",
@@ -7685,7 +7681,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "LPO Antoine de Saint-Exupéry",
+        "establishment": "Lpo Antoine De Saint-exupéry",
         "studentName": "Charaf YADI",
         "birthDate": "2008-11-30",
         "level": "Seconde",
@@ -7700,7 +7696,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE INTERNATIONAL DE L'EST PARISIEN",
+        "establishment": "Lycee International De L'est Parisien",
         "studentName": "Ilyes BADJI",
         "birthDate": "2008-03-14",
         "level": "Seconde",
@@ -7715,7 +7711,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE INTERNATIONAL DE L'EST PARISIEN",
+        "establishment": "Lycee International De L'est Parisien",
         "studentName": "Massyl AITOUAILI",
         "birthDate": "2008-04-02",
         "level": "Seconde",
@@ -7730,7 +7726,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE INTERNATIONAL DE L'EST PARISIEN",
+        "establishment": "Lycee International De L'est Parisien",
         "studentName": "Stéphane PAN",
         "birthDate": "2008-01-11",
         "level": "Seconde",
@@ -7745,7 +7741,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE INTERNATIONAL DE L'EST PARISIEN",
+        "establishment": "Lycee International De L'est Parisien",
         "studentName": "Hélène KANOUTE",
         "birthDate": "2008-08-17",
         "level": "Seconde",
@@ -7760,7 +7756,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE INTERNATIONAL DE L'EST PARISIEN",
+        "establishment": "Lycee International De L'est Parisien",
         "studentName": "Maram BHIRI",
         "birthDate": "2008-07-12",
         "level": "Seconde",
@@ -7775,7 +7771,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE INTERNATIONAL DE L'EST PARISIEN",
+        "establishment": "Lycee International De L'est Parisien",
         "studentName": "Simon CHENG",
         "birthDate": "2008-08-31",
         "level": "Seconde",
@@ -7790,7 +7786,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE INTERNATIONAL DE L'EST PARISIEN",
+        "establishment": "Lycee International De L'est Parisien",
         "studentName": "Victor GE",
         "birthDate": "2008-01-09",
         "level": "Seconde",
@@ -7805,7 +7801,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE INTERNATIONAL DE L'EST PARISIEN",
+        "establishment": "Lycee International De L'est Parisien",
         "studentName": "Mayssa FARHOUD",
         "birthDate": "2008-10-22",
         "level": "Seconde",
@@ -7820,7 +7816,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE INTERNATIONAL DE L'EST PARISIEN",
+        "establishment": "Lycee International De L'est Parisien",
         "studentName": "Aurélien BOUILON",
         "birthDate": "2008-09-06",
         "level": "Seconde",
@@ -7835,7 +7831,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE INTERNATIONAL DE L'EST PARISIEN",
+        "establishment": "Lycee International De L'est Parisien",
         "studentName": "Sacha EWENCZYK",
         "birthDate": "2009-06-05",
         "level": "Seconde",
@@ -7850,7 +7846,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE INTERNATIONAL DE L'EST PARISIEN",
+        "establishment": "Lycee International De L'est Parisien",
         "studentName": "Kyllian LIM",
         "birthDate": "2008-05-01",
         "level": "Seconde",
@@ -7865,7 +7861,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE INTERNATIONAL DE L'EST PARISIEN",
+        "establishment": "Lycee International De L'est Parisien",
         "studentName": "Roxane POPOVITCH",
         "birthDate": "2008-11-10",
         "level": "Seconde",
@@ -7880,7 +7876,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE INTERNATIONAL DE L'EST PARISIEN",
+        "establishment": "Lycee International De L'est Parisien",
         "studentName": "Dich Nhan NGUYEN",
         "birthDate": "2008-06-15",
         "level": "Seconde",
@@ -7895,7 +7891,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE INTERNATIONAL DE L'EST PARISIEN",
+        "establishment": "Lycee International De L'est Parisien",
         "studentName": "Julien PHAM",
         "birthDate": "2008-09-11",
         "level": "Seconde",
@@ -7910,7 +7906,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE INTERNATIONAL DE L'EST PARISIEN",
+        "establishment": "Lycee International De L'est Parisien",
         "studentName": "Imran MOHAMMED",
         "birthDate": "2008-01-25",
         "level": "Seconde",
@@ -7925,7 +7921,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE INTERNATIONAL DE L'EST PARISIEN",
+        "establishment": "Lycee International De L'est Parisien",
         "studentName": "Nadal HAJJAR",
         "birthDate": "2008-05-31",
         "level": "Seconde",
@@ -7940,7 +7936,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE INTERNATIONAL DE L'EST PARISIEN",
+        "establishment": "Lycee International De L'est Parisien",
         "studentName": "Keerthik NADESWARAN",
         "birthDate": "2008-10-20",
         "level": "Seconde",
@@ -7955,7 +7951,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE INTERNATIONAL DE L'EST PARISIEN",
+        "establishment": "Lycee International De L'est Parisien",
         "studentName": "Kelly REN",
         "birthDate": "2008-04-24",
         "level": "Seconde",
@@ -7970,7 +7966,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE INTERNATIONAL DE L'EST PARISIEN",
+        "establishment": "Lycee International De L'est Parisien",
         "studentName": "Chloe MA",
         "birthDate": "2008-06-02",
         "level": "Seconde",
@@ -7985,7 +7981,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE INTERNATIONAL DE L'EST PARISIEN",
+        "establishment": "Lycee International De L'est Parisien",
         "studentName": "Marius RAY",
         "birthDate": "2008-04-22",
         "level": "Seconde",
@@ -8000,7 +7996,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE SAINT GERMAIN",
+        "establishment": "Lycee Saint Germain",
         "studentName": "Sai ARAVINTHAN",
         "birthDate": "2008-05-15",
         "level": "Seconde",
@@ -8015,7 +8011,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE SAINT GERMAIN",
+        "establishment": "Lycee Saint Germain",
         "studentName": "Romain LU",
         "birthDate": "2008-09-29",
         "level": "Seconde",
@@ -8030,7 +8026,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE SAINT GERMAIN",
+        "establishment": "Lycee Saint Germain",
         "studentName": "Aakash SANTHIRARASA",
         "birthDate": "2008-12-11",
         "level": "Seconde",
@@ -8045,7 +8041,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE SAINT GERMAIN",
+        "establishment": "Lycee Saint Germain",
         "studentName": "Gajan SHANMUGARAJAH",
         "birthDate": "2008-03-14",
         "level": "Seconde",
@@ -8060,7 +8056,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE SAINT GERMAIN",
+        "establishment": "Lycee Saint Germain",
         "studentName": "Lina BASTIAN",
         "birthDate": "2008-10-13",
         "level": "Seconde",
@@ -8075,7 +8071,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE SAINT GERMAIN",
+        "establishment": "Lycee Saint Germain",
         "studentName": "Florina PACARD",
         "birthDate": "2008-03-07",
         "level": "Seconde",
@@ -8090,7 +8086,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE SAINT GERMAIN",
+        "establishment": "Lycee Saint Germain",
         "studentName": "Héloïse ROUSSELOT",
         "birthDate": "2008-08-20",
         "level": "Seconde",
@@ -8105,7 +8101,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE SAINT GERMAIN",
+        "establishment": "Lycee Saint Germain",
         "studentName": "Eva THOMAS-TRICAULT",
         "birthDate": "2008-03-04",
         "level": "Seconde",
@@ -8120,7 +8116,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE SAINT GERMAIN",
+        "establishment": "Lycee Saint Germain",
         "studentName": "Ilyes CARINI",
         "birthDate": "2009-08-22",
         "level": "Seconde",
@@ -8135,7 +8131,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE SAINT GERMAIN",
+        "establishment": "Lycee Saint Germain",
         "studentName": "Maksim KOSTIC",
         "birthDate": "2008-03-18",
         "level": "Seconde",
@@ -8150,7 +8146,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE SAINT GERMAIN",
+        "establishment": "Lycee Saint Germain",
         "studentName": "Timotéi NGUYEN DEZOUCHE",
         "birthDate": "2008-11-21",
         "level": "Seconde",
@@ -8165,7 +8161,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE SAINT GERMAIN",
+        "establishment": "Lycee Saint Germain",
         "studentName": "Kenz ROCA",
         "birthDate": "2008-06-25",
         "level": "Seconde",
@@ -8180,7 +8176,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE SAINT GERMAIN",
+        "establishment": "Lycee Saint Germain",
         "studentName": "Doryan CHAULET",
         "birthDate": "2008-09-23",
         "level": "Seconde",
@@ -8195,7 +8191,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE SAINT GERMAIN",
+        "establishment": "Lycee Saint Germain",
         "studentName": "Lily GUETTA-ASSELIN",
         "birthDate": "2008-12-13",
         "level": "Seconde",
@@ -8210,7 +8206,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE SAINT GERMAIN",
+        "establishment": "Lycee Saint Germain",
         "studentName": "Yani SAIBI",
         "birthDate": "2010-02-25",
         "level": "Seconde",
@@ -8225,7 +8221,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE SAINT GERMAIN",
+        "establishment": "Lycee Saint Germain",
         "studentName": "Léa CIVOLANI-GALLIX",
         "birthDate": "2008-03-07",
         "level": "Seconde",
@@ -8240,7 +8236,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE SAINT GERMAIN",
+        "establishment": "Lycee Saint Germain",
         "studentName": "Kévin LAGARDE",
         "birthDate": "2009-03-27",
         "level": "Seconde",
@@ -8255,7 +8251,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE SAINT GERMAIN",
+        "establishment": "Lycee Saint Germain",
         "studentName": "Lana JEVREMOVIC",
         "birthDate": "2008-08-11",
         "level": "Seconde",
@@ -8270,7 +8266,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE SAINT GERMAIN",
+        "establishment": "Lycee Saint Germain",
         "studentName": "Lilia KHALOUFI",
         "birthDate": "2008-08-10",
         "level": "Seconde",
@@ -8285,7 +8281,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE SAINT GERMAIN",
+        "establishment": "Lycee Saint Germain",
         "studentName": "Sara MILOSEVIC",
         "birthDate": "2008-04-14",
         "level": "Seconde",
@@ -8300,7 +8296,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE SAINT GERMAIN",
+        "establishment": "Lycee Saint Germain",
         "studentName": "Lina RIZKI",
         "birthDate": "2008-03-30",
         "level": "Seconde",
@@ -9260,7 +9256,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Paul Robert",
+        "establishment": "Lpo Paul Robert",
         "studentName": "Olivia TRUSZKOWSKI PUJOL",
         "birthDate": "2008-08-08",
         "level": "Seconde",
@@ -9275,7 +9271,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Paul Robert",
+        "establishment": "Lpo Paul Robert",
         "studentName": "Martial MORET BOSCH",
         "birthDate": "2008-06-17",
         "level": "Seconde",
@@ -9290,7 +9286,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Paul Robert",
+        "establishment": "Lpo Paul Robert",
         "studentName": "Gilman PAULICK NIELSEN",
         "birthDate": "2008-06-21",
         "level": "Seconde",
@@ -9305,7 +9301,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Paul Robert",
+        "establishment": "Lpo Paul Robert",
         "studentName": "Ismael SIMON",
         "birthDate": "2008-10-22",
         "level": "Seconde",
@@ -9320,7 +9316,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Paul Robert",
+        "establishment": "Lpo Paul Robert",
         "studentName": "Christophe ZHENG",
         "birthDate": "2008-06-01",
         "level": "Seconde",
@@ -9335,7 +9331,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Paul Robert",
+        "establishment": "Lpo Paul Robert",
         "studentName": "Noah VERDIER",
         "birthDate": "2008-10-25",
         "level": "Seconde",
@@ -9350,7 +9346,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Paul Robert",
+        "establishment": "Lpo Paul Robert",
         "studentName": "Alrick SALLOU",
         "birthDate": "2008-06-07",
         "level": "Seconde",
@@ -9365,7 +9361,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Paul Robert",
+        "establishment": "Lpo Paul Robert",
         "studentName": "Moammar ALAM",
         "birthDate": "2008-12-01",
         "level": "Seconde",
@@ -9380,7 +9376,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Paul Robert",
+        "establishment": "Lpo Paul Robert",
         "studentName": "Gaspard ALAUZEN",
         "birthDate": "2008-12-16",
         "level": "Seconde",
@@ -9395,7 +9391,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Paul Robert",
+        "establishment": "Lpo Paul Robert",
         "studentName": "Abel DE ABREU PEREIRA PERIA",
         "birthDate": "2008-10-31",
         "level": "Seconde",
@@ -9410,7 +9406,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Paul Robert",
+        "establishment": "Lpo Paul Robert",
         "studentName": "Adrien PLACES",
         "birthDate": "2008-09-22",
         "level": "Seconde",
@@ -9425,7 +9421,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Paul Robert",
+        "establishment": "Lpo Paul Robert",
         "studentName": "Rafael Florin DOBIE",
         "birthDate": "2008-03-18",
         "level": "Seconde",
@@ -9440,7 +9436,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Paul Robert",
+        "establishment": "Lpo Paul Robert",
         "studentName": "Charlie BODIN",
         "birthDate": "2008-05-15",
         "level": "Seconde",
@@ -9455,7 +9451,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Paul Robert",
+        "establishment": "Lpo Paul Robert",
         "studentName": "Valentin MARCHIONE",
         "birthDate": "2008-02-19",
         "level": "Seconde",
@@ -9470,7 +9466,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Paul Robert",
+        "establishment": "Lpo Paul Robert",
         "studentName": "Joy CANCAN",
         "birthDate": "2008-02-13",
         "level": "Seconde",
@@ -9485,7 +9481,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Paul Robert",
+        "establishment": "Lpo Paul Robert",
         "studentName": "Saniya SHEIKH",
         "birthDate": "2007-04-28",
         "level": "Seconde",
@@ -9500,7 +9496,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Paul Robert",
+        "establishment": "Lpo Paul Robert",
         "studentName": "Eloise XIE",
         "birthDate": "2007-12-26",
         "level": "Seconde",
@@ -9515,7 +9511,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Blaise Cendrars",
+        "establishment": "Lpo Blaise Cendrars",
         "studentName": "Akxshaya THAVARASA",
         "birthDate": "2008-04-02",
         "level": "Seconde",
@@ -9530,7 +9526,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Blaise Cendrars",
+        "establishment": "Lpo Blaise Cendrars",
         "studentName": "Flore VALENCE",
         "birthDate": "2008-10-24",
         "level": "Seconde",
@@ -9545,7 +9541,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Blaise Cendrars",
+        "establishment": "Lpo Blaise Cendrars",
         "studentName": "Ayngaran SOWNTHARARAJAN",
         "birthDate": "2008-04-25",
         "level": "Seconde",
@@ -9560,7 +9556,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Blaise Cendrars",
+        "establishment": "Lpo Blaise Cendrars",
         "studentName": "Hiba RAJIH",
         "birthDate": "2008-12-30",
         "level": "Seconde",
@@ -9575,7 +9571,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Blaise Cendrars",
+        "establishment": "Lpo Blaise Cendrars",
         "studentName": "Celya BAHMED",
         "birthDate": "2008-06-30",
         "level": "Seconde",
@@ -9590,7 +9586,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Blaise Cendrars",
+        "establishment": "Lpo Blaise Cendrars",
         "studentName": "Camélia BOULZAZENE",
         "birthDate": "2008-12-31",
         "level": "Seconde",
@@ -9605,7 +9601,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Blaise Cendrars",
+        "establishment": "Lpo Blaise Cendrars",
         "studentName": "Curtis TUDOR",
         "birthDate": "2008-04-25",
         "level": "Seconde",
@@ -9620,7 +9616,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Blaise Cendrars",
+        "establishment": "Lpo Blaise Cendrars",
         "studentName": "Melek DEMIRASLAN",
         "birthDate": "2008-07-27",
         "level": "Seconde",
@@ -9635,7 +9631,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Blaise Cendrars",
+        "establishment": "Lpo Blaise Cendrars",
         "studentName": "Romaissae ABDI KACHOUR",
         "birthDate": "2008-09-18",
         "level": "Seconde",
@@ -9650,7 +9646,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Blaise Cendrars",
+        "establishment": "Lpo Blaise Cendrars",
         "studentName": "Shiloh Eugenie NDESEKE MUDJO",
         "birthDate": "2008-10-02",
         "level": "Seconde",
@@ -9665,7 +9661,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Blaise Cendrars",
+        "establishment": "Lpo Blaise Cendrars",
         "studentName": "Pounidha SINGARAVELAN",
         "birthDate": "2008-12-17",
         "level": "Seconde",
@@ -9680,7 +9676,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Blaise Cendrars",
+        "establishment": "Lpo Blaise Cendrars",
         "studentName": "Kouloud BEN HELAL",
         "birthDate": "2008-01-30",
         "level": "Seconde",
@@ -9695,7 +9691,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Blaise Cendrars",
+        "establishment": "Lpo Blaise Cendrars",
         "studentName": "Kristina SUVIRA",
         "birthDate": "2008-02-11",
         "level": "Seconde",
@@ -9710,7 +9706,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Blaise Cendrars",
+        "establishment": "Lpo Blaise Cendrars",
         "studentName": "Wejdene CHAMKHI",
         "birthDate": "2007-10-09",
         "level": "Seconde",
@@ -9725,7 +9721,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Blaise Cendrars",
+        "establishment": "Lpo Blaise Cendrars",
         "studentName": "Mélina HAMRANI",
         "birthDate": "2009-05-20",
         "level": "Seconde",
@@ -9740,7 +9736,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Blaise Cendrars",
+        "establishment": "Lpo Blaise Cendrars",
         "studentName": "Céléna KEBAILI",
         "birthDate": "2008-03-21",
         "level": "Seconde",
@@ -9755,7 +9751,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Blaise Cendrars",
+        "establishment": "Lpo Blaise Cendrars",
         "studentName": "Molka LOUATI",
         "birthDate": "2008-08-13",
         "level": "Seconde",
@@ -9770,7 +9766,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Blaise Cendrars",
+        "establishment": "Lpo Blaise Cendrars",
         "studentName": "Ceyda OZGUNEL",
         "birthDate": "2008-03-17",
         "level": "Seconde",
@@ -9785,7 +9781,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Blaise Cendrars",
+        "establishment": "Lpo Blaise Cendrars",
         "studentName": "Nathanael ANYAMAH",
         "birthDate": "2008-12-25",
         "level": "Seconde",
@@ -9800,7 +9796,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Blaise Cendrars",
+        "establishment": "Lpo Blaise Cendrars",
         "studentName": "Mohamed Amine MASLAH",
         "birthDate": "2008-04-03",
         "level": "Seconde",
@@ -9815,7 +9811,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Blaise Cendrars",
+        "establishment": "Lpo Blaise Cendrars",
         "studentName": "Tyass MEDJKANE",
         "birthDate": "2008-06-20",
         "level": "Seconde",
@@ -9830,7 +9826,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LPO Blaise Cendrars",
+        "establishment": "Lpo Blaise Cendrars",
         "studentName": "Yacine YAKHLEF",
         "birthDate": "2008-01-07",
         "level": "Seconde",
@@ -9845,7 +9841,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCÉE POLYVALENT EVARISTE GALOIS",
+        "establishment": "Lycée Polyvalent Evariste Galois",
         "studentName": "RAPHAËL SERVANT",
         "birthDate": "2008-03-16",
         "level": "Seconde",
@@ -9860,7 +9856,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCÉE POLYVALENT EVARISTE GALOIS",
+        "establishment": "Lycée Polyvalent Evariste Galois",
         "studentName": "William BOUNSY",
         "birthDate": "2008-08-08",
         "level": "Seconde",
@@ -9875,7 +9871,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCÉE POLYVALENT EVARISTE GALOIS",
+        "establishment": "Lycée Polyvalent Evariste Galois",
         "studentName": "Hugo GREGET",
         "birthDate": "2008-06-26",
         "level": "Seconde",
@@ -9890,7 +9886,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCÉE POLYVALENT EVARISTE GALOIS",
+        "establishment": "Lycée Polyvalent Evariste Galois",
         "studentName": "Mathis HENNOUS",
         "birthDate": "2008-04-03",
         "level": "Seconde",
@@ -9905,7 +9901,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCÉE POLYVALENT EVARISTE GALOIS",
+        "establishment": "Lycée Polyvalent Evariste Galois",
         "studentName": "LIAM ROGER",
         "birthDate": "2008-04-30",
         "level": "Seconde",
@@ -9920,7 +9916,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCÉE POLYVALENT EVARISTE GALOIS",
+        "establishment": "Lycée Polyvalent Evariste Galois",
         "studentName": "MATHIEU GILARDET",
         "birthDate": "2008-01-27",
         "level": "Seconde",
@@ -9935,7 +9931,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCÉE POLYVALENT EVARISTE GALOIS",
+        "establishment": "Lycée Polyvalent Evariste Galois",
         "studentName": "MAXENCE HEUGA",
         "birthDate": "2008-05-08",
         "level": "Seconde",
@@ -9950,7 +9946,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCÉE POLYVALENT EVARISTE GALOIS",
+        "establishment": "Lycée Polyvalent Evariste Galois",
         "studentName": "GASPARD DEROUINEAU",
         "birthDate": "2008-03-26",
         "level": "Seconde",
@@ -9965,7 +9961,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCÉE POLYVALENT EVARISTE GALOIS",
+        "establishment": "Lycée Polyvalent Evariste Galois",
         "studentName": "MANON JACQUIER",
         "birthDate": "2008-08-02",
         "level": "Seconde",
@@ -9980,7 +9976,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCÉE POLYVALENT EVARISTE GALOIS",
+        "establishment": "Lycée Polyvalent Evariste Galois",
         "studentName": "Tristan HAEZEBAUT",
         "birthDate": "2008-07-21",
         "level": "Seconde",
@@ -9995,7 +9991,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCÉE POLYVALENT EVARISTE GALOIS",
+        "establishment": "Lycée Polyvalent Evariste Galois",
         "studentName": "TIMOTHÉE DRAPIER",
         "birthDate": "2008-11-24",
         "level": "Seconde",
@@ -10010,7 +10006,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCÉE POLYVALENT EVARISTE GALOIS",
+        "establishment": "Lycée Polyvalent Evariste Galois",
         "studentName": "INDHI KOK",
         "birthDate": "2008-10-23",
         "level": "Seconde",
@@ -10025,7 +10021,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCÉE POLYVALENT EVARISTE GALOIS",
+        "establishment": "Lycée Polyvalent Evariste Galois",
         "studentName": "MAELYS HADDADENE",
         "birthDate": "2008-10-02",
         "level": "Seconde",
@@ -10040,7 +10036,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCÉE POLYVALENT EVARISTE GALOIS",
+        "establishment": "Lycée Polyvalent Evariste Galois",
         "studentName": "ELISSA FLEURISSON",
         "birthDate": "2008-04-10",
         "level": "Seconde",
@@ -10055,7 +10051,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCÉE POLYVALENT EVARISTE GALOIS",
+        "establishment": "Lycée Polyvalent Evariste Galois",
         "studentName": "BAYANE GHEGHISSI",
         "birthDate": "2007-02-28",
         "level": "Seconde",
@@ -10070,7 +10066,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCÉE POLYVALENT EVARISTE GALOIS",
+        "establishment": "Lycée Polyvalent Evariste Galois",
         "studentName": "CHEDLIA TELMOUDI",
         "birthDate": "2008-04-05",
         "level": "Seconde",
@@ -10085,7 +10081,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCÉE POLYVALENT EVARISTE GALOIS",
+        "establishment": "Lycée Polyvalent Evariste Galois",
         "studentName": "JULIE MARTHE-ROSE",
         "birthDate": "2008-09-24",
         "level": "Seconde",
@@ -10100,7 +10096,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCÉE POLYVALENT EVARISTE GALOIS",
+        "establishment": "Lycée Polyvalent Evariste Galois",
         "studentName": "Axel DEPREZ",
         "birthDate": "2009-07-17",
         "level": "Seconde",
@@ -10115,7 +10111,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCÉE POLYVALENT EVARISTE GALOIS",
+        "establishment": "Lycée Polyvalent Evariste Galois",
         "studentName": "Therayukvitou SAMET",
         "birthDate": "2008-09-10",
         "level": "Seconde",
@@ -10130,7 +10126,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCÉE POLYVALENT EVARISTE GALOIS",
+        "establishment": "Lycée Polyvalent Evariste Galois",
         "studentName": "Elsa SENECHAL",
         "birthDate": "2008-02-15",
         "level": "Seconde",
@@ -10145,7 +10141,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCÉE POLYVALENT EVARISTE GALOIS",
+        "establishment": "Lycée Polyvalent Evariste Galois",
         "studentName": "Maxime WANG",
         "birthDate": "2008-04-23",
         "level": "Seconde",
@@ -10310,7 +10306,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Florian DELMONT",
         "birthDate": "2008-11-21",
         "level": "Seconde",
@@ -10325,7 +10321,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Alexandre LEMAIRE",
         "birthDate": "2008-10-29",
         "level": "Seconde",
@@ -10340,7 +10336,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Gaspard LEPERE",
         "birthDate": "2008-04-19",
         "level": "Seconde",
@@ -10355,7 +10351,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Eva MAYEUX",
         "birthDate": "2008-11-21",
         "level": "Seconde",
@@ -10370,7 +10366,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Victor DOLLEZ-IBTATEN",
         "birthDate": "2008-11-03",
         "level": "Seconde",
@@ -10385,7 +10381,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Elsa JOURDE",
         "birthDate": "2008-12-26",
         "level": "Seconde",
@@ -10400,7 +10396,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Marion LAFORGE",
         "birthDate": "2008-03-04",
         "level": "Seconde",
@@ -10415,7 +10411,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Seydina NIANG",
         "birthDate": "2008-10-13",
         "level": "Seconde",
@@ -10430,7 +10426,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Anna FROHLIN",
         "birthDate": "2008-12-23",
         "level": "Seconde",
@@ -10445,7 +10441,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Nathan MANUEL",
         "birthDate": "2008-08-30",
         "level": "Seconde",
@@ -10460,7 +10456,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Nolan NGUYEN",
         "birthDate": "2008-07-08",
         "level": "Seconde",
@@ -10475,7 +10471,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Antoine TREVISIOL",
         "birthDate": "2009-11-17",
         "level": "Seconde",
@@ -10490,7 +10486,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Philomène CAPRIO",
         "birthDate": "2008-08-09",
         "level": "Seconde",
@@ -10505,7 +10501,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Adam EROUALEN",
         "birthDate": "2008-07-14",
         "level": "Seconde",
@@ -10520,7 +10516,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Nathan LEMERAY",
         "birthDate": "2009-04-30",
         "level": "Seconde",
@@ -10535,7 +10531,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Lou VESCHAMBRES",
         "birthDate": "2008-01-21",
         "level": "Seconde",
@@ -10550,7 +10546,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Patrick ADDISON",
         "birthDate": "2008-10-16",
         "level": "Seconde",
@@ -10565,7 +10561,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Kévin CHAO",
         "birthDate": "2009-07-27",
         "level": "Seconde",
@@ -10580,7 +10576,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Anaïs LO",
         "birthDate": "2008-08-05",
         "level": "Seconde",
@@ -10595,7 +10591,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Agathe SCAMARONI",
         "birthDate": "2009-10-21",
         "level": "Seconde",
@@ -10610,7 +10606,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Clémence BATIFOULIER",
         "birthDate": "2008-05-27",
         "level": "Seconde",
@@ -10625,7 +10621,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Clara BRAULT",
         "birthDate": "2008-03-20",
         "level": "Seconde",
@@ -10640,7 +10636,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Loann PRUDENT",
         "birthDate": "2008-06-13",
         "level": "Seconde",
@@ -10655,7 +10651,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Sarah TRICOLORE",
         "birthDate": "2008-01-27",
         "level": "Seconde",
@@ -10670,7 +10666,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Émeline NEVEU",
         "birthDate": "2008-11-09",
         "level": "Seconde",
@@ -10685,7 +10681,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Robin SCHULLER",
         "birthDate": "2008-08-22",
         "level": "Seconde",
@@ -10700,7 +10696,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Lucie COROLLEUR",
         "birthDate": "2008-02-26",
         "level": "Seconde",
@@ -10715,7 +10711,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Julie DUCHON",
         "birthDate": "2008-07-08",
         "level": "Seconde",
@@ -10730,7 +10726,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Sophie-Pagnarith HUOT",
         "birthDate": "2008-11-25",
         "level": "Seconde",
@@ -10745,7 +10741,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Maël YVETOT",
         "birthDate": "2008-01-21",
         "level": "Seconde",
@@ -10760,7 +10756,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Sarah AIT ABDELMALEK",
         "birthDate": "2008-04-06",
         "level": "Seconde",
@@ -10775,7 +10771,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Larbi AIT ABDELMALEK",
         "birthDate": "2008-04-06",
         "level": "Seconde",
@@ -10790,7 +10786,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Matt DOS REIS",
         "birthDate": "2008-05-08",
         "level": "Seconde",
@@ -10805,7 +10801,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Cédric THEPBOUAHEUANG",
         "birthDate": "2008-09-29",
         "level": "Seconde",
@@ -10820,7 +10816,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Sacha FIUZA",
         "birthDate": "2008-09-18",
         "level": "Seconde",
@@ -10835,7 +10831,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Saad KEHY",
         "birthDate": "2008-06-17",
         "level": "Seconde",
@@ -10850,7 +10846,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Rodrigue SOIGNEUX",
         "birthDate": "2008-07-02",
         "level": "Seconde",
@@ -10865,7 +10861,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Xavier AKPOLAT",
         "birthDate": "2008-12-29",
         "level": "Seconde",
@@ -10880,7 +10876,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Maxime BAGIAU",
         "birthDate": "2008-08-23",
         "level": "Seconde",
@@ -10895,7 +10891,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Alix UBA JOLIVET",
         "birthDate": "2008-04-03",
         "level": "Seconde",
@@ -10910,7 +10906,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Marie ANNESSER",
         "birthDate": "2008-09-17",
         "level": "Seconde",
@@ -10925,7 +10921,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Arthur ARBOUCHE",
         "birthDate": "2008-05-23",
         "level": "Seconde",
@@ -10940,7 +10936,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Léo DIOTALLEVI",
         "birthDate": "2008-03-31",
         "level": "Seconde",
@@ -10955,7 +10951,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Françoise CABRINI",
+        "establishment": "Lgt Françoise Cabrini",
         "studentName": "Noéline KOLNIK",
         "birthDate": "2008-09-18",
         "level": "Seconde",
@@ -10970,7 +10966,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "W.A.Mozart",
+        "establishment": "W.a.mozart",
         "studentName": "Issraa ANOUN",
         "birthDate": "2008-04-18",
         "level": "Seconde",
@@ -10985,7 +10981,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "W.A.Mozart",
+        "establishment": "W.a.mozart",
         "studentName": "Yasmine MAYOUFI",
         "birthDate": "2008-11-24",
         "level": "Seconde",
@@ -11000,7 +10996,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "W.A.Mozart",
+        "establishment": "W.a.mozart",
         "studentName": "Kenza MEGHERBI",
         "birthDate": "2008-05-29",
         "level": "Seconde",
@@ -11015,7 +11011,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "W.A.Mozart",
+        "establishment": "W.a.mozart",
         "studentName": "Racky DIALLO",
         "birthDate": "2008-01-10",
         "level": "Seconde",
@@ -11030,7 +11026,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "W.A.Mozart",
+        "establishment": "W.a.mozart",
         "studentName": "Shabinan ASOKKUMAR",
         "birthDate": "2008-10-20",
         "level": "Seconde",
@@ -11045,7 +11041,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "W.A.Mozart",
+        "establishment": "W.a.mozart",
         "studentName": "Arunaa KANTHALINGAM",
         "birthDate": "2008-01-18",
         "level": "Seconde",
@@ -11060,7 +11056,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "W.A.Mozart",
+        "establishment": "W.a.mozart",
         "studentName": "Sadjo Helle BA",
         "birthDate": "2008-10-19",
         "level": "Seconde",
@@ -11075,7 +11071,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "W.A.Mozart",
+        "establishment": "W.a.mozart",
         "studentName": "Kamelia TAAM",
         "birthDate": "2008-11-18",
         "level": "Seconde",
@@ -11090,7 +11086,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "W.A.Mozart",
+        "establishment": "W.a.mozart",
         "studentName": "Abitha NANTHAKUMAR",
         "birthDate": "2008-01-25",
         "level": "Seconde",
@@ -11105,7 +11101,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "W.A.Mozart",
+        "establishment": "W.a.mozart",
         "studentName": "Hope Maheva GANGA",
         "birthDate": "2008-05-01",
         "level": "Seconde",
@@ -11120,7 +11116,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "W.A.Mozart",
+        "establishment": "W.a.mozart",
         "studentName": "Manel HOUARI",
         "birthDate": "2008-02-12",
         "level": "Seconde",
@@ -11135,7 +11131,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "W.A.Mozart",
+        "establishment": "W.a.mozart",
         "studentName": "Jade PHAETON",
         "birthDate": "2009-02-04",
         "level": "Seconde",
@@ -11150,7 +11146,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "W.A.Mozart",
+        "establishment": "W.a.mozart",
         "studentName": "Marie POULAIN",
         "birthDate": "2009-01-23",
         "level": "Seconde",
@@ -11165,7 +11161,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "W.A.Mozart",
+        "establishment": "W.a.mozart",
         "studentName": "Asmaa EL BOUCHIKHI",
         "birthDate": "2008-02-07",
         "level": "Seconde",
@@ -11180,7 +11176,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "W.A.Mozart",
+        "establishment": "W.a.mozart",
         "studentName": "Palak KAUR",
         "birthDate": "2007-12-05",
         "level": "Seconde",
@@ -11195,7 +11191,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "W.A.Mozart",
+        "establishment": "W.a.mozart",
         "studentName": "Consiya ETHAYACONSLAS",
         "birthDate": "2007-03-13",
         "level": "Seconde",
@@ -11210,7 +11206,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "W.A.Mozart",
+        "establishment": "W.a.mozart",
         "studentName": "Shainah SUBRATTY",
         "birthDate": "2007-07-19",
         "level": "Seconde",
@@ -11225,7 +11221,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "W.A.Mozart",
+        "establishment": "W.a.mozart",
         "studentName": "Aysa AKTER",
         "birthDate": "2008-09-24",
         "level": "Seconde",
@@ -11240,7 +11236,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "W.A.Mozart",
+        "establishment": "W.a.mozart",
         "studentName": "Abdelnour RAMDANI",
         "birthDate": "2008-04-27",
         "level": "Seconde",
@@ -11255,7 +11251,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "W.A.Mozart",
+        "establishment": "W.a.mozart",
         "studentName": "Sharon JUDESON",
         "birthDate": "2008-06-18",
         "level": "Seconde",
@@ -11270,7 +11266,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "W.A.Mozart",
+        "establishment": "W.a.mozart",
         "studentName": "Said BENZIADI",
         "birthDate": "2008-04-01",
         "level": "Seconde",
@@ -11285,7 +11281,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "W.A.Mozart",
+        "establishment": "W.a.mozart",
         "studentName": "Ahmed CHOUCHANE",
         "birthDate": "2008-12-02",
         "level": "Seconde",
@@ -11300,7 +11296,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "W.A.Mozart",
+        "establishment": "W.a.mozart",
         "studentName": "Saijig SINGARAJAH",
         "birthDate": "2008-09-02",
         "level": "Seconde",
@@ -11315,7 +11311,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "W.A.Mozart",
+        "establishment": "W.a.mozart",
         "studentName": "Varshika SINNIAH",
         "birthDate": "2008-08-03",
         "level": "Seconde",
@@ -11330,7 +11326,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "W.A.Mozart",
+        "establishment": "W.a.mozart",
         "studentName": "Abyvarssaa SRI RANGANATHAN",
         "birthDate": "2008-02-12",
         "level": "Seconde",
@@ -11345,7 +11341,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Sofiane AISSAOUI",
         "birthDate": "2008-05-14",
         "level": "Seconde",
@@ -11360,7 +11356,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Gowrisudan GOWRISANKAR",
         "birthDate": "2008-03-09",
         "level": "Seconde",
@@ -11375,7 +11371,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Tharun THAYALARASAN",
         "birthDate": "2007-01-25",
         "level": "Seconde",
@@ -11390,7 +11386,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Nordine GUEDIM",
         "birthDate": "2008-10-16",
         "level": "Seconde",
@@ -11405,7 +11401,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Miraz NESELI",
         "birthDate": "2008-08-25",
         "level": "Seconde",
@@ -11420,7 +11416,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Amine AIT HAMMOU",
         "birthDate": "2005-10-27",
         "level": "Seconde",
@@ -11435,7 +11431,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Ziad BJOUJKOUM",
         "birthDate": "2008-07-10",
         "level": "Seconde",
@@ -11450,7 +11446,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Janani SIVATHEESWARAN",
         "birthDate": "2008-05-25",
         "level": "Seconde",
@@ -11465,7 +11461,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Dayaana ARUMUGAM",
         "birthDate": "2008-06-10",
         "level": "Seconde",
@@ -11480,7 +11476,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Ashvika SELVANATHAN",
         "birthDate": "2008-02-15",
         "level": "Seconde",
@@ -11495,7 +11491,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Karshini SUSIANTHAN",
         "birthDate": "2008-12-12",
         "level": "Seconde",
@@ -11510,7 +11506,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Reda BOUMOUD",
         "birthDate": "2008-08-19",
         "level": "Seconde",
@@ -11525,7 +11521,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Shantosh SUBRAMANIAM",
         "birthDate": "2008-06-26",
         "level": "Seconde",
@@ -11540,7 +11536,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Kévil CASTAING",
         "birthDate": "2008-06-15",
         "level": "Seconde",
@@ -11555,7 +11551,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Loan DAUVOIS",
         "birthDate": "2008-12-07",
         "level": "Seconde",
@@ -11570,7 +11566,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Célia CEN",
         "birthDate": "2008-07-14",
         "level": "Seconde",
@@ -11585,7 +11581,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Juliette YANG",
         "birthDate": "2008-06-14",
         "level": "Seconde",
@@ -11600,7 +11596,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Imade JAFER",
         "birthDate": "2008-03-02",
         "level": "Seconde",
@@ -11615,7 +11611,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Jeanne SUN",
         "birthDate": "2008-07-15",
         "level": "Seconde",
@@ -11630,7 +11626,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Léo-Paul CHEN",
         "birthDate": "2008-12-06",
         "level": "Seconde",
@@ -11645,7 +11641,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Brian DOOKHEE",
         "birthDate": "2008-08-12",
         "level": "Seconde",
@@ -11660,7 +11656,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Mikail MUTLU",
         "birthDate": "2008-10-03",
         "level": "Seconde",
@@ -11675,7 +11671,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Julien YU",
         "birthDate": "2008-03-05",
         "level": "Seconde",
@@ -11690,7 +11686,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Rayan GHORZI",
         "birthDate": "2008-07-24",
         "level": "Seconde",
@@ -11705,7 +11701,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Mehdi FOUZRI",
         "birthDate": "2008-01-22",
         "level": "Seconde",
@@ -11720,7 +11716,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "David AMALAKUMAR",
         "birthDate": "2008-02-20",
         "level": "Seconde",
@@ -11735,7 +11731,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Yassine BOUCHAKOUK",
         "birthDate": "2008-09-03",
         "level": "Seconde",
@@ -11750,7 +11746,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "All’lounya GILLES",
         "birthDate": "2009-03-06",
         "level": "Seconde",
@@ -11765,7 +11761,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Pryanka SINGH",
         "birthDate": "2008-11-15",
         "level": "Seconde",
@@ -11780,7 +11776,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Cécile SONG",
         "birthDate": "2008-05-11",
         "level": "Seconde",
@@ -11795,7 +11791,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Mickaël ZHENG",
         "birthDate": "2008-06-30",
         "level": "Seconde",
@@ -11810,7 +11806,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Miruthula KARUNAKARAN",
         "birthDate": "2007-12-01",
         "level": "Seconde",
@@ -11825,7 +11821,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Inès HUANG",
         "birthDate": "2008-05-30",
         "level": "Seconde",
@@ -11840,7 +11836,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Ajayprasath MURALEETHARAN",
         "birthDate": "2008-11-25",
         "level": "Seconde",
@@ -11855,7 +11851,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Abdallah OUNIS",
         "birthDate": "2008-03-06",
         "level": "Seconde",
@@ -11870,7 +11866,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Lorie WENG",
         "birthDate": "2007-11-27",
         "level": "Seconde",
@@ -11885,7 +11881,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Youssef KASSOU",
         "birthDate": "2008-09-03",
         "level": "Seconde",
@@ -11900,7 +11896,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Nitarshi SUTHARSAN",
         "birthDate": "2008-01-13",
         "level": "Seconde",
@@ -11915,7 +11911,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Nelly KOUADIO",
         "birthDate": "2008-11-17",
         "level": "Seconde",
@@ -11930,7 +11926,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Justine LIN",
         "birthDate": "2008-08-24",
         "level": "Seconde",
@@ -11945,7 +11941,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Victoriane BATANTU KUZONGILA",
         "birthDate": "2008-06-19",
         "level": "Seconde",
@@ -11960,7 +11956,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Pavilaashan VAVINTHIRAN",
         "birthDate": "2007-11-14",
         "level": "Seconde",
@@ -11975,7 +11971,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Mustapha KARIMI",
         "birthDate": "2008-05-28",
         "level": "Seconde",
@@ -11990,7 +11986,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Mesia MBALA DIASIVI",
         "birthDate": "2008-04-08",
         "level": "Seconde",
@@ -12005,7 +12001,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Nour RAGUED",
         "birthDate": "2008-06-12",
         "level": "Seconde",
@@ -12020,7 +12016,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Gurjot SINGH",
         "birthDate": "2008-12-02",
         "level": "Seconde",
@@ -12035,7 +12031,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Emma CHENG",
         "birthDate": "2007-03-28",
         "level": "Seconde",
@@ -12050,7 +12046,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Zahran Mohamad OOZEER",
         "birthDate": "2007-11-12",
         "level": "Seconde",
@@ -12065,7 +12061,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Kelly YE",
         "birthDate": "2008-08-07",
         "level": "Seconde",
@@ -12080,7 +12076,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Léane JOUTHAN",
         "birthDate": "2008-10-15",
         "level": "Seconde",
@@ -12095,7 +12091,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Firdaous BAKHTAOUI",
         "birthDate": "2008-11-14",
         "level": "Seconde",
@@ -12110,7 +12106,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Harani MANICKAVASAGAR",
         "birthDate": "2008-06-17",
         "level": "Seconde",
@@ -12125,7 +12121,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Marwa RAMDANI",
         "birthDate": "2008-12-04",
         "level": "Seconde",
@@ -12140,7 +12136,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Mohamed OUNIS",
         "birthDate": "2008-03-06",
         "level": "Seconde",
@@ -12155,7 +12151,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Danuksan SAJEENTHIRAN",
         "birthDate": "2008-07-05",
         "level": "Seconde",
@@ -12170,7 +12166,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Dina SAYED",
         "birthDate": "2008-09-24",
         "level": "Seconde",
@@ -12185,7 +12181,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Maellys MARION",
         "birthDate": "2008-09-26",
         "level": "Seconde",
@@ -12200,7 +12196,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Siwar DABABI",
         "birthDate": "2008-11-01",
         "level": "Seconde",
@@ -12215,7 +12211,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Idris AKEB",
         "birthDate": "2008-07-07",
         "level": "Seconde",
@@ -12230,7 +12226,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Loxmika KUGANESWARAN",
         "birthDate": "2008-06-01",
         "level": "Seconde",
@@ -12245,7 +12241,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Bilel ABAKOUY",
         "birthDate": "2008-03-05",
         "level": "Seconde",
@@ -12260,7 +12256,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Mehdi SEBBAGH",
         "birthDate": "2008-06-25",
         "level": "Seconde",
@@ -12275,7 +12271,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Lusmini KUGANESWARAN",
         "birthDate": "2008-06-01",
         "level": "Seconde",
@@ -12290,7 +12286,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Wakeel MUNGROO",
         "birthDate": "2008-02-06",
         "level": "Seconde",
@@ -12305,7 +12301,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Souhaila SALAH",
         "birthDate": "2007-07-26",
         "level": "Seconde",
@@ -12320,7 +12316,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Khadija DECHACHE",
         "birthDate": "2008-10-20",
         "level": "Seconde",
@@ -12335,7 +12331,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Sineth SIVABALAN",
         "birthDate": "2008-04-06",
         "level": "Seconde",
@@ -12350,7 +12346,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Ines SLIMANI",
         "birthDate": "2008-09-27",
         "level": "Seconde",
@@ -12365,7 +12361,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Piravina PREMANANTHAN",
         "birthDate": "2008-02-16",
         "level": "Seconde",
@@ -12380,7 +12376,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Aishenavi SKANTHARAJAH",
         "birthDate": "2008-01-30",
         "level": "Seconde",
@@ -12395,7 +12391,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Husam BOUKRA",
         "birthDate": "2008-06-23",
         "level": "Seconde",
@@ -12410,7 +12406,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Shirwani SUMAROO",
         "birthDate": "2006-03-14",
         "level": "Seconde",
@@ -12425,7 +12421,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Nureelif SIKYUREK",
         "birthDate": "2006-04-26",
         "level": "Seconde",
@@ -12440,7 +12436,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Ibrahim BAMBRA",
         "birthDate": "2008-04-20",
         "level": "Seconde",
@@ -12455,7 +12451,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Mathilde MOURY",
         "birthDate": "2008-02-01",
         "level": "Seconde",
@@ -12470,7 +12466,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Adam ZIDANE",
         "birthDate": "2008-08-10",
         "level": "Seconde",
@@ -12485,7 +12481,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Hamza ESSEN",
         "birthDate": "2008-06-18",
         "level": "Seconde",
@@ -12500,7 +12496,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYC GT LOUISE MICHEL",
+        "establishment": "Lyc Gt Louise Michel",
         "studentName": "Mohamed KOTE",
         "birthDate": "2008-10-14",
         "level": "Seconde",
@@ -12515,7 +12511,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "lycee Jean Rostand",
+        "establishment": "Lycee Jean Rostand",
         "studentName": "KRIS TOVIEKOU",
         "birthDate": "2008-05-05",
         "level": "Seconde",
@@ -12530,7 +12526,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "lycee Jean Rostand",
+        "establishment": "Lycee Jean Rostand",
         "studentName": "LEONEL TANKEU",
         "birthDate": "2008-09-17",
         "level": "Seconde",
@@ -12545,7 +12541,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "lycee Jean Rostand",
+        "establishment": "Lycee Jean Rostand",
         "studentName": "NELLYAH REIGNIEER",
         "birthDate": "2008-05-28",
         "level": "Seconde",
@@ -12560,7 +12556,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE BLANCHE DE CASTILLE VILLEMOMBLE",
+        "establishment": "Lycee Blanche De Castille Villemomble",
         "studentName": "Mathias CHABANOIS",
         "birthDate": "2009-10-22",
         "level": "Seconde",
@@ -12575,7 +12571,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE BLANCHE DE CASTILLE VILLEMOMBLE",
+        "establishment": "Lycee Blanche De Castille Villemomble",
         "studentName": "Edouard DA FONSECA",
         "birthDate": "2009-05-10",
         "level": "Seconde",
@@ -12590,7 +12586,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE BLANCHE DE CASTILLE VILLEMOMBLE",
+        "establishment": "Lycee Blanche De Castille Villemomble",
         "studentName": "Anjalie DEBARGE",
         "birthDate": "2009-01-11",
         "level": "Seconde",
@@ -12605,7 +12601,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE BLANCHE DE CASTILLE VILLEMOMBLE",
+        "establishment": "Lycee Blanche De Castille Villemomble",
         "studentName": "Corentin ENAULT",
         "birthDate": "2008-10-04",
         "level": "Seconde",
@@ -12620,7 +12616,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE BLANCHE DE CASTILLE VILLEMOMBLE",
+        "establishment": "Lycee Blanche De Castille Villemomble",
         "studentName": "Baptiste CORNU - DESTRE",
         "birthDate": "2008-09-03",
         "level": "Seconde",
@@ -12635,7 +12631,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE BLANCHE DE CASTILLE VILLEMOMBLE",
+        "establishment": "Lycee Blanche De Castille Villemomble",
         "studentName": "Noé COTTIN",
         "birthDate": "2008-12-11",
         "level": "Seconde",
@@ -12650,7 +12646,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE BLANCHE DE CASTILLE VILLEMOMBLE",
+        "establishment": "Lycee Blanche De Castille Villemomble",
         "studentName": "Shagana DHARUMANAYAGAM",
         "birthDate": "2008-02-17",
         "level": "Seconde",
@@ -12665,7 +12661,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE ESPERANCE",
+        "establishment": "Lycee Esperance",
         "studentName": "CECILE SAITO--LEROYER",
         "birthDate": "2009-12-28",
         "level": "Seconde",
@@ -12680,7 +12676,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE ESPERANCE",
+        "establishment": "Lycee Esperance",
         "studentName": "MATHILDE GRYZ",
         "birthDate": "2008-01-05",
         "level": "Seconde",
@@ -12695,7 +12691,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE ESPERANCE",
+        "establishment": "Lycee Esperance",
         "studentName": "AHMED DAOUD",
         "birthDate": "2008-03-08",
         "level": "Seconde",
@@ -12710,7 +12706,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE ESPERANCE",
+        "establishment": "Lycee Esperance",
         "studentName": "IULIA FINTA",
         "birthDate": "2008-07-07",
         "level": "Seconde",
@@ -12725,7 +12721,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE ESPERANCE",
+        "establishment": "Lycee Esperance",
         "studentName": "ANNE-LUCIE FOLY-TOULAN",
         "birthDate": "2008-01-21",
         "level": "Seconde",
@@ -12740,7 +12736,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE ESPERANCE",
+        "establishment": "Lycee Esperance",
         "studentName": "MAXIME GOMES",
         "birthDate": "2008-03-29",
         "level": "Seconde",
@@ -12755,7 +12751,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE ESPERANCE",
+        "establishment": "Lycee Esperance",
         "studentName": "ADRIEN BELLET",
         "birthDate": "2008-05-06",
         "level": "Seconde",
@@ -12770,7 +12766,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE ESPERANCE",
+        "establishment": "Lycee Esperance",
         "studentName": "LOUIS BOUCHERON",
         "birthDate": "2008-05-30",
         "level": "Seconde",
@@ -12785,7 +12781,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE ESPERANCE",
+        "establishment": "Lycee Esperance",
         "studentName": "UGO CAVEZZA",
         "birthDate": "2008-06-10",
         "level": "Seconde",
@@ -12800,7 +12796,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE ESPERANCE",
+        "establishment": "Lycee Esperance",
         "studentName": "SARUKES JUSTIN-SHURESKANTHAN",
         "birthDate": "2008-03-16",
         "level": "Seconde",
@@ -12815,7 +12811,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE ESPERANCE",
+        "establishment": "Lycee Esperance",
         "studentName": "BENJAMIN ALLOUCHERIE",
         "birthDate": "2008-10-13",
         "level": "Seconde",
@@ -13415,7 +13411,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Léonore IVANOV",
         "birthDate": "2008-12-11",
         "level": "Seconde",
@@ -13430,7 +13426,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Alix FLORIN",
         "birthDate": "2008-11-21",
         "level": "Seconde",
@@ -13445,7 +13441,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Sophie RUAS",
         "birthDate": "2008-10-03",
         "level": "Seconde",
@@ -13460,7 +13456,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Juliette FRAISSE",
         "birthDate": "2008-12-24",
         "level": "Seconde",
@@ -13475,7 +13471,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Claire THIRION",
         "birthDate": "2009-10-06",
         "level": "Seconde",
@@ -13490,7 +13486,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Madeleine DU TEILHET DE LAMOTHE",
         "birthDate": "2009-02-04",
         "level": "Seconde",
@@ -13505,7 +13501,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Katell EVEN",
         "birthDate": "2008-12-26",
         "level": "Seconde",
@@ -13520,7 +13516,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Inès OLLIVIER",
         "birthDate": "2008-07-24",
         "level": "Seconde",
@@ -13535,7 +13531,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Naïla ALLEK",
         "birthDate": "2008-03-14",
         "level": "Seconde",
@@ -13550,7 +13546,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Diane JESTIN-THOREL",
         "birthDate": "2008-08-22",
         "level": "Seconde",
@@ -13565,7 +13561,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Ambre LAMBERT-TOLEDANO",
         "birthDate": "2008-07-23",
         "level": "Seconde",
@@ -13580,7 +13576,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Charlotte DESPRES",
         "birthDate": "2008-05-06",
         "level": "Seconde",
@@ -13595,7 +13591,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Géraldine FOURY",
         "birthDate": "2008-04-20",
         "level": "Seconde",
@@ -13610,7 +13606,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Lyse LAIGLE--REGAD",
         "birthDate": "2008-09-30",
         "level": "Seconde",
@@ -13625,7 +13621,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Solène BERNIER",
         "birthDate": "2008-10-11",
         "level": "Seconde",
@@ -13640,7 +13636,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Louise MARIN",
         "birthDate": "2008-04-12",
         "level": "Seconde",
@@ -13655,7 +13651,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Alix WYBO",
         "birthDate": "2008-08-29",
         "level": "Seconde",
@@ -13670,7 +13666,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Marie-Line ESCOFFIER",
         "birthDate": "2008-02-19",
         "level": "Seconde",
@@ -13685,7 +13681,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Louise DUVERGER",
         "birthDate": "2008-03-05",
         "level": "Seconde",
@@ -13700,7 +13696,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Apolline HUYNH",
         "birthDate": "2008-09-12",
         "level": "Seconde",
@@ -13715,7 +13711,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Elise GUIRAUD",
         "birthDate": "2008-09-17",
         "level": "Seconde",
@@ -13730,7 +13726,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Marie-Amélie BLANCHARD",
         "birthDate": "2008-10-15",
         "level": "Seconde",
@@ -13745,7 +13741,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Jade HAKIKI",
         "birthDate": "2008-10-05",
         "level": "Seconde",
@@ -13760,7 +13756,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Oriane MAILLOT",
         "birthDate": "2009-04-05",
         "level": "Seconde",
@@ -13775,7 +13771,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Prudence GOUJON",
         "birthDate": "2009-07-11",
         "level": "Seconde",
@@ -13790,7 +13786,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Neïla DJADI",
         "birthDate": "2009-03-15",
         "level": "Seconde",
@@ -13805,7 +13801,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Guillemette TARIEL",
         "birthDate": "2008-02-24",
         "level": "Seconde",
@@ -13820,7 +13816,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Madeleine DE LABRETOIGNE DU MAZEL",
         "birthDate": "2009-02-25",
         "level": "Seconde",
@@ -13835,7 +13831,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Sixtine BOULANGER",
         "birthDate": "2008-09-29",
         "level": "Seconde",
@@ -13850,7 +13846,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Caroline NOUVIAN",
         "birthDate": "2008-09-19",
         "level": "Seconde",
@@ -13865,7 +13861,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Thaïs GALLINEAU",
         "birthDate": "2008-09-24",
         "level": "Seconde",
@@ -13880,7 +13876,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Juliette LADRAT",
         "birthDate": "2008-12-30",
         "level": "Seconde",
@@ -13895,7 +13891,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Marielle CARVAL",
         "birthDate": "2008-09-17",
         "level": "Seconde",
@@ -13910,7 +13906,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Adèle PERRIN",
         "birthDate": "2008-01-31",
         "level": "Seconde",
@@ -13925,7 +13921,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Kaneka DERRIENNIC",
         "birthDate": "2008-03-08",
         "level": "Seconde",
@@ -13940,7 +13936,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Alice ARMAND",
         "birthDate": "2008-05-16",
         "level": "Seconde",
@@ -13955,7 +13951,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Lise WALRAVE--LAGE",
         "birthDate": "2008-08-16",
         "level": "Seconde",
@@ -13970,7 +13966,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Eugénie DESVIGNES",
         "birthDate": "2008-11-23",
         "level": "Seconde",
@@ -13985,7 +13981,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Manel MOALIC BENHASSINE",
         "birthDate": "2008-06-23",
         "level": "Seconde",
@@ -14000,7 +13996,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Céleste BRIDENNE",
         "birthDate": "2008-09-02",
         "level": "Seconde",
@@ -14015,7 +14011,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Sara FORESTIER",
         "birthDate": "2008-03-15",
         "level": "Seconde",
@@ -14030,7 +14026,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Lilou LETORD",
         "birthDate": "2008-04-25",
         "level": "Seconde",
@@ -14045,7 +14041,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Sarah TOUIL",
         "birthDate": "2008-06-30",
         "level": "Seconde",
@@ -14060,7 +14056,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Inès TRAN--BOURVIC",
         "birthDate": "2008-04-15",
         "level": "Seconde",
@@ -14075,7 +14071,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Daphné CHRISTOPOULOS",
         "birthDate": "2008-05-04",
         "level": "Seconde",
@@ -14090,7 +14086,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Héloïse LÉTENDARD",
         "birthDate": "2008-10-23",
         "level": "Seconde",
@@ -14105,7 +14101,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Jeanne VALLAS",
         "birthDate": "2008-10-09",
         "level": "Seconde",
@@ -14120,7 +14116,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Juliette GROUD",
         "birthDate": "2008-02-04",
         "level": "Seconde",
@@ -14135,7 +14131,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Albane FOLSCHEID",
         "birthDate": "2009-02-22",
         "level": "Seconde",
@@ -14150,7 +14146,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Dorothée CAPDEVILLE",
         "birthDate": "2008-08-14",
         "level": "Seconde",
@@ -14165,7 +14161,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Adélaïde CATROUX",
         "birthDate": "2008-08-09",
         "level": "Seconde",
@@ -14180,7 +14176,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Alexia MASSERON",
         "birthDate": "2008-06-07",
         "level": "Seconde",
@@ -14195,7 +14191,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Marguerite BOUYÉ",
         "birthDate": "2008-12-31",
         "level": "Seconde",
@@ -14210,7 +14206,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Monia KHAKHAÏ",
         "birthDate": "2008-10-11",
         "level": "Seconde",
@@ -14225,7 +14221,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Sara BEYAZ",
         "birthDate": "2008-12-09",
         "level": "Seconde",
@@ -14240,7 +14236,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Marie LASSERRE DOS SANTOS",
         "birthDate": "2008-06-27",
         "level": "Seconde",
@@ -14255,7 +14251,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Léa-Boréalys GOURVES",
         "birthDate": "2008-09-12",
         "level": "Seconde",
@@ -14270,7 +14266,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Anaë BABOT",
         "birthDate": "2008-03-04",
         "level": "Seconde",
@@ -14285,7 +14281,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Géraldine MURPHY-GALIEVSKY",
         "birthDate": "2009-05-04",
         "level": "Seconde",
@@ -14300,7 +14296,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Béatrix MBAMBA",
         "birthDate": "2009-07-22",
         "level": "Seconde",
@@ -14315,7 +14311,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Agathe REVOL",
         "birthDate": "2008-08-20",
         "level": "Seconde",
@@ -14330,7 +14326,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LEGION D'HONNEUR",
+        "establishment": "Legion D'honneur",
         "studentName": "Pia JOIN-LAMBERT",
         "birthDate": "2009-01-06",
         "level": "Seconde",
@@ -14780,7 +14776,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Georges CLEMENCEAU",
+        "establishment": "Lgt Georges Clemenceau",
         "studentName": "Safaa YAHYA",
         "birthDate": "2008-02-12",
         "level": "Seconde",
@@ -14795,7 +14791,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Georges CLEMENCEAU",
+        "establishment": "Lgt Georges Clemenceau",
         "studentName": "Maxime LESAGE",
         "birthDate": "2008-03-27",
         "level": "Seconde",
@@ -14810,7 +14806,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Georges CLEMENCEAU",
+        "establishment": "Lgt Georges Clemenceau",
         "studentName": "Réussite D'Oracle MOUKILOU",
         "birthDate": "2007-03-28",
         "level": "Seconde",
@@ -14825,7 +14821,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Georges CLEMENCEAU",
+        "establishment": "Lgt Georges Clemenceau",
         "studentName": "Arthur VASSEUR",
         "birthDate": "2008-01-18",
         "level": "Seconde",
@@ -14840,7 +14836,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "Lycée AUGUSTE BLANQUI",
+        "establishment": "Lycée Auguste Blanqui",
         "studentName": "Issa CAMARA",
         "birthDate": "2008-01-16",
         "level": "Seconde",
@@ -14855,7 +14851,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "Lycée AUGUSTE BLANQUI",
+        "establishment": "Lycée Auguste Blanqui",
         "studentName": "Ahmed ABDOU",
         "birthDate": "2008-12-01",
         "level": "Seconde",
@@ -14870,7 +14866,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "Lycée AUGUSTE BLANQUI",
+        "establishment": "Lycée Auguste Blanqui",
         "studentName": "Maissae ADERGHAL",
         "birthDate": "2008-06-10",
         "level": "Seconde",
@@ -14885,7 +14881,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "Lycée AUGUSTE BLANQUI",
+        "establishment": "Lycée Auguste Blanqui",
         "studentName": "Eden RENOUF",
         "birthDate": "2008-04-21",
         "level": "Seconde",
@@ -14900,7 +14896,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "Lycée AUGUSTE BLANQUI",
+        "establishment": "Lycée Auguste Blanqui",
         "studentName": "Elyesse FARHAT",
         "birthDate": "2007-11-05",
         "level": "Seconde",
@@ -14915,7 +14911,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "Lycée AUGUSTE BLANQUI",
+        "establishment": "Lycée Auguste Blanqui",
         "studentName": "Krishantan GNANAGOPAL",
         "birthDate": "2007-11-05",
         "level": "Seconde",
@@ -14930,7 +14926,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "Lycée AUGUSTE BLANQUI",
+        "establishment": "Lycée Auguste Blanqui",
         "studentName": "Imane BENDOU",
         "birthDate": "2008-04-23",
         "level": "Seconde",
@@ -14945,7 +14941,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "Lycée AUGUSTE BLANQUI",
+        "establishment": "Lycée Auguste Blanqui",
         "studentName": "Sayeem CHOWDHURY",
         "birthDate": "2008-09-01",
         "level": "Seconde",
@@ -14960,7 +14956,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "Lycée AUGUSTE BLANQUI",
+        "establishment": "Lycée Auguste Blanqui",
         "studentName": "Olivia FOURNIER",
         "birthDate": "2008-09-30",
         "level": "Seconde",
@@ -14975,7 +14971,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "Lycée AUGUSTE BLANQUI",
+        "establishment": "Lycée Auguste Blanqui",
         "studentName": "Lyna BENHABILES",
         "birthDate": "2008-04-13",
         "level": "Seconde",
@@ -14990,7 +14986,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "Lycée AUGUSTE BLANQUI",
+        "establishment": "Lycée Auguste Blanqui",
         "studentName": "Ikram MIDOUA",
         "birthDate": "2008-05-04",
         "level": "Seconde",
@@ -15005,7 +15001,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Paul Eluard",
+        "establishment": "Lgt Paul Eluard",
         "studentName": "Lyse BARAUD",
         "birthDate": "2008-08-30",
         "level": "Seconde",
@@ -15020,7 +15016,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Paul Eluard",
+        "establishment": "Lgt Paul Eluard",
         "studentName": "Tharaniga YOGARAJ",
         "birthDate": "2008-11-25",
         "level": "Seconde",
@@ -15035,7 +15031,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Paul Eluard",
+        "establishment": "Lgt Paul Eluard",
         "studentName": "Hana‌ ZENASNI",
         "birthDate": "2008-11-28",
         "level": "Seconde",
@@ -15050,7 +15046,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Paul Eluard",
+        "establishment": "Lgt Paul Eluard",
         "studentName": "Silan COBAN",
         "birthDate": "2008-03-04",
         "level": "Seconde",
@@ -15065,7 +15061,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Paul Eluard",
+        "establishment": "Lgt Paul Eluard",
         "studentName": "Mélina SALIGNAC",
         "birthDate": "2008-02-04",
         "level": "Seconde",
@@ -15080,7 +15076,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Paul Eluard",
+        "establishment": "Lgt Paul Eluard",
         "studentName": "Fatoumata KONTE",
         "birthDate": "2008-09-04",
         "level": "Seconde",
@@ -15095,7 +15091,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Paul Eluard",
+        "establishment": "Lgt Paul Eluard",
         "studentName": "Sofiana LOPES TAVARES",
         "birthDate": "2008-05-05",
         "level": "Seconde",
@@ -15110,7 +15106,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Paul Eluard",
+        "establishment": "Lgt Paul Eluard",
         "studentName": "Yousra LOUZANI",
         "birthDate": "2008-12-14",
         "level": "Seconde",
@@ -15125,7 +15121,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Paul Eluard",
+        "establishment": "Lgt Paul Eluard",
         "studentName": "Ibrahim MAKHMOUTKHADJIEV",
         "birthDate": "2006-08-15",
         "level": "Seconde",
@@ -15140,7 +15136,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Paul Eluard",
+        "establishment": "Lgt Paul Eluard",
         "studentName": "Tawhid ARAFAT",
         "birthDate": "2007-08-12",
         "level": "Seconde",
@@ -15155,7 +15151,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Paul Eluard",
+        "establishment": "Lgt Paul Eluard",
         "studentName": "Adam HALIMI",
         "birthDate": "2008-10-13",
         "level": "Seconde",
@@ -15170,7 +15166,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Paul Eluard",
+        "establishment": "Lgt Paul Eluard",
         "studentName": "Tasmiya Ahmed MOSTAFA",
         "birthDate": "2008-12-24",
         "level": "Seconde",
@@ -15185,7 +15181,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Paul Eluard",
+        "establishment": "Lgt Paul Eluard",
         "studentName": "Aurèle PHILIPPOT",
         "birthDate": "2008-02-16",
         "level": "Seconde",
@@ -15200,7 +15196,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Paul Eluard",
+        "establishment": "Lgt Paul Eluard",
         "studentName": "Ranak MONDAL",
         "birthDate": "2007-08-02",
         "level": "Seconde",
@@ -15215,7 +15211,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LGT Paul Eluard",
+        "establishment": "Lgt Paul Eluard",
         "studentName": "Ariel BADUFLE-DOUCHEZ",
         "birthDate": "2008-06-12",
         "level": "Seconde",
@@ -15230,7 +15226,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE MARCELIN BERTHELOT",
+        "establishment": "Lycee Marcelin Berthelot",
         "studentName": "VAIKUNTHAN ELANKUMARAN",
         "birthDate": "2008-11-14",
         "level": "Seconde",
@@ -15245,7 +15241,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE MARCELIN BERTHELOT",
+        "establishment": "Lycee Marcelin Berthelot",
         "studentName": "SILAS MORIN",
         "birthDate": "2008-11-02",
         "level": "Seconde",
@@ -15260,7 +15256,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE MARCELIN BERTHELOT",
+        "establishment": "Lycee Marcelin Berthelot",
         "studentName": "AMIRA MOUIH",
         "birthDate": "2007-06-07",
         "level": "Seconde",
@@ -15275,7 +15271,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE MARCELIN BERTHELOT",
+        "establishment": "Lycee Marcelin Berthelot",
         "studentName": "NASSER SACI",
         "birthDate": "2008-09-24",
         "level": "Seconde",
@@ -15290,7 +15286,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE MARCELIN BERTHELOT",
+        "establishment": "Lycee Marcelin Berthelot",
         "studentName": "KHOULOUD ELGHOUL",
         "birthDate": "2008-08-14",
         "level": "Seconde",
@@ -15305,7 +15301,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE MARCELIN BERTHELOT",
+        "establishment": "Lycee Marcelin Berthelot",
         "studentName": "LUCILE LI",
         "birthDate": "2008-06-10",
         "level": "Seconde",
@@ -15320,7 +15316,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE MARCELIN BERTHELOT",
+        "establishment": "Lycee Marcelin Berthelot",
         "studentName": "YURI SHUTKO",
         "birthDate": "2006-03-23",
         "level": "Seconde",
@@ -15485,7 +15481,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "Lycée Jean Jaurès (Montreuil)",
+        "establishment": "Lycée Jean Jaurès (montreuil)",
         "studentName": "Maxime BOIS",
         "birthDate": "2008-06-03",
         "level": "Seconde",
@@ -15500,7 +15496,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "Lycée Jean Jaurès (Montreuil)",
+        "establishment": "Lycée Jean Jaurès (montreuil)",
         "studentName": "Margot BREHAM",
         "birthDate": "2009-12-04",
         "level": "Seconde",
@@ -15515,7 +15511,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "Lycée Jean Jaurès (Montreuil)",
+        "establishment": "Lycée Jean Jaurès (montreuil)",
         "studentName": "Younes FOUAD",
         "birthDate": "2008-05-05",
         "level": "Seconde",
@@ -15530,7 +15526,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "Lycée Jean Jaurès (Montreuil)",
+        "establishment": "Lycée Jean Jaurès (montreuil)",
         "studentName": "Jean KEKE",
         "birthDate": "2007-06-08",
         "level": "Seconde",
@@ -15545,7 +15541,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "Lycée Jean Jaurès (Montreuil)",
+        "establishment": "Lycée Jean Jaurès (montreuil)",
         "studentName": "Dylan KREITZ",
         "birthDate": "2008-07-04",
         "level": "Seconde",
@@ -15560,7 +15556,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "Lycée Jean Jaurès (Montreuil)",
+        "establishment": "Lycée Jean Jaurès (montreuil)",
         "studentName": "Prunelle PIOT",
         "birthDate": "2008-08-16",
         "level": "Seconde",
@@ -15575,7 +15571,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE GT JACQUES FEYDER",
+        "establishment": "Lycee Gt Jacques Feyder",
         "studentName": "Phornthida KIM",
         "birthDate": "2007-07-07",
         "level": "Seconde",
@@ -15590,7 +15586,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE GT JACQUES FEYDER",
+        "establishment": "Lycee Gt Jacques Feyder",
         "studentName": "Fatima MENAHIL",
         "birthDate": "2008-11-15",
         "level": "Seconde",
@@ -15605,7 +15601,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE GT JACQUES FEYDER",
+        "establishment": "Lycee Gt Jacques Feyder",
         "studentName": "Vihirtan SIVATHEESWARAN",
         "birthDate": "2009-07-19",
         "level": "Seconde",
@@ -15620,7 +15616,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE GT JACQUES FEYDER",
+        "establishment": "Lycee Gt Jacques Feyder",
         "studentName": "Ebutaha GERIN",
         "birthDate": "2008-03-12",
         "level": "Seconde",
@@ -15635,7 +15631,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE GT JACQUES FEYDER",
+        "establishment": "Lycee Gt Jacques Feyder",
         "studentName": "Lyliana FERAUD",
         "birthDate": "2008-05-12",
         "level": "Seconde",
@@ -15650,7 +15646,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE GT JACQUES FEYDER",
+        "establishment": "Lycee Gt Jacques Feyder",
         "studentName": "Arije CHARRAD",
         "birthDate": "2008-03-04",
         "level": "Seconde",
@@ -15665,7 +15661,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE GT JACQUES FEYDER",
+        "establishment": "Lycee Gt Jacques Feyder",
         "studentName": "Amel TADJER",
         "birthDate": "2008-11-23",
         "level": "Seconde",
@@ -15680,7 +15676,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE GT JACQUES FEYDER",
+        "establishment": "Lycee Gt Jacques Feyder",
         "studentName": "Roudayna OUBEID",
         "birthDate": "2008-11-28",
         "level": "Seconde",
@@ -15695,7 +15691,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE GT JACQUES FEYDER",
+        "establishment": "Lycee Gt Jacques Feyder",
         "studentName": "Dylan IMEDNI",
         "birthDate": "2008-06-03",
         "level": "Seconde",
@@ -15710,7 +15706,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE GT JACQUES FEYDER",
+        "establishment": "Lycee Gt Jacques Feyder",
         "studentName": "Isra ZAIANE",
         "birthDate": "2008-01-26",
         "level": "Seconde",
@@ -15725,7 +15721,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE GT JACQUES FEYDER",
+        "establishment": "Lycee Gt Jacques Feyder",
         "studentName": "Lina IBERSIENE",
         "birthDate": "2008-01-24",
         "level": "Seconde",
@@ -15740,7 +15736,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE GT JACQUES FEYDER",
+        "establishment": "Lycee Gt Jacques Feyder",
         "studentName": "Rania MABROUK",
         "birthDate": "2008-03-24",
         "level": "Seconde",
@@ -15755,7 +15751,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "93",
-        "establishment": "LYCEE GT JACQUES FEYDER",
+        "establishment": "Lycee Gt Jacques Feyder",
         "studentName": "Andy SHAURI",
         "birthDate": "2008-11-29",
         "level": "Seconde",
@@ -15935,7 +15931,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "INTERNAT D'EXCELLENCE DE SOURDUN",
+        "establishment": "Internat D'excellence De Sourdun",
         "studentName": "Maely LESUEUR-DIARRA",
         "birthDate": "2008-04-19",
         "level": "Seconde",
@@ -15950,7 +15946,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "INTERNAT D'EXCELLENCE DE SOURDUN",
+        "establishment": "Internat D'excellence De Sourdun",
         "studentName": "Maïwenn SEWINDOU",
         "birthDate": "2008-11-19",
         "level": "Seconde",
@@ -15965,7 +15961,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "INTERNAT D'EXCELLENCE DE SOURDUN",
+        "establishment": "Internat D'excellence De Sourdun",
         "studentName": "Djordane RICCO",
         "birthDate": "2008-01-23",
         "level": "Seconde",
@@ -15980,7 +15976,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "INTERNAT D'EXCELLENCE DE SOURDUN",
+        "establishment": "Internat D'excellence De Sourdun",
         "studentName": "Chloé MATHIEU",
         "birthDate": "2008-01-26",
         "level": "Seconde",
@@ -15995,7 +15991,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "INTERNAT D'EXCELLENCE DE SOURDUN",
+        "establishment": "Internat D'excellence De Sourdun",
         "studentName": "Maryam EL GNAOUI",
         "birthDate": "2008-10-09",
         "level": "Seconde",
@@ -16010,7 +16006,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "INTERNAT D'EXCELLENCE DE SOURDUN",
+        "establishment": "Internat D'excellence De Sourdun",
         "studentName": "Victoria MARIE-JOSEPH",
         "birthDate": "2008-09-17",
         "level": "Seconde",
@@ -16025,7 +16021,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "INTERNAT D'EXCELLENCE DE SOURDUN",
+        "establishment": "Internat D'excellence De Sourdun",
         "studentName": "Marina FELD--COPPINI",
         "birthDate": "2008-08-01",
         "level": "Seconde",
@@ -16460,7 +16456,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE LA MARE CARREE",
+        "establishment": "Lycee La Mare Carree",
         "studentName": "Abdelkarim BOUYLAZANE",
         "birthDate": "2008-03-23",
         "level": "Seconde",
@@ -16475,7 +16471,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE LA MARE CARREE",
+        "establishment": "Lycee La Mare Carree",
         "studentName": "Hugo ZAWOJOWSKI",
         "birthDate": "2008-01-29",
         "level": "Seconde",
@@ -16490,7 +16486,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE LA MARE CARREE",
+        "establishment": "Lycee La Mare Carree",
         "studentName": "Alexy SOULIER",
         "birthDate": "2008-05-03",
         "level": "Seconde",
@@ -16505,7 +16501,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE LA MARE CARREE",
+        "establishment": "Lycee La Mare Carree",
         "studentName": "Aaron MAQUET",
         "birthDate": "2008-10-28",
         "level": "Seconde",
@@ -16520,7 +16516,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE LA MARE CARREE",
+        "establishment": "Lycee La Mare Carree",
         "studentName": "Joan ANDOUZE",
         "birthDate": "2008-08-17",
         "level": "Seconde",
@@ -16535,7 +16531,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE LA MARE CARREE",
+        "establishment": "Lycee La Mare Carree",
         "studentName": "Mathias BIENVILLE",
         "birthDate": "2008-04-10",
         "level": "Seconde",
@@ -16550,7 +16546,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE LA MARE CARREE",
+        "establishment": "Lycee La Mare Carree",
         "studentName": "Joey GOUEYTHIEU",
         "birthDate": "2008-02-20",
         "level": "Seconde",
@@ -16565,7 +16561,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LPO Jehan de Chelles",
+        "establishment": "Lpo Jehan De Chelles",
         "studentName": "Mouayad SAID ABDALLAH",
         "birthDate": "2008-01-24",
         "level": "Seconde",
@@ -16580,7 +16576,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LPO Jehan de Chelles",
+        "establishment": "Lpo Jehan De Chelles",
         "studentName": "Nesrine MESTAOUI",
         "birthDate": "2008-12-01",
         "level": "Seconde",
@@ -16595,7 +16591,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LPO Jehan de Chelles",
+        "establishment": "Lpo Jehan De Chelles",
         "studentName": "Yanis HANOUTI",
         "birthDate": "2008-04-18",
         "level": "Seconde",
@@ -16610,7 +16606,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LPO Jehan de Chelles",
+        "establishment": "Lpo Jehan De Chelles",
         "studentName": "Kaïs MOKKEDEM",
         "birthDate": "2008-01-07",
         "level": "Seconde",
@@ -16625,7 +16621,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LPO Jehan de Chelles",
+        "establishment": "Lpo Jehan De Chelles",
         "studentName": "Alana SURET",
         "birthDate": "2008-02-15",
         "level": "Seconde",
@@ -16640,7 +16636,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LPO Jehan de Chelles",
+        "establishment": "Lpo Jehan De Chelles",
         "studentName": "Amina SAIB",
         "birthDate": "2008-08-09",
         "level": "Seconde",
@@ -16655,7 +16651,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LPO Jehan de Chelles",
+        "establishment": "Lpo Jehan De Chelles",
         "studentName": "Sanjerrya LIM",
         "birthDate": "2008-05-14",
         "level": "Seconde",
@@ -16670,7 +16666,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LPO Jehan de Chelles",
+        "establishment": "Lpo Jehan De Chelles",
         "studentName": "Kirurajee RAJADURAI",
         "birthDate": "2008-04-27",
         "level": "Seconde",
@@ -16685,7 +16681,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LPO Jehan de Chelles",
+        "establishment": "Lpo Jehan De Chelles",
         "studentName": "Laetitia MAIZ",
         "birthDate": "2008-05-28",
         "level": "Seconde",
@@ -16700,7 +16696,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LPO Jehan de Chelles",
+        "establishment": "Lpo Jehan De Chelles",
         "studentName": "Alexandra CLEMENT",
         "birthDate": "2008-02-08",
         "level": "Seconde",
@@ -16715,7 +16711,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LPO Jehan de Chelles",
+        "establishment": "Lpo Jehan De Chelles",
         "studentName": "Gabriel PEULTIER",
         "birthDate": "2008-11-12",
         "level": "Seconde",
@@ -16730,7 +16726,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LPO Jehan de Chelles",
+        "establishment": "Lpo Jehan De Chelles",
         "studentName": "Artiom ORAC",
         "birthDate": "2008-01-31",
         "level": "Seconde",
@@ -16745,7 +16741,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LPO Jehan de Chelles",
+        "establishment": "Lpo Jehan De Chelles",
         "studentName": "Ryan MEKNI",
         "birthDate": "2008-02-27",
         "level": "Seconde",
@@ -16760,7 +16756,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LPO Jehan de Chelles",
+        "establishment": "Lpo Jehan De Chelles",
         "studentName": "Irena NIKOLIC",
         "birthDate": "2008-05-31",
         "level": "Seconde",
@@ -16775,7 +16771,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LPO Jehan de Chelles",
+        "establishment": "Lpo Jehan De Chelles",
         "studentName": "Thomas SEUMIN",
         "birthDate": "2008-03-09",
         "level": "Seconde",
@@ -16790,7 +16786,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LPO Jehan de Chelles",
+        "establishment": "Lpo Jehan De Chelles",
         "studentName": "Ethan AUFFRAY",
         "birthDate": "2008-05-02",
         "level": "Seconde",
@@ -16805,7 +16801,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LPO Jehan de Chelles",
+        "establishment": "Lpo Jehan De Chelles",
         "studentName": "Julia DANGOISSE",
         "birthDate": "2008-02-10",
         "level": "Seconde",
@@ -16820,7 +16816,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LPO Jehan de Chelles",
+        "establishment": "Lpo Jehan De Chelles",
         "studentName": "Noha CHOPPIN",
         "birthDate": "2008-05-13",
         "level": "Seconde",
@@ -16835,7 +16831,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LPO Jehan de Chelles",
+        "establishment": "Lpo Jehan De Chelles",
         "studentName": "Melissa BENEMOU",
         "birthDate": "2008-08-18",
         "level": "Seconde",
@@ -16850,7 +16846,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LPO Jehan de Chelles",
+        "establishment": "Lpo Jehan De Chelles",
         "studentName": "Mila HENRI",
         "birthDate": "2008-10-02",
         "level": "Seconde",
@@ -16865,7 +16861,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LPO Jehan de Chelles",
+        "establishment": "Lpo Jehan De Chelles",
         "studentName": "Amani HENINE",
         "birthDate": "2008-08-18",
         "level": "Seconde",
@@ -16880,7 +16876,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LGT Camille Claudel",
+        "establishment": "Lgt Camille Claudel",
         "studentName": "TIWA JOHNSON LE MIGNON",
         "birthDate": "2008-04-04",
         "level": "Seconde",
@@ -16895,7 +16891,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LGT Camille Claudel",
+        "establishment": "Lgt Camille Claudel",
         "studentName": "BOUCHRA MMADI",
         "birthDate": "2008-01-29",
         "level": "Seconde",
@@ -16910,7 +16906,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LGT Camille Claudel",
+        "establishment": "Lgt Camille Claudel",
         "studentName": "Thélio EVEN-PARODI",
         "birthDate": "2008-08-04",
         "level": "Seconde",
@@ -16925,7 +16921,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCÉE BLAISE PASCAL",
+        "establishment": "Lycée Blaise Pascal",
         "studentName": "ESTEBAN KARA",
         "birthDate": "2007-10-28",
         "level": "Seconde",
@@ -16940,7 +16936,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCÉE BLAISE PASCAL",
+        "establishment": "Lycée Blaise Pascal",
         "studentName": "AYATE SHOKHAYKHA",
         "birthDate": "2007-09-10",
         "level": "Seconde",
@@ -16955,7 +16951,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCÉE BLAISE PASCAL",
+        "establishment": "Lycée Blaise Pascal",
         "studentName": "LAYNA MALLEM",
         "birthDate": "2007-12-03",
         "level": "Seconde",
@@ -16970,7 +16966,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCÉE BLAISE PASCAL",
+        "establishment": "Lycée Blaise Pascal",
         "studentName": "Ilyas AÏT YOUSSEF",
         "birthDate": "2007-12-16",
         "level": "Seconde",
@@ -16985,7 +16981,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCÉE BLAISE PASCAL",
+        "establishment": "Lycée Blaise Pascal",
         "studentName": "THOMAS BURKI-BACHOUX",
         "birthDate": "2008-11-13",
         "level": "Seconde",
@@ -17000,7 +16996,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCÉE BLAISE PASCAL",
+        "establishment": "Lycée Blaise Pascal",
         "studentName": "MAÊL HEMMERLE-BOUCARD",
         "birthDate": "2008-05-13",
         "level": "Seconde",
@@ -17015,7 +17011,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCÉE BLAISE PASCAL",
+        "establishment": "Lycée Blaise Pascal",
         "studentName": "MAXIME DEZONS",
         "birthDate": "2007-01-05",
         "level": "Seconde",
@@ -17030,7 +17026,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCÉE BLAISE PASCAL",
+        "establishment": "Lycée Blaise Pascal",
         "studentName": "SAJINA JENNINGS SUBBARAM",
         "birthDate": "2007-05-04",
         "level": "Seconde",
@@ -17045,7 +17041,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCÉE BLAISE PASCAL",
+        "establishment": "Lycée Blaise Pascal",
         "studentName": "FAUSTINE FAHRI",
         "birthDate": "2007-05-18",
         "level": "Seconde",
@@ -17060,7 +17056,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCÉE BLAISE PASCAL",
+        "establishment": "Lycée Blaise Pascal",
         "studentName": "HÉLÉA COUTANT",
         "birthDate": "2007-02-23",
         "level": "Seconde",
@@ -17075,7 +17071,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCÉE BLAISE PASCAL",
+        "establishment": "Lycée Blaise Pascal",
         "studentName": "ETHAN CHEMAMA",
         "birthDate": "2008-05-15",
         "level": "Seconde",
@@ -17090,7 +17086,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCÉE BLAISE PASCAL",
+        "establishment": "Lycée Blaise Pascal",
         "studentName": "ALOÏS CROUILBOIS",
         "birthDate": "2009-04-21",
         "level": "Seconde",
@@ -17105,7 +17101,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCÉE BLAISE PASCAL",
+        "establishment": "Lycée Blaise Pascal",
         "studentName": "PAULINE FRAIZE",
         "birthDate": "2008-04-27",
         "level": "Seconde",
@@ -17120,7 +17116,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCÉE BLAISE PASCAL",
+        "establishment": "Lycée Blaise Pascal",
         "studentName": "AXEL LIFSCHITZ-MOREL",
         "birthDate": "2008-07-08",
         "level": "Seconde",
@@ -17135,7 +17131,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCÉE BLAISE PASCAL",
+        "establishment": "Lycée Blaise Pascal",
         "studentName": "VALENTIN PALTZ",
         "birthDate": "2006-07-28",
         "level": "Seconde",
@@ -17150,7 +17146,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCÉE BLAISE PASCAL",
+        "establishment": "Lycée Blaise Pascal",
         "studentName": "ELOÏSE JENDRZEJEWSKI",
         "birthDate": "2009-05-29",
         "level": "Seconde",
@@ -17165,7 +17161,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCÉE BLAISE PASCAL",
+        "establishment": "Lycée Blaise Pascal",
         "studentName": "SUSAN MOULINOT",
         "birthDate": "2008-04-25",
         "level": "Seconde",
@@ -17180,7 +17176,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCÉE BLAISE PASCAL",
+        "establishment": "Lycée Blaise Pascal",
         "studentName": "NATHAN KALONJI",
         "birthDate": "2009-07-20",
         "level": "Seconde",
@@ -17195,7 +17191,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCÉE BLAISE PASCAL",
+        "establishment": "Lycée Blaise Pascal",
         "studentName": "TÉO NOUVEAU",
         "birthDate": "2007-12-06",
         "level": "Seconde",
@@ -17210,7 +17206,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCÉE BLAISE PASCAL",
+        "establishment": "Lycée Blaise Pascal",
         "studentName": "ANTOINE LELEU",
         "birthDate": "2007-02-06",
         "level": "Seconde",
@@ -17225,7 +17221,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCÉE BLAISE PASCAL",
+        "establishment": "Lycée Blaise Pascal",
         "studentName": "MAXENCE JANGAL",
         "birthDate": "2007-10-24",
         "level": "Seconde",
@@ -17240,7 +17236,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCÉE BLAISE PASCAL",
+        "establishment": "Lycée Blaise Pascal",
         "studentName": "JULIEN BOUDAS",
         "birthDate": "2007-02-20",
         "level": "Seconde",
@@ -17255,7 +17251,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCÉE BLAISE PASCAL",
+        "establishment": "Lycée Blaise Pascal",
         "studentName": "SEYF FANNY",
         "birthDate": "2007-05-31",
         "level": "Seconde",
@@ -17270,7 +17266,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCÉE BLAISE PASCAL",
+        "establishment": "Lycée Blaise Pascal",
         "studentName": "MATTÉO MARTINE",
         "birthDate": "2007-08-07",
         "level": "Seconde",
@@ -17285,7 +17281,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCÉE BLAISE PASCAL",
+        "establishment": "Lycée Blaise Pascal",
         "studentName": "MOHAMED MALEK MILED",
         "birthDate": "2008-08-05",
         "level": "Seconde",
@@ -17300,7 +17296,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCÉE BLAISE PASCAL",
+        "establishment": "Lycée Blaise Pascal",
         "studentName": "ESTEBAN PEREIRA",
         "birthDate": "2008-08-23",
         "level": "Seconde",
@@ -17315,7 +17311,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCÉE BLAISE PASCAL",
+        "establishment": "Lycée Blaise Pascal",
         "studentName": "ENZO PRUDHOMME",
         "birthDate": "2008-01-16",
         "level": "Seconde",
@@ -17330,7 +17326,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCÉE BLAISE PASCAL",
+        "establishment": "Lycée Blaise Pascal",
         "studentName": "NATHAN RAILHERE STEEN",
         "birthDate": "2008-10-30",
         "level": "Seconde",
@@ -17345,7 +17341,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCÉE BLAISE PASCAL",
+        "establishment": "Lycée Blaise Pascal",
         "studentName": "RUBENS USUNIER",
         "birthDate": "2007-06-11",
         "level": "Seconde",
@@ -17360,7 +17356,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCÉE BLAISE PASCAL",
+        "establishment": "Lycée Blaise Pascal",
         "studentName": "LÉO CHOSEROT",
         "birthDate": "2007-08-27",
         "level": "Seconde",
@@ -17375,7 +17371,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCÉE BLAISE PASCAL",
+        "establishment": "Lycée Blaise Pascal",
         "studentName": "PAUL AUGER",
         "birthDate": "2007-07-12",
         "level": "Seconde",
@@ -17525,7 +17521,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE CHARLES LE CHAUVE",
+        "establishment": "Lycee Charles Le Chauve",
         "studentName": "ILIE CEBOTARI",
         "birthDate": "2006-10-08",
         "level": "Seconde",
@@ -17540,7 +17536,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE CHARLES LE CHAUVE",
+        "establishment": "Lycee Charles Le Chauve",
         "studentName": "TIMEO MARTIN",
         "birthDate": "2008-07-11",
         "level": "Seconde",
@@ -17555,7 +17551,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE CHARLES LE CHAUVE",
+        "establishment": "Lycee Charles Le Chauve",
         "studentName": "MAXENCE MARTINS LOULE",
         "birthDate": "2008-11-13",
         "level": "Seconde",
@@ -17570,7 +17566,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE CHARLES LE CHAUVE",
+        "establishment": "Lycee Charles Le Chauve",
         "studentName": "JEAN PAUL SAINT ANDRE",
         "birthDate": "2008-08-05",
         "level": "Seconde",
@@ -17585,7 +17581,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE CHARLES LE CHAUVE",
+        "establishment": "Lycee Charles Le Chauve",
         "studentName": "AMEL ASLIMI",
         "birthDate": "2008-08-26",
         "level": "Seconde",
@@ -17600,7 +17596,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE CHARLES LE CHAUVE",
+        "establishment": "Lycee Charles Le Chauve",
         "studentName": "CLEMENTINE FAYOLLE",
         "birthDate": "2009-03-26",
         "level": "Seconde",
@@ -17615,7 +17611,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE CHARLES LE CHAUVE",
+        "establishment": "Lycee Charles Le Chauve",
         "studentName": "JOHANNA SCHMITT",
         "birthDate": "2008-07-30",
         "level": "Seconde",
@@ -17630,7 +17626,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE CHARLES LE CHAUVE",
+        "establishment": "Lycee Charles Le Chauve",
         "studentName": "LOUNA FELIX",
         "birthDate": "2008-07-07",
         "level": "Seconde",
@@ -17645,7 +17641,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE CHARLES LE CHAUVE",
+        "establishment": "Lycee Charles Le Chauve",
         "studentName": "AMARINE MADIGOU",
         "birthDate": "2008-06-27",
         "level": "Seconde",
@@ -17660,7 +17656,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE CHARLES LE CHAUVE",
+        "establishment": "Lycee Charles Le Chauve",
         "studentName": "MARILOU MATHIEU",
         "birthDate": "2008-02-10",
         "level": "Seconde",
@@ -17675,7 +17671,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE CHARLES LE CHAUVE",
+        "establishment": "Lycee Charles Le Chauve",
         "studentName": "THEO LEVASSEUR",
         "birthDate": "2008-06-13",
         "level": "Seconde",
@@ -17690,7 +17686,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE CHARLES LE CHAUVE",
+        "establishment": "Lycee Charles Le Chauve",
         "studentName": "LEO MONTIGNON",
         "birthDate": "2008-12-08",
         "level": "Seconde",
@@ -17705,7 +17701,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE CHARLES LE CHAUVE",
+        "establishment": "Lycee Charles Le Chauve",
         "studentName": "AYMANE AKCHOUD",
         "birthDate": "2008-04-08",
         "level": "Seconde",
@@ -17720,7 +17716,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE CHARLES LE CHAUVE",
+        "establishment": "Lycee Charles Le Chauve",
         "studentName": "ADAM DJAFFARDJEE",
         "birthDate": "2008-10-26",
         "level": "Seconde",
@@ -17735,7 +17731,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE CHARLES LE CHAUVE",
+        "establishment": "Lycee Charles Le Chauve",
         "studentName": "NINA GARBOUD-LORENZONI",
         "birthDate": "2008-02-26",
         "level": "Seconde",
@@ -17750,7 +17746,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE CHARLES LE CHAUVE",
+        "establishment": "Lycee Charles Le Chauve",
         "studentName": "MAEL HANNEQUIN",
         "birthDate": "2009-01-26",
         "level": "Seconde",
@@ -17765,7 +17761,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE CHARLES LE CHAUVE",
+        "establishment": "Lycee Charles Le Chauve",
         "studentName": "JULIE CHHOR",
         "birthDate": "2008-07-28",
         "level": "Seconde",
@@ -17780,7 +17776,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE CHARLES LE CHAUVE",
+        "establishment": "Lycee Charles Le Chauve",
         "studentName": "EVA DIABY",
         "birthDate": "2008-08-11",
         "level": "Seconde",
@@ -17795,7 +17791,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE CHARLES LE CHAUVE",
+        "establishment": "Lycee Charles Le Chauve",
         "studentName": "MAHARO RATREMA",
         "birthDate": "2007-10-01",
         "level": "Seconde",
@@ -17810,7 +17806,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE CHARLES LE CHAUVE",
+        "establishment": "Lycee Charles Le Chauve",
         "studentName": "ANTONIO HERNANDEZ",
         "birthDate": "2008-11-09",
         "level": "Seconde",
@@ -17825,7 +17821,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE CHARLES LE CHAUVE",
+        "establishment": "Lycee Charles Le Chauve",
         "studentName": "SYDNEY LEROY",
         "birthDate": "2007-11-12",
         "level": "Seconde",
@@ -17840,7 +17836,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE CHARLES LE CHAUVE",
+        "establishment": "Lycee Charles Le Chauve",
         "studentName": "INSAF NAGOURI",
         "birthDate": "2008-03-27",
         "level": "Seconde",
@@ -17855,7 +17851,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE CHARLES LE CHAUVE",
+        "establishment": "Lycee Charles Le Chauve",
         "studentName": "NOE ESTER SAMBA",
         "birthDate": "2007-11-15",
         "level": "Seconde",
@@ -17870,7 +17866,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE CHARLES LE CHAUVE",
+        "establishment": "Lycee Charles Le Chauve",
         "studentName": "NATHAN BENSIMON",
         "birthDate": "2008-07-08",
         "level": "Seconde",
@@ -17885,7 +17881,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE CHARLES LE CHAUVE",
+        "establishment": "Lycee Charles Le Chauve",
         "studentName": "MARWA BENSMAIL",
         "birthDate": "2008-11-27",
         "level": "Seconde",
@@ -17900,7 +17896,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE CHARLES LE CHAUVE",
+        "establishment": "Lycee Charles Le Chauve",
         "studentName": "ELISE SINGH",
         "birthDate": "2008-05-10",
         "level": "Seconde",
@@ -17915,7 +17911,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE CHARLES LE CHAUVE",
+        "establishment": "Lycee Charles Le Chauve",
         "studentName": "PARAMIHA SIVARUBAN",
         "birthDate": "2008-09-19",
         "level": "Seconde",
@@ -18035,7 +18031,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Raphael MACED",
         "birthDate": "2009-09-01",
         "level": "Seconde",
@@ -18050,7 +18046,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Amine IRAQI",
         "birthDate": "2008-01-14",
         "level": "Seconde",
@@ -18065,7 +18061,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Linna YANG",
         "birthDate": "2008-08-17",
         "level": "Seconde",
@@ -18080,7 +18076,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Amaury LAFOREST",
         "birthDate": "2009-10-04",
         "level": "Seconde",
@@ -18095,7 +18091,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Méliane CAMARA",
         "birthDate": "2008-09-22",
         "level": "Seconde",
@@ -18110,7 +18106,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Sara DEMAISON",
         "birthDate": "2009-02-16",
         "level": "Seconde",
@@ -18125,7 +18121,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Ines AYACHIA",
         "birthDate": "2008-02-05",
         "level": "Seconde",
@@ -18140,7 +18136,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Kizzy MBAKEMI NDJENOU",
         "birthDate": "2008-07-09",
         "level": "Seconde",
@@ -18155,7 +18151,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Etienne PIGEAU",
         "birthDate": "2008-05-14",
         "level": "Seconde",
@@ -18170,7 +18166,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Timothée WONG",
         "birthDate": "2009-12-08",
         "level": "Seconde",
@@ -18185,7 +18181,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Hajar TERBECHE",
         "birthDate": "2008-11-10",
         "level": "Seconde",
@@ -18200,7 +18196,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Quentin PENNESI",
         "birthDate": "2008-09-14",
         "level": "Seconde",
@@ -18215,7 +18211,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Pauline ECOUTIN",
         "birthDate": "2008-10-01",
         "level": "Seconde",
@@ -18230,7 +18226,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Louis-Marie GILLOURY",
         "birthDate": "2008-02-21",
         "level": "Seconde",
@@ -18245,7 +18241,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Lucas BUSATO",
         "birthDate": "2008-12-16",
         "level": "Seconde",
@@ -18260,7 +18256,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Louis THIRION",
         "birthDate": "2008-11-05",
         "level": "Seconde",
@@ -18275,7 +18271,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Karen BASILEU",
         "birthDate": "2008-10-18",
         "level": "Seconde",
@@ -18290,7 +18286,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Sarra BOUJEMAA",
         "birthDate": "2007-11-10",
         "level": "Seconde",
@@ -18305,7 +18301,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Selma CHARRIER--MAHAMMED",
         "birthDate": "2008-11-07",
         "level": "Seconde",
@@ -18320,7 +18316,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Leïna LEBOUCHÉ",
         "birthDate": "2008-08-26",
         "level": "Seconde",
@@ -18335,7 +18331,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Lahna AISSANI",
         "birthDate": "2008-07-23",
         "level": "Seconde",
@@ -18350,7 +18346,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Quentin CELAIRE",
         "birthDate": "2008-01-10",
         "level": "Seconde",
@@ -18365,7 +18361,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Sophie PROUVOST",
         "birthDate": "2008-09-21",
         "level": "Seconde",
@@ -18380,7 +18376,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Noémie MARTINET",
         "birthDate": "2008-02-18",
         "level": "Seconde",
@@ -18395,7 +18391,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Anastacia PIERRE",
         "birthDate": "2008-09-22",
         "level": "Seconde",
@@ -18410,7 +18406,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Amandine DETERRE",
         "birthDate": "2008-05-16",
         "level": "Seconde",
@@ -18425,7 +18421,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Trystân JOACHIM",
         "birthDate": "2008-10-05",
         "level": "Seconde",
@@ -18440,7 +18436,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Sarah ANDRIANASOLO",
         "birthDate": "2008-06-17",
         "level": "Seconde",
@@ -18455,7 +18451,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Fatimata AW",
         "birthDate": "2008-04-10",
         "level": "Seconde",
@@ -18470,7 +18466,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Njelica SOUMAHORO",
         "birthDate": "2008-07-22",
         "level": "Seconde",
@@ -18485,7 +18481,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Luc BOUZIGUES",
         "birthDate": "2008-07-22",
         "level": "Seconde",
@@ -18500,7 +18496,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Kenzy GHEDIRI",
         "birthDate": "2007-04-07",
         "level": "Seconde",
@@ -18515,7 +18511,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Hanaé DERMENJIAN",
         "birthDate": "2008-07-29",
         "level": "Seconde",
@@ -18530,7 +18526,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Lola PEDUCELLE",
         "birthDate": "2008-07-10",
         "level": "Seconde",
@@ -18545,7 +18541,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Léa XIA",
         "birthDate": "2008-04-15",
         "level": "Seconde",
@@ -18560,7 +18556,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Saint-Aspais",
+        "establishment": "Saint-aspais",
         "studentName": "Florian DUBOIS",
         "birthDate": "2008-01-01",
         "level": "Seconde",
@@ -18575,7 +18571,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Léane HENRY",
         "birthDate": "2008-02-21",
         "level": "Seconde",
@@ -18590,7 +18586,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Nolann TRÉSONNE",
         "birthDate": "2008-06-27",
         "level": "Seconde",
@@ -18605,7 +18601,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Charlotte VAN HOUTTE",
         "birthDate": "2008-12-05",
         "level": "Seconde",
@@ -18620,7 +18616,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Lena JAVANAUD",
         "birthDate": "2008-10-15",
         "level": "Seconde",
@@ -18635,7 +18631,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Manon LEHEC",
         "birthDate": "2008-03-15",
         "level": "Seconde",
@@ -18650,7 +18646,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Elea MARTIN",
         "birthDate": "2008-02-22",
         "level": "Seconde",
@@ -18665,7 +18661,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Emeline MILLARD",
         "birthDate": "2008-12-01",
         "level": "Seconde",
@@ -18680,7 +18676,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Alexis LEROY",
         "birthDate": "2009-04-10",
         "level": "Seconde",
@@ -18695,7 +18691,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Clément GUILLOU",
         "birthDate": "2008-01-01",
         "level": "Seconde",
@@ -18710,7 +18706,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Agathe LASSERRE",
         "birthDate": "2008-07-23",
         "level": "Seconde",
@@ -18725,7 +18721,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Ilhan MOHAMED FAROOK",
         "birthDate": "2008-02-22",
         "level": "Seconde",
@@ -18740,7 +18736,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Sabrina TAVEL",
         "birthDate": "2008-08-13",
         "level": "Seconde",
@@ -18755,7 +18751,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Ismael TALBI",
         "birthDate": "2008-01-09",
         "level": "Seconde",
@@ -18770,7 +18766,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Sofiane HAOUCHET",
         "birthDate": "2008-02-29",
         "level": "Seconde",
@@ -18785,7 +18781,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Nathan LABROUCHE",
         "birthDate": "2008-05-10",
         "level": "Seconde",
@@ -18800,7 +18796,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Juliette ARRI",
         "birthDate": "2008-04-23",
         "level": "Seconde",
@@ -18815,7 +18811,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Alexan GOFFRE",
         "birthDate": "2008-01-11",
         "level": "Seconde",
@@ -18830,7 +18826,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Patrick-Denis OKOKO",
         "birthDate": "2008-07-27",
         "level": "Seconde",
@@ -18845,7 +18841,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Emmy DELAGE",
         "birthDate": "2008-08-25",
         "level": "Seconde",
@@ -18860,7 +18856,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Samuel ARMSTRONG",
         "birthDate": "2008-07-10",
         "level": "Seconde",
@@ -18875,7 +18871,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Thea NOUANE",
         "birthDate": "2008-03-01",
         "level": "Seconde",
@@ -18890,7 +18886,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Chloe AUBRY",
         "birthDate": "2008-05-15",
         "level": "Seconde",
@@ -18905,7 +18901,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Celia DELECOURT",
         "birthDate": "2008-03-21",
         "level": "Seconde",
@@ -18920,7 +18916,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Maxime DOMINGUES",
         "birthDate": "2008-07-23",
         "level": "Seconde",
@@ -18935,7 +18931,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Raphaël DJORDJEVIC",
         "birthDate": "2008-04-13",
         "level": "Seconde",
@@ -18950,7 +18946,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Sascha BRAUN KILMÉTIS",
         "birthDate": "2008-06-26",
         "level": "Seconde",
@@ -18965,7 +18961,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Ines AZÉRI ARROUART",
         "birthDate": "2008-05-19",
         "level": "Seconde",
@@ -18980,7 +18976,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Thaï Hien NGUYEN",
         "birthDate": "2008-03-27",
         "level": "Seconde",
@@ -18995,7 +18991,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Leonor CRETIEN",
         "birthDate": "2001-01-08",
         "level": "Seconde",
@@ -19010,7 +19006,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Calixte VANDERMERSCH",
         "birthDate": "2008-09-12",
         "level": "Seconde",
@@ -19025,7 +19021,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Viktoria DESMETS",
         "birthDate": "2008-02-10",
         "level": "Seconde",
@@ -19040,7 +19036,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Valentin ROUX",
         "birthDate": "2009-09-13",
         "level": "Seconde",
@@ -19055,7 +19051,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Anthony THIVIND",
         "birthDate": "2008-07-28",
         "level": "Seconde",
@@ -19070,7 +19066,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "ENZO TEOT-BIALES",
         "birthDate": "2009-06-11",
         "level": "Seconde",
@@ -19085,7 +19081,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Tome FERREIRA LOPES",
         "birthDate": "2008-06-20",
         "level": "Seconde",
@@ -19100,7 +19096,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "willy DO",
         "birthDate": "2008-08-08",
         "level": "Seconde",
@@ -19115,7 +19111,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "SEREIWATTANA CHEN",
         "birthDate": "2008-07-03",
         "level": "Seconde",
@@ -19130,7 +19126,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Mathis BROCHOT",
         "birthDate": "2008-02-21",
         "level": "Seconde",
@@ -19145,7 +19141,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée Saint Laurent LPND",
+        "establishment": "Lycée Saint Laurent Lpnd",
         "studentName": "Lucas CHERON",
         "birthDate": "2008-03-15",
         "level": "Seconde",
@@ -19160,7 +19156,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE LEONARD DE VINCI - MELUN",
+        "establishment": "Lycee Leonard De Vinci - Melun",
         "studentName": "DOUAA DRIDI",
         "birthDate": "2008-09-22",
         "level": "Seconde",
@@ -19220,7 +19216,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE INTERNATIONAL FRANÇOIS PREMIER",
+        "establishment": "Lycee International François Premier",
         "studentName": "ROMAIN MAHE",
         "birthDate": "2008-12-15",
         "level": "Seconde",
@@ -19235,7 +19231,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE INTERNATIONAL FRANÇOIS PREMIER",
+        "establishment": "Lycee International François Premier",
         "studentName": "NAZARII BOHROVETSKYI",
         "birthDate": "2008-01-24",
         "level": "Seconde",
@@ -19250,7 +19246,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE INTERNATIONAL FRANÇOIS PREMIER",
+        "establishment": "Lycee International François Premier",
         "studentName": "LUKA MIJIC",
         "birthDate": "2008-12-07",
         "level": "Seconde",
@@ -19265,7 +19261,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE INTERNATIONAL FRANÇOIS PREMIER",
+        "establishment": "Lycee International François Premier",
         "studentName": "AMBROISE MENANT",
         "birthDate": "2009-03-16",
         "level": "Seconde",
@@ -19280,7 +19276,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE INTERNATIONAL FRANÇOIS PREMIER",
+        "establishment": "Lycee International François Premier",
         "studentName": "AUGUSTE CHARNIER",
         "birthDate": "2009-01-01",
         "level": "Seconde",
@@ -19295,7 +19291,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE INTERNATIONAL FRANÇOIS PREMIER",
+        "establishment": "Lycee International François Premier",
         "studentName": "HUGO DOKLADAL",
         "birthDate": "2008-06-24",
         "level": "Seconde",
@@ -19310,7 +19306,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE INTERNATIONAL FRANÇOIS PREMIER",
+        "establishment": "Lycee International François Premier",
         "studentName": "EVANN REGGIO",
         "birthDate": "2008-01-29",
         "level": "Seconde",
@@ -19325,7 +19321,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE INTERNATIONAL FRANÇOIS PREMIER",
+        "establishment": "Lycee International François Premier",
         "studentName": "YANN CHU",
         "birthDate": "2008-04-23",
         "level": "Seconde",
@@ -19340,7 +19336,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE INTERNATIONAL FRANÇOIS PREMIER",
+        "establishment": "Lycee International François Premier",
         "studentName": "MAXIM BEAUDET",
         "birthDate": "2008-07-25",
         "level": "Seconde",
@@ -19355,7 +19351,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE INTERNATIONAL FRANÇOIS PREMIER",
+        "establishment": "Lycee International François Premier",
         "studentName": "TIAGO GOZE",
         "birthDate": "2008-04-09",
         "level": "Seconde",
@@ -19370,7 +19366,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE INTERNATIONAL FRANÇOIS PREMIER",
+        "establishment": "Lycee International François Premier",
         "studentName": "AXEL BRUNET",
         "birthDate": "2008-02-16",
         "level": "Seconde",
@@ -19385,7 +19381,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "LYCEE INTERNATIONAL FRANÇOIS PREMIER",
+        "establishment": "Lycee International François Premier",
         "studentName": "THOMAS JANNEL",
         "birthDate": "2008-03-15",
         "level": "Seconde",
@@ -19400,7 +19396,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Noham LILA",
         "birthDate": "2008-04-07",
         "level": "Seconde",
@@ -19415,7 +19411,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Raphael BIEN",
         "birthDate": "2008-07-11",
         "level": "Seconde",
@@ -19430,7 +19426,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Thimothe BARILLOT_SANNIER",
         "birthDate": "2008-11-26",
         "level": "Seconde",
@@ -19445,7 +19441,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Henri LEBLANC",
         "birthDate": "2008-03-30",
         "level": "Seconde",
@@ -19460,7 +19456,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Maiwenn GAUTHIER_BELLOC",
         "birthDate": "2008-10-07",
         "level": "Seconde",
@@ -19475,7 +19471,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Marion POUPLARD",
         "birthDate": "2008-10-10",
         "level": "Seconde",
@@ -19490,7 +19486,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Ivy FLUCHON",
         "birthDate": "2008-06-22",
         "level": "Seconde",
@@ -19505,7 +19501,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Ombeline PERADON",
         "birthDate": "2008-10-18",
         "level": "Seconde",
@@ -19520,7 +19516,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Mathurin FEYLER",
         "birthDate": "2008-07-30",
         "level": "Seconde",
@@ -19535,7 +19531,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Jolan CLAUDE",
         "birthDate": "2008-09-18",
         "level": "Seconde",
@@ -19550,7 +19546,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Tiago DE BARROS",
         "birthDate": "2008-07-13",
         "level": "Seconde",
@@ -19565,7 +19561,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Arthur PALARD",
         "birthDate": "2008-01-30",
         "level": "Seconde",
@@ -19580,7 +19576,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Leopold TITON",
         "birthDate": "2008-08-26",
         "level": "Seconde",
@@ -19595,7 +19591,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Amandine LAUMONIER",
         "birthDate": "2008-08-22",
         "level": "Seconde",
@@ -19610,7 +19606,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Olivia MICHAUD",
         "birthDate": "2008-12-27",
         "level": "Seconde",
@@ -19625,7 +19621,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Clarisse NGUYEN",
         "birthDate": "2008-09-03",
         "level": "Seconde",
@@ -19640,7 +19636,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Mael BRAY",
         "birthDate": "2008-03-31",
         "level": "Seconde",
@@ -19655,7 +19651,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Corentin VIGNEAU",
         "birthDate": "2008-10-15",
         "level": "Seconde",
@@ -19670,7 +19666,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Ilan COLLET",
         "birthDate": "2009-02-12",
         "level": "Seconde",
@@ -19685,7 +19681,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Mathéo HELOU",
         "birthDate": "2008-08-30",
         "level": "Seconde",
@@ -19700,7 +19696,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Ariane DUCROUX",
         "birthDate": "2008-06-30",
         "level": "Seconde",
@@ -19715,7 +19711,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "David LAUHLE",
         "birthDate": "2008-05-05",
         "level": "Seconde",
@@ -19730,7 +19726,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Louisa ERROUA",
         "birthDate": "2009-02-22",
         "level": "Seconde",
@@ -19745,7 +19741,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Zoé GUIMARAES",
         "birthDate": "2008-06-03",
         "level": "Seconde",
@@ -19760,7 +19756,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Eva SISKIND",
         "birthDate": "2009-05-06",
         "level": "Seconde",
@@ -19775,7 +19771,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Thomas POUZOT",
         "birthDate": "2008-01-01",
         "level": "Seconde",
@@ -19790,7 +19786,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Mathys GASCHET",
         "birthDate": "2008-01-08",
         "level": "Seconde",
@@ -19805,7 +19801,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Paul BOYER",
         "birthDate": "2008-06-18",
         "level": "Seconde",
@@ -19820,7 +19816,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Sonia-Norina LEPAUL_ MAGNOGNOU",
         "birthDate": "2008-11-21",
         "level": "Seconde",
@@ -19835,7 +19831,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Yanis COTTEVERTE",
         "birthDate": "2008-04-22",
         "level": "Seconde",
@@ -19850,7 +19846,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Capucine CHATELAIN",
         "birthDate": "2008-05-02",
         "level": "Seconde",
@@ -19865,7 +19861,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Alice GADEAU",
         "birthDate": "2008-10-22",
         "level": "Seconde",
@@ -19880,7 +19876,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Arthur PERNOT",
         "birthDate": "2008-02-08",
         "level": "Seconde",
@@ -19895,7 +19891,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Lola GAVIGNET",
         "birthDate": "2009-11-19",
         "level": "Seconde",
@@ -19910,7 +19906,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Elouan GUIHO_ROUQUETTE",
         "birthDate": "2008-12-01",
         "level": "Seconde",
@@ -19925,7 +19921,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Tom LE FOUILLE",
         "birthDate": "2008-08-20",
         "level": "Seconde",
@@ -19940,7 +19936,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Stanislas DENOYELLE",
         "birthDate": "2008-01-26",
         "level": "Seconde",
@@ -19955,7 +19951,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Charlotte TOUVET",
         "birthDate": "2008-02-07",
         "level": "Seconde",
@@ -19970,7 +19966,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Nathanael POIRIER",
         "birthDate": "2008-02-22",
         "level": "Seconde",
@@ -19985,7 +19981,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Ethan GERVY",
         "birthDate": "2008-10-24",
         "level": "Seconde",
@@ -20000,7 +19996,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Sarah EL MESRAOUI",
         "birthDate": "2008-09-14",
         "level": "Seconde",
@@ -20015,7 +20011,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Noan BODEREAU_MIYAUCHI",
         "birthDate": "2008-04-02",
         "level": "Seconde",
@@ -20030,7 +20026,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Matthieu PEUVOT",
         "birthDate": "2008-11-26",
         "level": "Seconde",
@@ -20045,7 +20041,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Lune-Marin LABALETTE",
         "birthDate": "2008-07-23",
         "level": "Seconde",
@@ -20060,7 +20056,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Arthur CAMUS",
         "birthDate": "2008-12-03",
         "level": "Seconde",
@@ -20075,7 +20071,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Camille BOULANGER",
         "birthDate": "2008-05-30",
         "level": "Seconde",
@@ -20090,7 +20086,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Victor PIERRET",
         "birthDate": "2008-08-05",
         "level": "Seconde",
@@ -20105,7 +20101,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Emma GUYOT",
         "birthDate": "2008-05-09",
         "level": "Seconde",
@@ -20120,7 +20116,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Elise RENON",
         "birthDate": "2008-08-01",
         "level": "Seconde",
@@ -20135,7 +20131,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Zoé PETIT",
         "birthDate": "2008-07-28",
         "level": "Seconde",
@@ -20150,7 +20146,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Léonie PIGEON",
         "birthDate": "2008-10-03",
         "level": "Seconde",
@@ -20165,7 +20161,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "77",
-        "establishment": "Lycée François COUPERIN",
+        "establishment": "Lycée François Couperin",
         "studentName": "Anaïs GOURLEZ",
         "birthDate": "2008-05-17",
         "level": "Seconde",
@@ -20855,7 +20851,7 @@ const RESULTS_DATA = [
     },
     {
         "department": "94",
-        "establishment": "Notre-Dame des Missions",
+        "establishment": "Notre-dame Des Missions",
         "studentName": "Mathias DURANTON",
         "birthDate": "2008-08-07",
         "level": "Seconde",
@@ -21064,11 +21060,3 @@ const RESULTS_DATA = [
         "teamMembers": []
     }
 ];
-
-// Message d'information pour le développement
-console.log(`Base de données chargée : ${RESULTS_DATA.length} résultats disponibles`);
-
-// Exporter les données pour une utilisation dans d'autres fichiers
-if (typeof module !== 'undefined' && module.exports) {
-    module.exports = RESULTS_DATA;
-}

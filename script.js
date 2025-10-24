@@ -284,11 +284,11 @@ function initializeApp() {
     // Charger les données dans l'état de l'application
     appState.allResults = RESULTS_DATA;
     
-    // Extraire la liste unique des établissements avec leur département
+    // Extraire la liste unique des établissements avec leur département (clé = nom normalisé + département)
     const establishmentMap = new Map();
     RESULTS_DATA.forEach(result => {
         if (result.establishment && result.department) {
-            const key = normalizeString(result.establishment);
+            const key = normalizeString(result.establishment) + '|' + result.department;
             if (!establishmentMap.has(key)) {
                 establishmentMap.set(key, {
                     name: result.establishment,
@@ -297,9 +297,12 @@ function initializeApp() {
             }
         }
     });
-    appState.establishments = Array.from(establishmentMap.values()).sort((a, b) => 
-        a.name.localeCompare(b.name)
-    );
+    appState.establishments = Array.from(establishmentMap.values()).sort((a, b) => {
+        // Tri par nom puis département
+        const nameCmp = a.name.localeCompare(b.name);
+        if (nameCmp !== 0) return nameCmp;
+        return a.department.localeCompare(b.department);
+    });
     
     console.log(`Application initialisée avec ${appState.allResults.length} résultats.`);
     console.log(`${appState.establishments.length} établissements distincts trouvés.`);
