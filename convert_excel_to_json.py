@@ -245,9 +245,9 @@ def excel_to_json(excel_file='Résultats.xlsx', output_file='data.js'):
         import csv
         with open(csv_file, 'w', newline='', encoding='utf-8-sig') as f:
             writer = csv.writer(f, delimiter=';')
-            writer.writerow(['UAI', 'Nom Établissement', 'Département', 'Mot de passe'])
+            writer.writerow(['UAI', 'Mot de passe', 'Département', 'Nom Établissement'])
             for cred in sorted(credentials_list, key=lambda x: (x['department'], x['name'])):
-                writer.writerow([cred['uai'], cred['name'], cred['department'], cred['password']])
+                writer.writerow([cred['uai'], cred['password'], cred['department'], cred['name']])
         
         print(f"✅ Fichier {csv_file} créé avec succès !")
         print(f"   Ce fichier contient les identifiants à transmettre aux établissements.")

@@ -1,6 +1,6 @@
 // Base de données des résultats des Olympiades de Mathématiques
 // Fichier généré automatiquement à partir de Résultats.xlsx
-// Généré le 2025-12-22 18:14:09
+// Généré le 2025-12-22 19:41:41
 
 const RESULTS_DATA = [
     {
