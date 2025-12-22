@@ -5,6 +5,8 @@ import pandas as pd
 import json
 from datetime import datetime
 import re
+import secrets
+import string
 
 def extract_department_from_rne(rne):
     """Extrait le numéro de département du code RNE"""
@@ -19,6 +21,21 @@ def extract_department_from_rne(rne):
         if dept in ['77', '93', '94']:
             return dept
     return ""
+
+def generate_password(length=8):
+    """Génère un mot de passe aléatoire sécurisé"""
+    # Utiliser uniquement lettres et chiffres pour éviter confusion
+    alphabet = string.ascii_uppercase + string.ascii_lowercase + string.digits
+    # Exclure les caractères ambigus
+    alphabet = alphabet.replace('0', '').replace('O', '').replace('l', '').replace('I', '')
+    password = ''.join(secrets.choice(alphabet) for i in range(length))
+    return password
+
+def extract_uai_from_rne(rne):
+    """Extrait le code UAI (même que RNE) et le formate correctement"""
+    if pd.isna(rne) or not str(rne):
+        return ""
+    return str(rne).strip().upper()
 
 def excel_to_json(excel_file='Résultats.xlsx', output_file='data.js'):
     """
@@ -124,6 +141,9 @@ def excel_to_json(excel_file='Résultats.xlsx', output_file='data.js'):
                 # Extraire le département du code RNE
                 department = extract_department_from_rne(row.get('rne', ''))
                 
+                # Extraire le code UAI
+                uai = extract_uai_from_rne(row.get('rne', ''))
+                
                 # Construire le nom complet de l'élève
                 first_name = str(row.get('firstName', '')).strip() if pd.notna(row.get('firstName')) else ''
                 last_name = str(row.get('lastName', '')).strip() if pd.notna(row.get('lastName')) else ''
@@ -152,6 +172,7 @@ def excel_to_json(excel_file='Résultats.xlsx', output_file='data.js'):
                 
                 # Créer l'objet résultat
                 result = {
+                    'uai': uai,
                     'department': department,
                     'establishment': establishment,
                     'studentName': student_name,
@@ -174,6 +195,62 @@ def excel_to_json(excel_file='Résultats.xlsx', output_file='data.js'):
                 continue
         
         print(f"\n✅ {len(results)} résultats convertis avec succès")
+        
+        # Générer les identifiants des établissements (UAI + mot de passe)
+        print(f"\n🔑 Génération des identifiants établissements...")
+        establishments_credentials = {}
+        
+        for result in results:
+            uai = result.get('uai', '')
+            establishment_name = result.get('establishment', '')
+            
+            if uai and establishment_name and uai not in establishments_credentials:
+                password = generate_password(8)
+                establishments_credentials[uai] = {
+                    'uai': uai,
+                    'name': establishment_name,
+                    'password': password,
+                    'department': result.get('department', '')
+                }
+        
+        print(f"✅ {len(establishments_credentials)} établissements trouvés")
+        
+        # Générer le fichier establishments.js
+        establishments_file = 'establishments.js'
+        print(f"\n📝 Génération du fichier {establishments_file}...")
+        
+        with open(establishments_file, 'w', encoding='utf-8') as f:
+            f.write("// Identifiants des établissements (UAI + mot de passe)\n")
+            f.write("// Fichier généré automatiquement à partir de " + excel_file + "\n")
+            f.write(f"// Généré le {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}\n\n")
+            f.write("const ESTABLISHMENTS_CREDENTIALS = ")
+            
+            # Convertir le dictionnaire en liste pour le JSON
+            credentials_list = list(establishments_credentials.values())
+            json_str = json.dumps(credentials_list, ensure_ascii=False, indent=4)
+            f.write(json_str)
+            
+            f.write(";\n\n")
+            f.write("// Exporter les données\n")
+            f.write("if (typeof module !== 'undefined' && module.exports) {\n")
+            f.write("    module.exports = ESTABLISHMENTS_CREDENTIALS;\n")
+            f.write("}\n")
+        
+        print(f"✅ Fichier {establishments_file} créé avec succès !")
+        
+        # Créer un fichier CSV pour les chefs d'établissement
+        csv_file = 'identifiants_etablissements.csv'
+        print(f"\n📝 Génération du fichier {csv_file} pour transmission aux établissements...")
+        
+        import csv
+        with open(csv_file, 'w', newline='', encoding='utf-8-sig') as f:
+            writer = csv.writer(f, delimiter=';')
+            writer.writerow(['UAI', 'Nom Établissement', 'Département', 'Mot de passe'])
+            for cred in sorted(credentials_list, key=lambda x: (x['department'], x['name'])):
+                writer.writerow([cred['uai'], cred['name'], cred['department'], cred['password']])
+        
+        print(f"✅ Fichier {csv_file} créé avec succès !")
+        print(f"   Ce fichier contient les identifiants à transmettre aux établissements.")
         
         # Générer le fichier data.js
         print(f"\n📝 Génération du fichier {output_file}...")

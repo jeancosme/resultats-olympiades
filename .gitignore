@@ -6,6 +6,10 @@
 # Fichiers PDF
 *.pdf
 
+# Fichiers contenant des identifiants (NE PAS PUBLIER)
+establishments.js
+identifiants_etablissements.csv
+
 # Fichiers temporaires Python
 __pycache__/
 *.py[cod]
