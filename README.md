@@ -12,7 +12,6 @@ Application web pour consulter les résultats des Olympiades de Mathématiques -
 
 - ✅ Dépôt GitHub **privé** (données protégées)
 - ✅ Authentification par établissement (UAI + mot de passe)
-- ✅ Pas de mot de passe maître nécessaire
 - ✅ Accès limité aux personnes autorisées
 
 ## 📋 Fonctionnalités
