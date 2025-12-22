@@ -5,89 +5,13 @@
 let currentEstablishment = null;
 let currentUAI = null;
 let allResults = []; // Stocke tous les résultats de l'établissement
-let ESTABLISHMENTS_CREDENTIALS = []; // Sera rempli après déchiffrement
 
 // Attendre que le DOM soit chargé
 document.addEventListener('DOMContentLoaded', function() {
     console.log('Application Olympiades chargée');
+    console.log(`${ESTABLISHMENTS_CREDENTIALS.length} établissements configurés`);
     console.log(`${RESULTS_DATA.length} résultats disponibles`);
     
-    // Vérifier si on utilise un fichier chiffré
-    if (typeof ENCRYPTED_CREDENTIALS !== 'undefined') {
-        console.log('Mode chiffré détecté - mot de passe maître requis');
-        showMasterPasswordModal();
-    } else if (typeof ESTABLISHMENTS_CREDENTIALS !== 'undefined') {
-        console.log(`${ESTABLISHMENTS_CREDENTIALS.length} établissements configurés`);
-        initializeApp();
-    } else {
-        alert('Erreur : Aucun fichier d\'identifiants trouvé');
-    }
-});
-
-/**
- * Affiche le modal pour le mot de passe maître
- */
-function showMasterPasswordModal() {
-    const modal = document.getElementById('master-password-modal');
-    modal.style.display = 'flex';
-    
-    const form = document.getElementById('master-password-form');
-    form.addEventListener('submit', handleMasterPassword);
-}
-
-/**
- * Gère la soumission du mot de passe maître
- */
-function handleMasterPassword(event) {
-    event.preventDefault();
-    
-    const passwordInput = document.getElementById('master-password');
-    const password = passwordInput.value;
-    
-    try {
-        // Déchiffrer les identifiants
-        const decrypted = simpleDecrypt(ENCRYPTED_CREDENTIALS.data, password);
-        ESTABLISHMENTS_CREDENTIALS = JSON.parse(decrypted);
-        
-        console.log(`✅ ${ESTABLISHMENTS_CREDENTIALS.length} établissements déchiffrés`);
-        
-        // Cacher le modal
-        const modal = document.getElementById('master-password-modal');
-        modal.style.display = 'none';
-        
-        // Initialiser l'application
-        initializeApp();
-        
-    } catch (error) {
-        console.error('Erreur de déchiffrement:', error);
-        const errorDiv = document.getElementById('master-error');
-        errorDiv.textContent = '❌ Mot de passe incorrect';
-        errorDiv.style.display = 'block';
-        passwordInput.value = '';
-    }
-}
-
-/**
- * Déchiffrement XOR simple
- */
-function simpleDecrypt(encryptedBase64, key) {
-    const encrypted = atob(encryptedBase64);
-    const keyBytes = new TextEncoder().encode(key);
-    let decrypted = '';
-    
-    for (let i = 0; i < encrypted.length; i++) {
-        decrypted += String.fromCharCode(
-            encrypted.charCodeAt(i) ^ keyBytes[i % keyBytes.length]
-        );
-    }
-    
-    return decrypted;
-}
-
-/**
- * Initialise l'application après déchiffrement
- */
-function initializeApp() {
     // Gérer la soumission du formulaire d'authentification
     const authForm = document.getElementById('auth-form');
     if (authForm) {
@@ -119,7 +43,7 @@ function initializeApp() {
     
     // Vérifier si déjà authentifié (session)
     checkExistingAuth();
-}
+});
 
 /**
  * Vérifie si l'utilisateur est déjà authentifié

@@ -6,12 +6,14 @@
 # Fichiers PDF
 *.pdf
 
-# Fichiers contenant des identifiants (NE PAS PUBLIER)
-establishments.js
+# Fichier CSV des identifiants (ne pas publier)
 identifiants_etablissements.csv
 
-# Le fichier chiffré peut être publié
-# establishments_encrypted.js est sécurisé
+# Scripts de chiffrement (non nécessaires pour dépôt privé)
+encrypt_credentials.py
+chiffrer_identifiants.bat
+test_chiffrement.bat
+establishments_encrypted.js
 
 # Fichiers temporaires Python
 __pycache__/

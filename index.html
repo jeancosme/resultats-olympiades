@@ -153,23 +153,7 @@
         </footer>
     </div>
 
-    <!-- Modal pour le mot de passe maître -->
-    <div id="master-password-modal" class="modal" style="display: none;">
-        <div class="modal-content">
-            <h2>🔐 Mot de passe requis</h2>
-            <p>Ce site utilise des identifiants chiffrés. Veuillez entrer le mot de passe maître.</p>
-            <form id="master-password-form">
-                <div class="form-group">
-                    <label for="master-password">Mot de passe maître</label>
-                    <input type="password" id="master-password" required>
-                </div>
-                <button type="submit" class="submit-btn">Déverrouiller</button>
-            </form>
-            <div id="master-error" class="error-message" style="display: none; margin-top: 15px;"></div>
-        </div>
-    </div>
-
-    <script src="establishments_encrypted.js"></script>
+    <script src="establishments.js"></script>
     <script src="data.js"></script>
     <!-- Bibliothèques pour l'export -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
