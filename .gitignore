@@ -10,6 +10,9 @@
 establishments.js
 identifiants_etablissements.csv
 
+# Le fichier chiffré peut être publié
+# establishments_encrypted.js est sécurisé
+
 # Fichiers temporaires Python
 __pycache__/
 *.py[cod]

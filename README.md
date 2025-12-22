@@ -1,142 +1,65 @@
-# Application Web - Résultats des Olympiades de Mathématiques
+# Résultats Olympiades de Mathématiques
 
-## 📋 Description
-Application web permettant aux élèves de consulter leurs résultats individuels et d'équipe aux Olympiades de Mathématiques.
+Application web pour consulter les résultats des Olympiades de Mathématiques - Académie de Créteil.
 
-## 🎯 Fonctionnalités
-- ✅ Authentification par département, établissement, nom et date de naissance
-- ✅ Affichage des résultats individuels (score et classement)
-- ✅ Affichage des résultats d'équipe (score et classement)
-- ✅ Liste des membres de l'équipe
-- ✅ Statistiques globales (participants par département, établissement)
-- ✅ Design moderne et responsive (ordinateur, tablette, mobile)
+## 🌐 Accès en ligne
+
+Le site sera disponible via GitHub Pages après publication.
+
+## 🔐 Sécurité
+
+Cette application utilise un système de double authentification :
+1. **Mot de passe maître** : pour déchiffrer les identifiants des établissements
+2. **UAI + mot de passe** : pour accéder aux résultats de chaque établissement
+
+## 📋 Fonctionnalités
+
+- ✅ Authentification sécurisée par établissement (code UAI)
+- 🔍 Recherche d'élève en temps réel
+- 📊 Affichage des résultats individuels et d'équipe
+- 📥 Export des résultats en PDF, Excel, CSV, ODS
+
+## 🚀 Mise à jour des résultats
+
+### 1. Convertir le fichier Excel
+
+Placez votre fichier `Résultats.xlsx` dans le dossier et exécutez :
+```bash
+convertir_excel.bat
+```
+
+### 2. Chiffrer les identifiants pour GitHub
+
+```bash
+chiffrer_identifiants.bat
+```
+
+⚠️ **Notez bien le mot de passe maître** : il sera demandé sur le site web !
+
+### 3. Publier sur GitHub
+
+```bash
+git add data.js establishments_encrypted.js
+git commit -m "Mise à jour des résultats"
+git push
+```
+
+**Ne jamais publier** :
+- ❌ `establishments.js` (mots de passe en clair)
+- ❌ `identifiants_etablissements.csv`
+- ❌ `Résultats.xlsx`
 
 ## 📁 Fichiers
-- `index.html` - Structure de la page web
-- `styles.css` - Design et mise en forme
-- `script.js` - Logique de l'application
-- `data.js` - Base de données des résultats (À REMPLIR)
-- `Olympiades_maths.png` - Logo de l'application
 
-## 🚀 Installation et utilisation
+- **Publics (GitHub)** : index.html, script.js, styles.css, data.js, establishments_encrypted.js
+- **Privés (local uniquement)** : establishments.js, identifiants_etablissements.csv, Résultats.xlsx
 
-### 1. Préparer vos données
-Ouvrez le fichier `data.js` et remplacez les données d'exemple par vos vrais résultats.
+## 🔧 Configuration GitHub Pages
 
-**Format requis pour chaque élève :**
-```javascript
-{
-    department: "93",                    // 77, 93 ou 94
-    establishment: "Collège Jean Jaurès", // Nom exact de l'établissement
-    studentName: "Sophie Martin",         // Prénom et Nom
-    birthDate: "2010-05-15",             // Format YYYY-MM-DD
-    level: "3ème",                       // Niveau scolaire
-    individualScore: 85,                 // Score individuel
-    individualRank: "12ème sur 250",     // Classement individuel
-    teamName: "Les Matheux",             // Nom de l'équipe
-    teamScore: 165,                      // Score de l'équipe
-    teamRank: "5ème sur 50",            // Classement de l'équipe
-    teamMembers: ["Sophie Martin", "Lucas Dubois", "Emma Bernard", "Noah Petit"]
-}
-```
-
-### 2. Convertir vos données Excel en JSON
-
-#### Option A : Conversion manuelle
-1. Ouvrez votre fichier `Résultats.xlsx`
-2. Copiez chaque ligne de données
-3. Créez un objet JavaScript dans `data.js` avec le format ci-dessus
-
-#### Option B : Conversion automatique
-Vous pouvez utiliser un convertisseur Excel vers JSON en ligne :
-- https://www.convertcsv.com/excel-to-json.htm
-- Exportez d'abord votre Excel en CSV
-- Convertissez le CSV en JSON
-- Adaptez le format au modèle requis
-
-### 3. Lancer l'application
-1. Placez tous les fichiers dans le même dossier
-2. Ouvrez `index.html` dans un navigateur web (Chrome, Firefox, Edge, Safari)
-3. L'application est prête à être utilisée !
-
-## 🔐 Authentification
-Les élèves doivent saisir :
-1. **Département** : Choisir parmi 77, 93 ou 94
-2. **Nom de l'établissement** : Saisir le nom exact (la recherche est insensible à la casse et aux accents)
-3. **Nom de l'élève** : Prénom et nom (la recherche est insensible à la casse et aux accents)
-4. **Date de naissance** : Sélectionner la date exacte
-
-⚠️ **Important** : Toutes les informations doivent correspondre exactement aux données enregistrées.
-
-## 📊 Exemple d'utilisation
-
-1. Un élève arrive sur la page d'accueil
-2. Il remplit le formulaire :
-   - Département : 93
-   - Établissement : Collège Jean Jaurès
-   - Nom : Sophie Martin
-   - Date de naissance : 15/05/2010
-3. Il clique sur "Consulter mes résultats"
-4. Ses résultats s'affichent :
-   - Score individuel : 85 points (12ème sur 250)
-   - Score d'équipe : 165 points (5ème sur 50)
-   - Membres de son équipe
-   - Statistiques de participation
-
-## 🎨 Personnalisation
-
-### Modifier les couleurs
-Dans `styles.css`, modifiez les variables CSS au début du fichier :
-```css
-:root {
-    --primary-color: #2563eb;   /* Couleur principale */
-    --success-color: #059669;   /* Couleur de succès */
-    --warning-color: #d97706;   /* Couleur d'avertissement */
-}
-```
-
-### Changer le logo
-Remplacez le fichier `Olympiades_maths.png` par votre propre image.
-
-## 📱 Compatibilité
-- ✅ Chrome, Firefox, Edge, Safari (dernières versions)
-- ✅ Responsive : fonctionne sur mobile, tablette et ordinateur
-- ✅ Pas besoin de serveur : fonctionne en local
-
-## 🛠️ Support technique
-
-### Problème : "Aucun résultat trouvé"
-**Solutions** :
-- Vérifiez que les données sont bien dans `data.js`
-- Vérifiez l'orthographe du nom de l'élève et de l'établissement
-- Vérifiez que la date de naissance est exacte
-- Vérifiez que le département correspond
-
-### Problème : Les données ne s'affichent pas
-**Solutions** :
-- Ouvrez la console du navigateur (F12)
-- Vérifiez qu'il n'y a pas d'erreurs JavaScript
-- Vérifiez que tous les fichiers sont dans le même dossier
-- Vérifiez la syntaxe JSON dans `data.js`
-
-## 📝 Notes importantes
-
-1. **Sécurité** : Cette application affiche les données côté client. Si vous souhaitez plus de sécurité, il faudrait développer une version avec authentification serveur.
-
-2. **Performance** : L'application peut gérer plusieurs milliers de résultats sans problème.
-
-3. **Maintenance** : Pour ajouter de nouveaux résultats, il suffit d'éditer le fichier `data.js`.
-
-## 🔄 Mise à jour des résultats
-
-Pour mettre à jour les résultats après l'événement :
-1. Ouvrez `data.js`
-2. Ajoutez ou modifiez les entrées dans le tableau `RESULTS_DATA`
-3. Sauvegardez le fichier
-4. Rechargez la page dans le navigateur (F5)
-
-## 📧 Contact
-Pour toute question ou assistance, contactez l'équipe organisatrice des Olympiades de Mathématiques.
+1. Settings → Pages
+2. Source : branche `main`
+3. Save
 
 ---
+
 © 2025 Olympiades de Mathématiques - Académie de Créteil
