@@ -1,413 +1,454 @@
 // Identifiants des établissements (UAI + mot de passe)
-// Fichier généré automatiquement à partir de Résultats.xlsx
-// Généré le 2025-12-22 19:41:41
+// Fichier généré automatiquement à partir de Résultats 2026.xlsx
+// Généré le 2026-04-11 13:59:35
 
 const ESTABLISHMENTS_CREDENTIALS = [
     {
-        "uai": "0942531R",
-        "name": "Nouveau Lycée de Vincennes",
-        "password": "zt9YzxUa",
+        "uai": "0940878U",
+        "name": "TEILHARD DE CHARDIN",
+        "password": "FCwLEMxF",
+        "department": "94"
+    },
+    {
+        "uai": "0931613Y",
+        "name": "LGT Louise Michel",
+        "password": "4ZnZvAQQ",
+        "department": "93"
+    },
+    {
+        "uai": "0932074Z",
+        "name": "Lycée Marcel Cachin",
+        "password": "NtyQbdGJ",
+        "department": "93"
+    },
+    {
+        "uai": "0931585T",
+        "name": "Lycée André Boulloche",
+        "password": "A772BCEx",
+        "department": "93"
+    },
+    {
+        "uai": "0930933J",
+        "name": "ASSOMPTION BONDY",
+        "password": "ejiM9DP2",
+        "department": "93"
+    },
+    {
+        "uai": "0940124Z",
+        "name": "Lycée Hector Berlioz",
+        "password": "gEg48b1S",
+        "department": "94"
+    },
+    {
+        "uai": "0932036H",
+        "name": "LGT Françoise CABRINI",
+        "password": "NYP2NNcF",
+        "department": "93"
+    },
+    {
+        "uai": "0941918Z",
+        "name": "Lycée Christophe Colomb",
+        "password": "4E1AdiqL",
+        "department": "94"
+    },
+    {
+        "uai": "0932047V",
+        "name": "Lycée Evariste Galois",
+        "password": "JuB9ZoSk",
+        "department": "93"
+    },
+    {
+        "uai": "0940877T",
+        "name": "Lycée Notre Dame de la Providence",
+        "password": "MQEN1XdL",
+        "department": "94"
+    },
+    {
+        "uai": "0940118T",
+        "name": "Lycée Louis Armand",
+        "password": "fB6CYe1z",
+        "department": "94"
+    },
+    {
+        "uai": "0940117S",
+        "name": "Lycée Édouard Branly",
+        "password": "8qpi8De5",
+        "department": "94"
+    },
+    {
+        "uai": "0770922J",
+        "name": "Lycée Bachelard Chelles",
+        "password": "LfQhXHKV",
+        "department": "77"
+    },
+    {
+        "uai": "0930125F",
+        "name": "LGT PAUL ELUARD",
+        "password": "1gxwpnoE",
+        "department": "93"
+    },
+    {
+        "uai": "0932048W",
+        "name": "LPO B.Cendrars",
+        "password": "Rw3dPDV1",
+        "department": "93"
+    },
+    {
+        "uai": "0930127H",
+        "name": "LGT CLEMENCEAU",
+        "password": "hKhTgvT7",
+        "department": "93"
+    },
+    {
+        "uai": "0940580V",
+        "name": "Lycée polyvalent de Cachan",
+        "password": "DxquNNPR",
         "department": "94"
     },
     {
         "uai": "0941974K",
         "name": "Lycée Robert Schuman Charenton le Pont",
-        "password": "Y1p6faqd",
+        "password": "rhrTsdxc",
         "department": "94"
     },
     {
         "uai": "0941952L",
-        "name": "LPO François Arago",
-        "password": "tDswGuxk",
+        "name": "lycée François ARAGO",
+        "password": "Lew2Q1Rk",
         "department": "94"
-    },
-    {
-        "uai": "0941918Z",
-        "name": "Lycée Christophe Colomb",
-        "password": "PteAS38C",
-        "department": "94"
-    },
-    {
-        "uai": "0941877E",
-        "name": "Notre-Dame des Missions",
-        "password": "q9tgHBEj",
-        "department": "94"
-    },
-    {
-        "uai": "0941598B",
-        "name": "Hector Berlioz",
-        "password": "dHE4EkpA",
-        "department": "94"
-    },
-    {
-        "uai": "0941294W",
-        "name": "LPO LYCEE ADOLPHE CHERIOUX",
-        "password": "Ti3rVY5H",
-        "department": "94"
-    },
-    {
-        "uai": "0940891H",
-        "name": "LYCEE PETIT VAL",
-        "password": "zJ3kTE1W",
-        "department": "94"
-    },
-    {
-        "uai": "0940885B",
-        "name": "Saint André \nde Choisy le Roi",
-        "password": "a5XTLDpM",
-        "department": "94"
-    },
-    {
-        "uai": "0940882Y",
-        "name": "Saint Michel de Saint Mandé",
-        "password": "7kiTY4ca",
-        "department": "94"
-    },
-    {
-        "uai": "0940881X",
-        "name": "Lycéee  Montalembert",
-        "password": "Q8rd9sjd",
-        "department": "94"
-    },
-    {
-        "uai": "0940880W",
-        "name": "ALBERT DE MUN",
-        "password": "UmpTGDcp",
-        "department": "94"
-    },
-    {
-        "uai": "0940878U",
-        "name": "Teilhard de Chardin",
-        "password": "46KkEC4x",
-        "department": "94"
-    },
-    {
-        "uai": "0940877T",
-        "name": "Notre dame de la Providence",
-        "password": "UgrpLHXp",
-        "department": "94"
-    },
-    {
-        "uai": "0940822H",
-        "name": "Lycée Claude  Nicolas LEDOUX- E.B.T.P",
-        "password": "DaBFVWCM",
-        "department": "94"
-    },
-    {
-        "uai": "0940580V",
-        "name": "Lycée polyvalent de Cachan",
-        "password": "HcFypmvV",
-        "department": "94"
-    },
-    {
-        "uai": "0940126B",
-        "name": "Maximilien Perret",
-        "password": "LNpZ2ajS",
-        "department": "94"
-    },
-    {
-        "uai": "0940123Y",
-        "name": "Lycée général et technologique Guillaume Apollinaire",
-        "password": "9uAhPzEA",
-        "department": "94"
-    },
-    {
-        "uai": "0940121W",
-        "name": "Lycée d’Arsonval",
-        "password": "xywAzEpK",
-        "department": "94"
-    },
-    {
-        "uai": "0940120V",
-        "name": "Lycée Marcelin Berthelot",
-        "password": "LFf26uJq",
-        "department": "94"
-    },
-    {
-        "uai": "0940117S",
-        "name": "LYC POLYV EDOUARD BRANLY",
-        "password": "cUf3tFyD",
-        "department": "94"
-    },
-    {
-        "uai": "0940116R",
-        "name": "Lycée Eugène Delacroix",
-        "password": "w4ijF3M7",
-        "department": "94"
-    },
-    {
-        "uai": "0940115P",
-        "name": "LYCEE GT ROMAIN ROLLAND  IVRY SUR SEINE",
-        "password": "tM9Gn81C",
-        "department": "94"
-    },
-    {
-        "uai": "0940114N",
-        "name": "LPO Antoine de Saint-Exupéry",
-        "password": "SRtRK8t9",
-        "department": "94"
-    },
-    {
-        "uai": "0932638M",
-        "name": "LYCEE INTERNATIONAL DE L'EST PARISIEN",
-        "password": "WSDFBD9P",
-        "department": "93"
-    },
-    {
-        "uai": "0932619S",
-        "name": "LYCEE SAINT GERMAIN",
-        "password": "yZzN3TxE",
-        "department": "93"
-    },
-    {
-        "uai": "0932229T-0930119Z",
-        "name": "Paul  Le Rolland Drancy",
-        "password": "QFgV2TXw",
-        "department": "93"
-    },
-    {
-        "uai": "0932119Y",
-        "name": "Lycée Polyvalent Eugène Hénaff",
-        "password": "hGCQvcTC",
-        "department": "93"
-    },
-    {
-        "uai": "0932073Y",
-        "name": "LPO Paul Robert",
-        "password": "hbYmt3Mt",
-        "department": "93"
-    },
-    {
-        "uai": "0932048W",
-        "name": "LPO Blaise Cendrars",
-        "password": "SfsB7b7F",
-        "department": "93"
-    },
-    {
-        "uai": "0932047V",
-        "name": "LYCÉE POLYVALENT EVARISTE GALOIS",
-        "password": "QS1zDskA",
-        "department": "93"
-    },
-    {
-        "uai": "0932046U",
-        "name": "Lycée Léonard De Vinci",
-        "password": "kTxb3U2V",
-        "department": "93"
-    },
-    {
-        "uai": "0932036H",
-        "name": "LGT Françoise CABRINI",
-        "password": "STaAzFYd",
-        "department": "93"
-    },
-    {
-        "uai": "0932034F",
-        "name": "W.A.Mozart",
-        "password": "ESB8knhs",
-        "department": "93"
-    },
-    {
-        "uai": "0931613Y",
-        "name": "LYC GT LOUISE MICHEL",
-        "password": "QrXpUZdB",
-        "department": "93"
-    },
-    {
-        "uai": "0931584S",
-        "name": "lycee Jean Rostand",
-        "password": "tdKQTu6r",
-        "department": "93"
-    },
-    {
-        "uai": "0930974D",
-        "name": "LYCEE BLANCHE DE CASTILLE VILLEMOMBLE",
-        "password": "WLTZ8hk3",
-        "department": "93"
-    },
-    {
-        "uai": "0930961P",
-        "name": "LYCEE ESPERANCE",
-        "password": "6EB3Kh8D",
-        "department": "93"
-    },
-    {
-        "uai": "0930933J",
-        "name": "Assomption Bondy",
-        "password": "Lap3PBfy",
-        "department": "93"
-    },
-    {
-        "uai": "0930863H",
-        "name": "LEGION D'HONNEUR",
-        "password": "WS7ddyF6",
-        "department": "93"
-    },
-    {
-        "uai": "0930834B",
-        "name": "Lycée Voillaume",
-        "password": "jDkZHaYC",
-        "department": "93"
-    },
-    {
-        "uai": "0930127H",
-        "name": "LGT Georges CLEMENCEAU",
-        "password": "7fDTgPFn",
-        "department": "93"
-    },
-    {
-        "uai": "0930126G",
-        "name": "Lycée AUGUSTE BLANQUI",
-        "password": "xKL7GE9D",
-        "department": "93"
-    },
-    {
-        "uai": "0930125F",
-        "name": "LGT Paul Eluard",
-        "password": "Hd3GqMxN",
-        "department": "93"
-    },
-    {
-        "uai": "0930124E",
-        "name": "LYCEE MARCELIN BERTHELOT",
-        "password": "E1hjH7Q5",
-        "department": "93"
     },
     {
         "uai": "0930122C",
         "name": "Lycée Condorcet Montreuil",
-        "password": "7EiCHCYp",
+        "password": "b2m1qBP1",
         "department": "93"
     },
     {
-        "uai": "0930121B",
-        "name": "Lycée Jean Jaurès (Montreuil)",
-        "password": "YZwGoMXL",
+        "uai": "0930830X",
+        "name": "Lycée Albert Schweitzer",
+        "password": "1TXQ8GKX",
         "department": "93"
+    },
+    {
+        "uai": "0941301D",
+        "name": "MISTRAL",
+        "password": "G16NyXsq",
+        "department": "94"
+    },
+    {
+        "uai": "0930962R",
+        "name": "CHARLES PEGUY BOBIGNY",
+        "password": "wJc6GoXR",
+        "department": "93"
+    },
+    {
+        "uai": "0771940R",
+        "name": "Lycée Simone Veil",
+        "password": "bcdjGKhb",
+        "department": "77"
+    },
+    {
+        "uai": "0930834B",
+        "name": "Lycée VOILLAUME",
+        "password": "S39RWMGr",
+        "department": "93"
+    },
+    {
+        "uai": "0941474S",
+        "name": "Lycée Darius Milhaud",
+        "password": "qPviypD7",
+        "department": "94"
+    },
+    {
+        "uai": "0940881X",
+        "name": "LYCEE  MONTALEMBERT",
+        "password": "tsVJkKJE",
+        "department": "94"
+    },
+    {
+        "uai": "0940126B",
+        "name": "LPO Maximilien Perret",
+        "password": "RHARC1V1",
+        "department": "94"
+    },
+    {
+        "uai": "0930119Z-0932229T",
+        "name": "Lycée Delacroix/Le Rolland",
+        "password": "kxZxnXiA",
+        "department": "93"
+    },
+    {
+        "uai": "0940123Y",
+        "name": "Lycée Guillaume Apollinaire",
+        "password": "PGzRRYVV",
+        "department": "94"
+    },
+    {
+        "uai": "0771237B",
+        "name": "St Laurent - La Paix Notre Dame",
+        "password": "kKVRiTog",
+        "department": "77"
+    },
+    {
+        "uai": "0770927P",
+        "name": "Lycée international François Premier",
+        "password": "AA64ReNd",
+        "department": "77"
+    },
+    {
+        "uai": "0772275E",
+        "name": "Lycée GT Maurice Rondeau",
+        "password": "sZ5GNiKK",
+        "department": "77"
+    },
+    {
+        "uai": "0940112L",
+        "name": "Lycée Louise Michel",
+        "password": "QhPxkwgt",
+        "department": "94"
     },
     {
         "uai": "0930120A",
-        "name": "LYCEE GT JACQUES FEYDER",
-        "password": "iZhot2Yh",
+        "name": "Lycée Jacques Feyder",
+        "password": "NazYSQLz",
         "department": "93"
     },
     {
-        "uai": "0930118Y",
-        "name": "Lycée Jean Renoir Bondy",
-        "password": "zU5gDMU7",
+        "uai": "0932638M",
+        "name": "Lycée international de l'Est Parisien",
+        "password": "iQgiyqbH",
         "department": "93"
-    },
-    {
-        "uai": "0772737G",
-        "name": "INTERNAT D'EXCELLENCE DE SOURDUN",
-        "password": "PKcis4cA",
-        "department": "77"
-    },
-    {
-        "uai": "0772688D",
-        "name": "Lycée Emilie Du Châtelet",
-        "password": "xwRbB5Lf",
-        "department": "77"
-    },
-    {
-        "uai": "0772342C",
-        "name": "Lycée Clément Ader",
-        "password": "y3Kx8xpm",
-        "department": "77"
-    },
-    {
-        "uai": "0772296C",
-        "name": "LYCEE LA MARE CARREE",
-        "password": "1P3ZskcE",
-        "department": "77"
-    },
-    {
-        "uai": "0772276F",
-        "name": "LPO Jehan de Chelles",
-        "password": "CLU7nuXA",
-        "department": "77"
     },
     {
         "uai": "0772243V",
-        "name": "LGT Camille Claudel",
-        "password": "A4cANdZf",
+        "name": "CAMILLE CLAUDEL",
+        "password": "1ZSGfsmH",
         "department": "77"
     },
     {
         "uai": "0772230F",
         "name": "LYCÉE BLAISE PASCAL",
-        "password": "h34mwdvg",
-        "department": "77"
-    },
-    {
-        "uai": "0772127U",
-        "name": "Lycée Galilée",
-        "password": "L1KTv1pJ",
-        "department": "77"
-    },
-    {
-        "uai": "0771763Y",
-        "name": "LYCEE CHARLES LE CHAUVE",
-        "password": "BPhiBWWi",
-        "department": "77"
-    },
-    {
-        "uai": "0771336J",
-        "name": "Lycée Les Pannevelles",
-        "password": "vb1b6o7p",
+        "password": "LfGbKQTS",
         "department": "77"
     },
     {
         "uai": "0771238C",
-        "name": "Saint-Aspais",
-        "password": "JsBMAbwc",
+        "name": "Institution Saint Aspais",
+        "password": "NhKyFVnJ",
         "department": "77"
     },
     {
-        "uai": "0771237B",
-        "name": "Lycée Saint Laurent LPND",
-        "password": "3KVRUe7D",
+        "uai": "0931272C",
+        "name": "Lycée Gustave Eiffel",
+        "password": "L9yBSbyW",
+        "department": "93"
+    },
+    {
+        "uai": "0930118Y",
+        "name": "Lycée Jean Renoir, Bondy",
+        "password": "e3aEaTvX",
+        "department": "93"
+    },
+    {
+        "uai": "0930961P",
+        "name": "ESPERANCE",
+        "password": "ssnZ6GAk",
+        "department": "93"
+    },
+    {
+        "uai": "0940116R",
+        "name": "Lycée Eugène Delacroix",
+        "password": "wYfsMvjP",
+        "department": "94"
+    },
+    {
+        "uai": "0940122X",
+        "name": "LYCEE CONDORCET",
+        "password": "E8NbMZm1",
+        "department": "94"
+    },
+    {
+        "uai": "0940119U",
+        "name": "Paul DOUMER",
+        "password": "gEaRG4By",
+        "department": "94"
+    },
+    {
+        "uai": "0772188K",
+        "name": "Lycée Pierre Mendès France",
+        "password": "jhUMpPP9",
         "department": "77"
     },
     {
-        "uai": "0770934X",
-        "name": "LYCEE LEONARD DE VINCI - MELUN",
-        "password": "vSgx3E5E",
+        "uai": "0942531R",
+        "name": "Nouveau Lycée de Vincennes",
+        "password": "1Eh4srBD",
+        "department": "94"
+    },
+    {
+        "uai": "0931584S",
+        "name": "LYCEE JEAN ROSTAND",
+        "password": "5iGdfwsY",
+        "department": "93"
+    },
+    {
+        "uai": "0932119Y",
+        "name": "Lycée Polyvalent Eugène Hénaff Bagnolet",
+        "password": "ZLdCP3kj",
+        "department": "93"
+    },
+    {
+        "uai": "0771763Y",
+        "name": "Charles le Chauve",
+        "password": "4phDGSui",
         "department": "77"
+    },
+    {
+        "uai": "0930833A",
+        "name": "LYCEE JEAN ZAY",
+        "password": "nKoH5b2T",
+        "department": "93"
+    },
+    {
+        "uai": "0772737G",
+        "name": "INTERNAT D'EXCELLENCE DE SOURDUN",
+        "password": "XwZQ4S3H",
+        "department": "77"
+    },
+    {
+        "uai": "0942269F",
+        "name": "Lycée Pauline Roland",
+        "password": "bDdJgCfs",
+        "department": "94"
+    },
+    {
+        "uai": "0940120V",
+        "name": "LYCEE MARCELIN BERTHELOT",
+        "password": "BKSVA9oH",
+        "department": "94"
+    },
+    {
+        "uai": "0940121W",
+        "name": "LYCEE D'ARSONVAL",
+        "password": "efYLaRKt",
+        "department": "94"
+    },
+    {
+        "uai": "0932121A",
+        "name": "LYCEE SUGER, Saint-Denis",
+        "password": "J6tosmFk",
+        "department": "93"
+    },
+    {
+        "uai": "0930126G",
+        "name": "LYCEE AUGUSTE BLANQUI",
+        "password": "TeDL4ne1",
+        "department": "93"
+    },
+    {
+        "uai": "0941877E",
+        "name": "Notre-Dame des Missions",
+        "password": "Qh1WKMmX",
+        "department": "94"
+    },
+    {
+        "uai": "0771336J",
+        "name": "Lycée Les Pannevelles",
+        "password": "3pf9LJTu",
+        "department": "77"
+    },
+    {
+        "uai": "0940882Y",
+        "name": "Saint Michel de Saint Mandé",
+        "password": "j7ESmE5H",
+        "department": "94"
+    },
+    {
+        "uai": "0932046U",
+        "name": "Lycée Polyvalent Léonard De Vinci, Tremblay en France",
+        "password": "BKCQKg7W",
+        "department": "93"
+    },
+    {
+        "uai": "0931797Y",
+        "name": "LYCEE LASALLE SAINT-DENIS",
+        "password": "WFNsyd4A",
+        "department": "93"
+    },
+    {
+        "uai": "0940891H",
+        "name": "LYCEE PETIT VAL",
+        "password": "C79dJnaq",
+        "department": "94"
+    },
+    {
+        "uai": "0930136T",
+        "name": "LPO LEDOUX",
+        "password": "FVN3s7hx",
+        "department": "93"
     },
     {
         "uai": "0770930T",
         "name": "Lycée Henri Moissan",
-        "password": "PynCmSPy",
+        "password": "xsRFiXui",
         "department": "77"
     },
     {
-        "uai": "0770927P",
-        "name": "LYCEE INTERNATIONAL FRANÇOIS PREMIER",
-        "password": "K2nWLNQC",
+        "uai": "0930974D",
+        "name": "LYCEE BLANCHE DE CASTILLE",
+        "password": "TRkb5xv7",
+        "department": "93"
+    },
+    {
+        "uai": "0772292Y",
+        "name": "Lycée Martin Luther King",
+        "password": "Du5inhLE",
         "department": "77"
     },
     {
-        "uai": "0770926N",
-        "name": "Lycée François COUPERIN",
-        "password": "pxyBgnFX",
+        "uai": "0771232W",
+        "name": "Lycée Saint Aspais - ICEF",
+        "password": "HP3weq5c",
         "department": "77"
     },
     {
-        "uai": "0770922J",
-        "name": "Lycée Bachelard – Chelles",
-        "password": "Wtk3MVBc",
+        "uai": "0940885B",
+        "name": "SAINT ANDRE - CHOISY",
+        "password": "UKZ1dqU1",
+        "department": "94"
+    },
+    {
+        "uai": "0770943G",
+        "name": "Lycée professionnel Benjamin Franklin",
+        "password": "nf8ERUtt",
         "department": "77"
     },
     {
-        "uai": "0772310T",
-        "name": "Lycée Simone Signoret (77)",
-        "password": "DGjsXphc",
+        "uai": "0940115P",
+        "name": "LYCEE ROMAIN ROLLAND",
+        "password": "7SFsgW8k",
+        "department": "94"
+    },
+    {
+        "uai": "0940880W",
+        "name": "ALBERT DE MUN",
+        "password": "UFh3PAVE",
+        "department": "94"
+    },
+    {
+        "uai": "0932073Y",
+        "name": "LPO Paul Robert",
+        "password": "gCsXgoX5",
+        "department": "93"
+    },
+    {
+        "uai": "0771512A",
+        "name": "Van Dongen",
+        "password": "NnfmHyQp",
         "department": "77"
     }
 ];
 
-// Exporter les données
-if (typeof module !== 'undefined' && module.exports) {
+if (typeof module \!== 'undefined' && module.exports) {
     module.exports = ESTABLISHMENTS_CREDENTIALS;
 }
