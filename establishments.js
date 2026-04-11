@@ -449,6 +449,6 @@ const ESTABLISHMENTS_CREDENTIALS = [
     }
 ];
 
-if (typeof module \!== 'undefined' && module.exports) {
+if (typeof module !== 'undefined' && module.exports) {
     module.exports = ESTABLISHMENTS_CREDENTIALS;
 }

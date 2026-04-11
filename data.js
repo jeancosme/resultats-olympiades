@@ -21351,6 +21351,6 @@ const RESULTS_DATA = [
 
 console.log(`Base de données chargée : ${RESULTS_DATA.length} résultats disponibles`);
 
-if (typeof module \!== 'undefined' && module.exports) {
+if (typeof module !== 'undefined' && module.exports) {
     module.exports = RESULTS_DATA;
 }
